@@ -53,6 +53,15 @@
       "years": 2,
       "issues": 3,
       "keywords": []
+    },
+    {
+      "id": "rmlt",
+      "type": "rmlt",
+      "title": "人民论坛",
+      "url": "https://www.rmlt.com.cn/magazine/A/2026/",
+      "years": 2,
+      "issues": 3,
+      "keywords": []
     }
   ]
 }
