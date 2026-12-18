@@ -347,31 +347,38 @@ def fetch_ckxx(src: dict) -> list[dict]:
     """参考消息网栏目：直接读取栏目列表 JSON（/json/channel/{alias}/list.json）。
 
     页面是 hash 路由的 SPA，但每个栏目有现成的静态列表接口，无需模拟前端。
+    支持 channels 列多个栏目合并成一个源；单栏目时沿用 api 字段。
     列表 50 条约覆盖两周；publishTime 为北京时间，解析时显式补 +08:00。
     """
-    resp = SESSION.get(src["api"], timeout=TIMEOUT)
-    resp.raise_for_status()
-    entries = (resp.json().get("list")) or []
+    channels = src.get("channels") or []
+    apis = (
+        [(alias, src["api"].format(alias=alias)) for alias in channels]
+        if channels else [(None, src["api"])]
+    )
     out = []
-    for entry in entries[: int(src.get("limit", 50))]:
-        d = entry.get("data") or {}
-        link = d.get("url") or ""
-        title = clean_text(d.get("title"))
-        if not link or len(title) < 4:
-            continue
-        stamp = (d.get("publishTime") or d.get("createtime") or "").strip()
-        if stamp and "+" not in stamp and stamp[-1] != "Z":
-            stamp += "+08:00"
-        meta = " · ".join(x for x in [
-            clean_text(d.get("channelName")) or "参考消息观点篇",
-            clean_text(d.get("reporter")) or clean_text(d.get("author")),
-            stamp[:16],
-        ] if x)
-        desc = "<p>%s</p><p>%s</p>" % (
-            html_lib.escape(meta),
-            html_lib.escape(clean_text(d.get("description"))),
-        )
-        out.append(build_item(src, title, link, desc, parse_dt(stamp)))
+    for _alias, api in apis:
+        resp = SESSION.get(api, timeout=TIMEOUT)
+        resp.raise_for_status()
+        entries = (resp.json().get("list")) or []
+        for entry in entries[: int(src.get("limit", 50))]:
+            d = entry.get("data") or {}
+            link = d.get("url") or ""
+            title = clean_text(d.get("title"))
+            if not link or len(title) < 4:
+                continue
+            stamp = (d.get("publishTime") or d.get("createtime") or "").strip()
+            if stamp and "+" not in stamp and stamp[-1] != "Z":
+                stamp += "+08:00"
+            meta = " · ".join(x for x in [
+                clean_text(d.get("channelName")) or "参考消息",
+                clean_text(d.get("reporter")) or clean_text(d.get("author")),
+                stamp[:16],
+            ] if x)
+            desc = "<p>%s</p><p>%s</p>" % (
+                html_lib.escape(meta),
+                html_lib.escape(clean_text(d.get("description"))),
+            )
+            out.append(build_item(src, title, link, desc, parse_dt(stamp)))
     return out
 
 
