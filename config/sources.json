@@ -74,9 +74,10 @@
     {
       "id": "ckxx",
       "type": "ckxx",
-      "title": "参考消息 · 观点篇",
+      "title": "参考消息-四栏目",
       "url": "https://www.cankaoxiaoxi.com/#/generalColumns/guandian",
-      "api": "https://www.cankaoxiaoxi.com/json/channel/guandian/list.json",
+      "api": "https://www.cankaoxiaoxi.com/json/channel/{alias}/list.json",
+      "channels": ["guandian", "kejiyy", "wenhualy", "cj"],
       "limit": 50,
       "keywords": []
     }
