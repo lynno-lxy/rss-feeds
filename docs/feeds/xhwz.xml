@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>新华文摘（网刊）</title>
+<link>https://lynno-lxy.github.io/rss-feeds/feeds/xhwz.xml</link>
+<description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
+<language>zh-CN</language>
+<lastBuildDate>Fri, 18 Dec 2026 16:43:20 +0000</lastBuildDate>
+<atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/xhwz.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>全球治理倡议：大变局下的全球治理困境与中国应对</title>
+<link>https://www.xinhuawz.com/knReader/Default.aspx?type=2&amp;issue=24&amp;year=2025&amp;page=7</link>
+<guid isPermaLink="false">db3e0390d5b1003c3c01663842e6100c2f8723cb</guid>
+<pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
+<source url="https://www.xinhuawz.com/knReader/Default.aspx?type=2&amp;issue=24&amp;year=2025&amp;page=7">新华文摘（网刊）</source>
+<description><![CDATA[<p>《新华文摘》网络版 2025年第24期 · 2025年12月 · 政治 · 黄琪轩</p>]]></description>
+</item>
+<item>
+<title>中国境外反腐追赃的民事救济路径</title>
+<link>https://www.xinhuawz.com/knReader/Default.aspx?type=2&amp;issue=24&amp;year=2025&amp;page=90</link>
+<guid isPermaLink="false">b08eeb1643ab567455ce3dcadea992a1069d17b3</guid>
+<pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
+<source url="https://www.xinhuawz.com/knReader/Default.aspx?type=2&amp;issue=24&amp;year=2025&amp;page=90">新华文摘（网刊）</source>
+<description><![CDATA[<p>《新华文摘》网络版 2025年第24期 · 2025年12月 · 法学 · 向在胜</p>]]></description>
+</item>
+</channel>
+</rss>
