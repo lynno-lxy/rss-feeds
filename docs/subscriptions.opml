@@ -9,5 +9,6 @@
 <outline type="rss" text="新闻联播" title="新闻联播" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/xwlb.xml" />
 <outline type="rss" text="参考消息-四栏目" title="参考消息-四栏目" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/ckxx.xml" />
 <outline type="rss" text="新华文摘-纸刊" title="新华文摘-纸刊" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/xhwz.xml" />
+<outline type="rss" text="链滴社区" title="链滴社区" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" />
 </body>
 </opml>
