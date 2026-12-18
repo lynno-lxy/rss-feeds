@@ -313,6 +313,36 @@ def fetch_rmrb(src: dict) -> list[dict]:
     return out
 
 
+def fetch_xwlb(src: dict) -> list[dict]:
+    """央视《新闻联播》：CNTV 公开接口按栏目 ID 拉整期视频列表。
+
+    每天常有 19:00 与 21:00 两条记录（首播与重播），按日期去重只留最新一期。
+    time 为北京时间，解析时补 +08:00。
+    """
+    resp = SESSION.get(src["api"], timeout=TIMEOUT)
+    resp.raise_for_status()
+    data = resp.json().get("data") or {}
+    videos = []
+    for v in data.get("list") or []:
+        link = v.get("url") or ""
+        title = clean_text(v.get("title"))
+        stamp = (v.get("time") or "").strip()
+        if not link or "新闻联播" not in title or not stamp:
+            continue
+        if "+" not in stamp and stamp[-1] != "Z":
+            stamp += "+08:00"
+        videos.append((parse_dt(stamp), link, title, clean_text(v.get("brief"))))
+    by_day: dict[str, tuple] = {}
+    for published, link, title, brief in sorted(videos, key=lambda x: x[0], reverse=True):
+        by_day.setdefault(published.strftime("%Y-%m-%d"), (published, link, title, brief))
+    out = []
+    for day, (published, link, title, brief) in by_day.items():
+        meta = "央视《新闻联播》 %s 整期视频" % day
+        desc = "<p>%s</p><p>%s</p>" % (html_lib.escape(meta), html_lib.escape(brief))
+        out.append(build_item(src, title, link, desc, published))
+    return out
+
+
 def fetch_ckxx(src: dict) -> list[dict]:
     """参考消息网栏目：直接读取栏目列表 JSON（/json/channel/{alias}/list.json）。
 
@@ -351,6 +381,7 @@ FETCHERS = {
     "gov_policy": fetch_gov_policy,
     "qiushi": fetch_qiushi,
     "rmrb": fetch_rmrb,
+    "xwlb": fetch_xwlb,
     "ckxx": fetch_ckxx,
 }
 
