@@ -55,12 +55,12 @@
       "keywords": []
     },
     {
-      "id": "rmlt",
-      "type": "rmlt",
-      "title": "人民论坛",
-      "url": "https://www.rmlt.com.cn/magazine/A/2026/",
-      "years": 2,
-      "issues": 3,
+      "id": "rmrb",
+      "type": "rmrb",
+      "title": "人民日报",
+      "url": "https://paper.people.com.cn/rmrb/pc/layout/202612/18/node_01.html",
+      "days": 2,
+      "skip_sections": ["广告"],
       "keywords": []
     }
   ]
