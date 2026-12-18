@@ -266,49 +266,49 @@ def fetch_qiushi(src: dict) -> list[dict]:
     return out
 
 
-def fetch_rmlt(src: dict) -> list[dict]:
-    """《人民论坛》杂志：年份页（每期一项，含期号与电子版上线日期）→ 期页 → 文章。
+def fetch_rmrb(src: dict) -> list[dict]:
+    """《人民日报》电子版：按日期构造版面页 → node_01 取全部版面导航 → 各版面文章。
 
-    年份页形如 /magazine/A/2026/，一页列全该年各期，无需分页。
-    年份按当前时间推导（今年与去年各看一次），跨年时自动衔接，配置里的年份只是前缀。
+    版面页形如 /rmrb/pc/layout/202612/18/node_01.html，其内含当天全部版面（node_NN.html）。
+    文章 URL 形如 /rmrb/pc/content/202612/18/content_XXXXXXX.html，出版日期取自 URL。
+    按"最近 N 天"回看（北京时间），当天版面未上线时自动落到前一天，不让整个源失败。
+    跳过"广告"等配置中的版面。
     """
-    issue_pat = re.compile(r"(\d{4})年第(\d+)期")
-    date_pat = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日")
-    # 文章网址形如 /2026/1214/759567.shtml（年份和月日分两段）
-    art_pat = re.compile(r"/\d{4}/\d{4}/\d+\.shtml$")
-    m = re.search(r"(.*/magazine/[A-Za-z]+/)(\d{4})/?$", src["url"])
-    if not m:
-        raise RuntimeError("url 需形如 https://www.rmlt.com.cn/magazine/A/2026/")
-    prefix = m.group(1)
-    this_year = now_utc().year
-
-    issues: list[tuple[datetime, str, str]] = []
-    for year in [this_year, this_year - 1][: int(src.get("years", 2))]:
-        for li in BeautifulSoup(get_html("%s%d/" % (prefix, year)), "html.parser").select("li.magazine-page-item"):
-            text = clean_text(li.get_text(" ", strip=True))
-            mi, md = issue_pat.search(text), date_pat.search(text)
-            a = li.select_one("a.title")
-            if not (mi and md and a and a.get("href")):
-                continue
-            published = datetime(int(md.group(1)), int(md.group(2)), int(md.group(3)), tzinfo=timezone.utc)
-            label = "%s年第%d期" % (mi.group(1), int(mi.group(2)))
-            issues.append((published, label, re.sub(r"^http://", "https://", a["href"])))
-    if not issues:
-        raise RuntimeError("年份页未找到任何期")
-    issues.sort(key=lambda x: x[0], reverse=True)
+    if not re.search(r"/rmrb/pc/layout/\d{6}/\d{2}/node_\d+\.html", src["url"]):
+        raise RuntimeError("url 需为人民日报电子版版面页地址")
+    layout_base = "https://paper.people.com.cn/rmrb/pc/layout"
+    today = (now_utc() + timedelta(hours=8)).date()  # 报纸按北京时间出版
+    art_pat = re.compile(r"/rmrb/pc/content/\d{6}/\d{2}/content_\d+\.html$")
+    skip = src.get("skip_sections") or ["广告"]
 
     out = []
-    for published, label, issue_url in issues[: int(src.get("issues", 3))]:
-        found: dict[str, str] = {}
-        for a in BeautifulSoup(get_html(issue_url), "html.parser").find_all("a", href=True):
-            full = re.sub(r"^http://", "https://", urljoin(issue_url, a["href"]))
-            if not art_pat.search(full):
-                continue
-            title = clean_text(a.get_text(" ", strip=True))
-            if len(title) >= 4 and full not in found:
-                found[full] = title
-        meta = "《人民论坛》%s · %s" % (label, published.strftime("%Y-%m-%d"))
-        for link, title in found.items():
+    for offset in range(int(src.get("days", 2))):
+        day = today - timedelta(days=offset)
+        ymd, dd = day.strftime("%Y%m"), day.strftime("%d")
+        day_url = "%s/%s/%s/node_01.html" % (layout_base, ymd, dd)
+        try:
+            soup = BeautifulSoup(get_html(day_url), "html.parser")
+        except RuntimeError:
+            continue
+        sections: list[tuple[str, str]] = []
+        for a in soup.find_all("a", href=True):
+            if re.fullmatch(r"node_\d+\.html", a["href"].strip()):
+                label = clean_text(a.get_text(" ", strip=True))
+                if label and not any(k in label for k in skip):
+                    sections.append((label, urljoin(day_url, a["href"])))
+        found: dict[str, tuple[str, str]] = {}
+        for label, node_url in sections:
+            for a in BeautifulSoup(get_html(node_url), "html.parser").find_all("a", href=True):
+                full = urljoin(node_url, a["href"])
+                if not art_pat.search(full):
+                    continue
+                title = clean_text(a.get_text(" ", strip=True))
+                if len(title) >= 4 and full not in found:
+                    found[full] = (title, label)
+        datestr = "%s-%s-%s" % (ymd[:4], ymd[4:6], dd)
+        published = datetime.strptime(datestr, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        for link, (title, label) in found.items():
+            meta = "人民日报 %s · %s" % (datestr, label)
             out.append(build_item(src, title, link, "<p>%s</p>" % html_lib.escape(meta), published))
     return out
 
@@ -318,7 +318,7 @@ FETCHERS = {
     "scrape": fetch_scrape,
     "gov_policy": fetch_gov_policy,
     "qiushi": fetch_qiushi,
-    "rmlt": fetch_rmlt,
+    "rmrb": fetch_rmrb,
 }
 
 
