@@ -1,0 +1,49 @@
+{
+  "base_url": "https://lynno-lxy.github.io/rss-feeds",
+  "feed_title": "国务院政策文件库 · 每日更新",
+  "max_items": 120,
+  "max_age_days": 30,
+  "sources": [
+    {
+      "id": "gov-policy",
+      "type": "gov_policy",
+      "title": "国务院政策文件库",
+      "url": "https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary?q=&t=zhengcelibrary&orpro=",
+      "api": "https://sousuo.www.gov.cn/search-gov/data",
+      "params": {
+        "t": "zhengcelibrary",
+        "q": "",
+        "sort": "pubtime",
+        "sortType": 1,
+        "searchfield": "title:content:summary",
+        "p": 1,
+        "n": 20,
+        "type": "gwyzcwjk",
+        "timetype": "",
+        "mintime": "",
+        "maxtime": "",
+        "pcodeJiguan": "",
+        "childtype": "",
+        "subchildtype": "",
+        "tsbq": "",
+        "pubtimeyear": "",
+        "puborg": "",
+        "pcodeYear": "",
+        "pcodeNum": "",
+        "filetype": "",
+        "inpro": "",
+        "bmfl": "",
+        "dup": "",
+        "orpro": ""
+      },
+      "categories": ["gongwen", "bumenfile", "otherfile", "gongbao"],
+      "category_labels": {
+        "gongwen": "国务院文件",
+        "bumenfile": "部门文件",
+        "otherfile": "政策解读",
+        "gongbao": "国务院公报"
+      },
+      "keywords": []
+    }
+  ]
+}
