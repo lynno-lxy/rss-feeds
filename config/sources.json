@@ -46,27 +46,12 @@
       "keywords": []
     },
     {
-      "id": "qstheory",
-      "type": "qstheory",
-      "title": "求是网",
-      "url": "https://www.qstheory.cn/",
-      "pages": [
-        {"url": "https://www.qstheory.cn/", "label": "首页"},
-        {"url": "https://www.qstheory.cn/qsyw/index.htm", "label": "要闻"},
-        {"url": "https://www.qstheory.cn/qswp.htm", "label": "网评"},
-        {"url": "https://www.qstheory.cn/qslgxd/index.htm", "label": "原创"},
-        {"url": "https://www.qstheory.cn/economy/index.htm", "label": "经济"},
-        {"url": "https://www.qstheory.cn/politics/index.htm", "label": "政治"},
-        {"url": "https://www.qstheory.cn/culture/index.htm", "label": "文化"},
-        {"url": "https://www.qstheory.cn/society/index.htm", "label": "社会"},
-        {"url": "https://www.qstheory.cn/cpc/index.htm", "label": "党建"},
-        {"url": "https://www.qstheory.cn/science/index.htm", "label": "科教"},
-        {"url": "https://www.qstheory.cn/zoology/index.htm", "label": "生态"},
-        {"url": "https://www.qstheory.cn/defense/index.htm", "label": "国防"},
-        {"url": "https://www.qstheory.cn/international/index.htm", "label": "国际"},
-        {"url": "https://www.qstheory.cn/qsgdzx/index.htm", "label": "资讯"},
-        {"url": "https://www.qstheory.cn/dt/index.htm", "label": "求是动态"}
-      ],
+      "id": "qiushi",
+      "type": "qiushi",
+      "title": "《求是》杂志",
+      "url": "https://www.qstheory.cn/qs/mulu.htm",
+      "years": 2,
+      "issues": 3,
       "keywords": []
     }
   ]
