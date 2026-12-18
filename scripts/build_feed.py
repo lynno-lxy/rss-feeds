@@ -29,6 +29,24 @@ TIMEOUT = 20
 UA = "Mozilla/5.0 (compatible; PersonalRSSBot/1.0; low-frequency daily fetch)"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA})
+# 本地有间歇性失效的代理时，与上面的 SESSION 交替使用
+NO_PROXY_SESSION = requests.Session()
+NO_PROXY_SESSION.trust_env = False
+NO_PROXY_SESSION.headers.update({"User-Agent": UA})
+
+
+def get_html(url: str) -> str:
+    """GET 页面并按 UTF-8 解码；代理与直连交替重试，单次网络抖动不会让整个源失败。"""
+    last: Exception | None = None
+    for attempt in range(4):
+        session = SESSION if attempt % 2 else NO_PROXY_SESSION
+        try:
+            resp = session.get(url, timeout=TIMEOUT)
+            resp.raise_for_status()
+            return resp.content.decode("utf-8", errors="replace")
+        except Exception as exc:
+            last = exc
+    raise RuntimeError("请求 %s 失败: %s" % (url, last))
 
 
 def now_utc() -> datetime:
@@ -200,9 +218,7 @@ def fetch_qiushi(src: dict) -> list[dict]:
     art_pat = re.compile(r"/(\d{8})/[0-9a-f]{32}/c\.html")
 
     def get(url: str) -> BeautifulSoup:
-        resp = SESSION.get(url, timeout=TIMEOUT)
-        resp.raise_for_status()
-        return BeautifulSoup(resp.content.decode("utf-8", errors="replace"), "html.parser")
+        return BeautifulSoup(get_html(url), "html.parser")
 
     def canon(url: str) -> str:
         # 年份页里既有相对路径也有 http:// 绝对地址，统一成 https
@@ -250,11 +266,59 @@ def fetch_qiushi(src: dict) -> list[dict]:
     return out
 
 
+def fetch_rmlt(src: dict) -> list[dict]:
+    """《人民论坛》杂志：年份页（每期一项，含期号与电子版上线日期）→ 期页 → 文章。
+
+    年份页形如 /magazine/A/2026/，一页列全该年各期，无需分页。
+    年份按当前时间推导（今年与去年各看一次），跨年时自动衔接，配置里的年份只是前缀。
+    """
+    issue_pat = re.compile(r"(\d{4})年第(\d+)期")
+    date_pat = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日")
+    # 文章网址形如 /2026/1214/759567.shtml（年份和月日分两段）
+    art_pat = re.compile(r"/\d{4}/\d{4}/\d+\.shtml$")
+    m = re.search(r"(.*/magazine/[A-Za-z]+/)(\d{4})/?$", src["url"])
+    if not m:
+        raise RuntimeError("url 需形如 https://www.rmlt.com.cn/magazine/A/2026/")
+    prefix = m.group(1)
+    this_year = now_utc().year
+
+    issues: list[tuple[datetime, str, str]] = []
+    for year in [this_year, this_year - 1][: int(src.get("years", 2))]:
+        for li in BeautifulSoup(get_html("%s%d/" % (prefix, year)), "html.parser").select("li.magazine-page-item"):
+            text = clean_text(li.get_text(" ", strip=True))
+            mi, md = issue_pat.search(text), date_pat.search(text)
+            a = li.select_one("a.title")
+            if not (mi and md and a and a.get("href")):
+                continue
+            published = datetime(int(md.group(1)), int(md.group(2)), int(md.group(3)), tzinfo=timezone.utc)
+            label = "%s年第%d期" % (mi.group(1), int(mi.group(2)))
+            issues.append((published, label, re.sub(r"^http://", "https://", a["href"])))
+    if not issues:
+        raise RuntimeError("年份页未找到任何期")
+    issues.sort(key=lambda x: x[0], reverse=True)
+
+    out = []
+    for published, label, issue_url in issues[: int(src.get("issues", 3))]:
+        found: dict[str, str] = {}
+        for a in BeautifulSoup(get_html(issue_url), "html.parser").find_all("a", href=True):
+            full = re.sub(r"^http://", "https://", urljoin(issue_url, a["href"]))
+            if not art_pat.search(full):
+                continue
+            title = clean_text(a.get_text(" ", strip=True))
+            if len(title) >= 4 and full not in found:
+                found[full] = title
+        meta = "《人民论坛》%s · %s" % (label, published.strftime("%Y-%m-%d"))
+        for link, title in found.items():
+            out.append(build_item(src, title, link, "<p>%s</p>" % html_lib.escape(meta), published))
+    return out
+
+
 FETCHERS = {
     "rss": fetch_rss,
     "scrape": fetch_scrape,
     "gov_policy": fetch_gov_policy,
     "qiushi": fetch_qiushi,
+    "rmlt": fetch_rmlt,
 }
 
 
