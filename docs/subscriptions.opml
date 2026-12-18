@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
-<head><title>国务院政策文件库 · 每日更新</title></head>
+<head><title>政策与理论 · 每日更新</title></head>
 <body>
-<outline type="rss" text="国务院政策文件库 · 每日更新" title="国务院政策文件库 · 每日更新" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/all.xml" />
+<outline type="rss" text="政策与理论 · 每日更新" title="政策与理论 · 每日更新" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/all.xml" />
 <outline type="rss" text="国务院政策文件库" title="国务院政策文件库" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml" />
+<outline type="rss" text="求是网" title="求是网" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/qstheory.xml" />
 </body>
 </opml>
