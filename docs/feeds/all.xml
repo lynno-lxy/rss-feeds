@@ -5,8 +5,16 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/all.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 18 Dec 2026 17:06:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 17:25:04 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/all.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>“全选”快捷键 ctrl+a 的建议</title>
+<link>https://ld246.com/article/1797599419685</link>
+<guid isPermaLink="false">cc01bc18fa124aac829b39b66b9cba4c5c191dc6</guid>
+<pubDate>Fri, 18 Dec 2026 14:11:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797599419685">链滴社区</source>
+<description><![CDATA[<p>bronzetree · 链滴社区</p><p>OneNote 使用快捷键 ctrl+a，可以实现多层级的全选。点按一次的时候是复制一个字、词，继续点按可以复制对应的整个段落，最后到全文。在表格中去进行连续点击的时候，先是选中整个单元格，然后再是这个表格。 这种功能迁移过来，那我们在多级列表、表格、数据库中也可以实现类似的功能。还有一个特别的，就是段落里面的行级代码 ..</p>]]></description>
+</item>
 <item>
 <title>《新闻联播》 20261218 21:00</title>
 <link>https://tv.cctv.com/2026/12/18/VIDErYM3OVceYYDQ6NGW9eG2261218.shtml</link>
@@ -41,6 +49,22 @@
 （《新闻联播》 20261218 21:00）</p>]]></description>
 </item>
 <item>
+<title>希望远程内核模式也能支持 App Link</title>
+<link>https://ld246.com/article/1797594830854</link>
+<guid isPermaLink="false">f33a71caec0bf6ddb32e021e40c7a13668b50457</guid>
+<pubDate>Fri, 18 Dec 2026 12:58:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797594830854">链滴社区</source>
+<description><![CDATA[<p>WinfredX · 链滴社区</p><p>之前用 Obsidian + Excalidraw 时，可以直接通过链接跳转到其他应用，挺方便的。 如果思源连接远程内核后，也能支持 Zotero、VS Code 等常用应用的链接就更好了（虽然目前拿插件覆盖了 hh）。感谢考虑~</p>]]></description>
+</item>
+<item>
+<title>Mac 端自动同步一直失败，且没找到手动同步按钮</title>
+<link>https://ld246.com/article/1797592206340</link>
+<guid isPermaLink="false">eaecdd7deddda4d6cc02d766b431728a737eb0c6</guid>
+<pubDate>Fri, 18 Dec 2026 12:28:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797592206340">链滴社区</source>
+<description><![CDATA[<p>cxzizz123 · 链滴社区</p><p>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈 自动同步将在 20:03:06 重试，也可以手动同步 v3.9.0 在 windows 端，ipad 均能找到云朵形的手动同步按钮，但是这里好像没看见</p>]]></description>
+</item>
+<item>
 <title>关于印发《“十五五”噪声污染防治行动计划》的通知</title>
 <link>https://www.gov.cn/zhengce/zhengceku/202612/content_7089316.htm</link>
 <guid isPermaLink="false">1a06715bad8f182f4ecb28c3565a1f78003fd65e</guid>
@@ -65,12 +89,28 @@
 <description><![CDATA[<p>政策解读 · 2026.12.18</p><p>新华社北京12月18日电 题：聚焦噪声扰民 全面改善声环境质量——解读《“十五五”噪声污染防治行动计划》 新华社记者 高敬 生态环境部等部门和单位联合印发的《“十五五”噪声污染防治行动计划》18日对外...</p>]]></description>
 </item>
 <item>
+<title>大家有什么使用思源的小技巧吗？</title>
+<link>https://ld246.com/article/1797432534382</link>
+<guid isPermaLink="false">094bda281ed65fdba43ce491fa554664cf11a364</guid>
+<pubDate>Fri, 18 Dec 2026 08:38:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797432534382">链滴社区</source>
+<description><![CDATA[<p>10617 · 链滴社区</p><p>用了好久的思源，但是还是感觉非常不会使用，或者说不会很好的合理使用，大家有什么好的小技巧和小建议吗？谢谢啦！</p>]]></description>
+</item>
+<item>
 <title>欧盟对TikTok罚款19.1亿欧元 TikTok强烈反对并将上诉</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/18/1f84b4996b3f4f5fa14e17b98b98f422.html</link>
 <guid isPermaLink="false">2164e21df49242702caf5041756bf89e1d627b1c</guid>
 <pubDate>Fri, 18 Dec 2026 08:19:05 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/18/1f84b4996b3f4f5fa14e17b98b98f422.html">参考消息-四栏目</source>
 <description><![CDATA[<p>产经 · 2026-12-18 16:19</p><p></p>]]></description>
+</item>
+<item>
+<title>手机端 S3 同步失败</title>
+<link>https://ld246.com/article/1797578627397</link>
+<guid isPermaLink="false">a4cebf72883088cc5b907bdc27d66a6bc45db8d6</guid>
+<pubDate>Fri, 18 Dec 2026 08:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797578627397">链滴社区</source>
+<description><![CDATA[<p>guchuanmeng · 链滴社区</p><p>同步失败：operation error S3: PutObject, exceeded maximum number of attempts, 3, https response error StatusCode: 503, RequestID: 3539bab5-c16f-418a-a245-80384d813fe ..</p>]]></description>
 </item>
 <item>
 <title>中餐申遗，同仁堂国药让“药食同源”潮起来</title>
@@ -87,6 +127,46 @@
 <pubDate>Fri, 18 Dec 2026 08:13:29 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/18/3c6ac62bae4048a2bd8807f76e03db32.html">参考消息-四栏目</source>
 <description><![CDATA[<p>产经 · 2026-12-18 16:13</p><p></p>]]></description>
+</item>
+<item>
+<title>免交互 SSH 认证</title>
+<link>https://ld246.com/article/1797580335739</link>
+<guid isPermaLink="false">65437826901d068366a3ab910d6d3c2b12bc8955</guid>
+<pubDate>Fri, 18 Dec 2026 07:52:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797580335739">链滴社区</source>
+<description><![CDATA[<p>zhangyisong2024 · 链滴社区</p>]]></description>
+</item>
+<item>
+<title>文档树与打开标签页不匹配问题</title>
+<link>https://ld246.com/article/1797580207608</link>
+<guid isPermaLink="false">3a088513ae521ac321f25271a193184f0f9e0d0e</guid>
+<pubDate>Fri, 18 Dec 2026 07:51:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797580207608">链滴社区</source>
+<description><![CDATA[<p>YangZhang · 链滴社区</p><p>打开多个文档后，通过顶部标签切换当前文档后，左侧文档树选中的依旧是最后点击的文档，而不是当前文档。 这点看上去有些不舒服</p>]]></description>
+</item>
+<item>
+<title>Anyway，希望论坛上的 AI 帖少一点吧，AI 文真是看着头疼</title>
+<link>https://ld246.com/article/1797519668016</link>
+<guid isPermaLink="false">fdafcca24152b8dd5d2585a881eeb2ede7127592</guid>
+<pubDate>Fri, 18 Dec 2026 07:25:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797519668016">链滴社区</source>
+<description><![CDATA[<p>gender9441 · 链滴社区</p><p>最近论坛里的 AI 帖确实有点多了。我倒不是反对大家使用新工具，查资料、整理信息、修改病句，这些都很正常。但现在有些帖子，从观点组织到文字表达，几乎都能交给 AI 完成了。读起来结构完整、层次清楚，甚至每一段都能找到一个恰到好处的总结。说实话，看多了还是挺累的。 我自己写东西比较慢。一篇稍微认真点的帖子，断断续续琢磨几 ..</p>]]></description>
+</item>
+<item>
+<title>思源笔记未来会不会支持远程 MCP</title>
+<link>https://ld246.com/article/1797535740025</link>
+<guid isPermaLink="false">fc9bc18b42042e577040d79c9a800e9100f2b56f</guid>
+<pubDate>Fri, 18 Dec 2026 07:03:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797535740025">链滴社区</source>
+<description><![CDATA[<p>BingDwen · 链滴社区</p>]]></description>
+</item>
+<item>
+<title>同步失败：数据仓库已被损坏，请重置数据仓库 (Provider: SiYuan) v3.9.0</title>
+<link>https://ld246.com/article/1797574201977</link>
+<guid isPermaLink="false">996ea60f56a97a1faec9e20c7b9016529788b6a6</guid>
+<pubDate>Fri, 18 Dec 2026 06:11:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797574201977">链滴社区</source>
+<description><![CDATA[<p>dbj1011 · 链滴社区</p><p>电脑端遇到的报错提示“同步失败：数据仓库已被损坏，请重置数据仓库 (Provider: SiYuan) v3.9.0”，当前版本 v3.9.0，检查更新已是最新版。目前电脑端的新文档已无法上传同步，急求各位大佬支持，感谢！ [图片]</p>]]></description>
 </item>
 <item>
 <title>着力推进全面从严治党任务部署在网信领域取得扎实成效——访中央网信办主任庄荣文</title>
@@ -121,12 +201,28 @@
 <description><![CDATA[<p>探索发现 · 2026-12-18 13:19</p><p></p>]]></description>
 </item>
 <item>
+<title>原来用户拿 AI 写几篇长文就能让思源 slogan 任凭打扮</title>
+<link>https://ld246.com/article/1797559439655</link>
+<guid isPermaLink="false">a398b6f20789054bcbe0b9b547bcd87439d7451d</guid>
+<pubDate>Fri, 18 Dec 2026 04:54:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797559439655">链滴社区</source>
+<description><![CDATA[<p>Imuvux · 链滴社区</p><p>不仅很符合【与智能体同行】，还能升级成【被智能体栓绳】。要是随便一个人写个两万字毫无感情的脱离现实的小作文就能改变思源的方向，那我一天能让思源换十八个方向，四面出击这一块( 需要说明的是，以上内容不是理性分析，而是情绪化吐槽，并不代表本人对思源笔记发展方向存在否定意图，也不意味着思源与 AI 深度结合是错误的方向。不能 ..</p>]]></description>
+</item>
+<item>
 <title>温切斯特：英格兰曾经的权力中心</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/18/2ead4b1928c1490586a41f018648c7c8.html</link>
 <guid isPermaLink="false">8769f21a5fb03a736056f0a8a53dea479075c0da</guid>
 <pubDate>Fri, 18 Dec 2026 03:33:20 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/18/2ead4b1928c1490586a41f018648c7c8.html">参考消息-四栏目</source>
 <description><![CDATA[<p>参考文苑 · 2026-12-18 11:33</p><p></p>]]></description>
+</item>
+<item>
+<title>任务列表块下的有序列表块，提示未找到内容块</title>
+<link>https://ld246.com/article/1797564258360</link>
+<guid isPermaLink="false">0f82e38f4db7775125b7d7bf812ce92f39313a71</guid>
+<pubDate>Fri, 18 Dec 2026 03:31:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797564258360">链滴社区</source>
+<description><![CDATA[<p>wJay · 链滴社区</p><p>请问有大佬遇到这种情况吗？在任务列表块下的子项做有序列表块，随便一动就提示未找到内容块 [图片] [图片]</p>]]></description>
 </item>
 <item>
 <title>首个开放日启幕，名创优品CMF新材料研究院正式亮相</title>
@@ -151,6 +247,14 @@
 <pubDate>Fri, 18 Dec 2026 03:09:03 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/18/167079e487a946e9be3e71498b3b3998.html">参考消息 · 观点篇</source>
 <description><![CDATA[<p>大趋势 · 2026-12-18 11:09</p><p></p>]]></description>
+</item>
+<item>
+<title>输出已达到最大补全 Token 数限制</title>
+<link>https://ld246.com/article/1797497556959</link>
+<guid isPermaLink="false">3e3a727e2f628ac8a6c28160ffa7f95eab73425f</guid>
+<pubDate>Fri, 18 Dec 2026 01:12:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797497556959">链滴社区</source>
+<description><![CDATA[<p>Ganymede · 链滴社区</p><p>我在使用 3.9 更新的思源 DeepSeek 的时候，会经常出现这个提示。但使用 DeepSeek 官网的 API 却没事。请问思源中转的 DeepSeek 跟官网 API 有区别吗？如果有的话，可以通过什么方式让中转的使用体验跟官网 API 一样？</p>]]></description>
 </item>
 <item>
 <title>习近平回到北京</title>
@@ -801,6 +905,38 @@
 <description><![CDATA[<p>人民日报 2026-12-18 · 20版：副刊</p>]]></description>
 </item>
 <item>
+<title>点击制卡出现以下提示，怎么解决？</title>
+<link>https://ld246.com/article/1797549628109</link>
+<guid isPermaLink="false">309a165cbc2d307da9888999713cd15387a1d9bc</guid>
+<pubDate>Thu, 17 Dec 2026 23:46:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797549628109">链滴社区</source>
+<description><![CDATA[<p>SU-Arron · 链滴社区</p><p>[图片]</p>]]></description>
+</item>
+<item>
+<title>现在剪藏网页的标题是不是可以不将斜杠转成全角字符了？</title>
+<link>https://ld246.com/article/1797549184492</link>
+<guid isPermaLink="false">994de4a01d11324440b6bbc1a3c5cd0dfc7da3d3</guid>
+<pubDate>Thu, 17 Dec 2026 23:39:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797549184492">链滴社区</source>
+<description><![CDATA[<p>xnyshu · 链滴社区</p><p>记得几个版本前标题就允许半角斜杠了的。</p>]]></description>
+</item>
+<item>
+<title>我发现了 AI 带来的最大坏处</title>
+<link>https://ld246.com/article/1797515503266</link>
+<guid isPermaLink="false">ed61ec4c1fa31d23b5b224bbe43625bd9dbd91bc</guid>
+<pubDate>Thu, 17 Dec 2026 23:04:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797515503266">链滴社区</source>
+<description><![CDATA[<p>wfan14513 · 链滴社区</p><p>我是一个编程纯小白，连 markdown 语法也是早期学着用 obsidian 和思源的时候学的。从 10 月底开始使用 workbuddy，用 DeepSeek flash 模型，做了下面这些东西： 做了一个期货复盘软件（为了用期货复盘软件，每年要花千把块，现在就从闲鱼花了 16 块买 K 线数据） 做了 1 个 o ..</p>]]></description>
+</item>
+<item>
+<title>「与智能体同行」根本兑现不了</title>
+<link>https://ld246.com/article/1797174957753</link>
+<guid isPermaLink="false">29d6969c5f382acbd35630331cc13c4af49e9c38</guid>
+<pubDate>Thu, 17 Dec 2026 13:29:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797174957753">链滴社区</source>
+<description><![CDATA[<p>gender9441 · 链滴社区</p><p>如果你打算用思源搭 agent 工作流，或者把它当成数据库和自动化平台，请一定先看完这篇：问题不在功能多少，而在这条路本身走不通。 「从思考到洞见，与智能体同行」回答的是情绪，不是产品问题。我的判断很直接：这个承诺兑现不了，因为 agent 不会成为笔记用户的核心体验；思源该做的是 agent 的前端和数据层，不是一个 ..</p>]]></description>
+</item>
+<item>
 <title>《新闻联播》 20261217 21:00</title>
 <link>https://tv.cctv.com/2026/12/17/VIDEb29OdgNAIixGqkDLfn0V261217.shtml</link>
 <guid isPermaLink="false">d0035d5eb4900730a6159b22389da745b9b1af04</guid>
@@ -839,6 +975,14 @@
 <description><![CDATA[<p>产经 · 2026-12-17 19:39</p><p></p>]]></description>
 </item>
 <item>
+<title>软件清单</title>
+<link>https://ld246.com/article/1797504679080</link>
+<guid isPermaLink="false">381c6d94d4a18602e62ba03e64781c173b201be9</guid>
+<pubDate>Thu, 17 Dec 2026 10:51:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797504679080">链滴社区</source>
+<description><![CDATA[<p>7758 · 链滴社区</p><p>笔记类 语雀 有道云笔记 Typora Notion obsidian 办公软件 WPS 坚果云 欧陆词典 百度网盘 Microsoft 办公套装 XMind -- 思维导图 uPic -- 图床工具 PDF Professional -- PDF 阅读、标注 Developer tools Wox -- 效率软件 F ..</p>]]></description>
+</item>
+<item>
 <title>剑桥大学“中国网红”教授艾伦·麦克法兰：西方可向中国学习“更加宽容的世界观”</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/17/9bc39a102bbe4003bdd0b183d624d6d1.html</link>
 <guid isPermaLink="false">dc15f243c1f5a80854345ace539510ab3441ba46</guid>
@@ -847,12 +991,108 @@
 <description><![CDATA[<p>论道中国 · 2026-12-17 18:30</p><p></p>]]></description>
 </item>
 <item>
+<title>siyuan-pledger 一个基于思源笔记的账本插件</title>
+<link>https://ld246.com/article/1797497883930</link>
+<guid isPermaLink="false">03dc1eb08e71d17fa430f49ee2d13be3933f6781</guid>
+<pubDate>Thu, 17 Dec 2026 08:58:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797497883930">链滴社区</source>
+<description><![CDATA[<p>double3 · 链滴社区</p><p>什么是 siyuan-pledger [链接] 发布第一版于 2026 年 2 月 11 日，到现在最新的一版（0.3.0）已经 10 个月了 pLedger 也就是 Personal Ledger，意味着这个插件目标是服务于私人的资产管理，也希望其『本子』的形态能够跟笔记软件很好的融合 截至目前，本插件已经有 1k  ..</p>]]></description>
+</item>
+<item>
+<title>思源笔记多个数据库字段关联同步</title>
+<link>https://ld246.com/article/1797435149215</link>
+<guid isPermaLink="false">5161efabbb92348b19c101341a0ff4ae0612057a</guid>
+<pubDate>Thu, 17 Dec 2026 08:47:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797435149215">链滴社区</source>
+<description><![CDATA[<p>Daiman · 链滴社区</p><p>[图片] 使用场景。 我有数据库 A，字段 α。 我又数据库 B，字段 β。 我在数据库 C 中，希望当字段甲满足某种条件时，字段乙能自动填入数据库 A 字段 α 和数据库 B 字段 β 对应条目的内容。且当我修改 α 和 β 对应条目的内容时，数据库 C 中字段乙中的内容也能够实时同步更新。 要实现这个使用场景，要如 ..</p>]]></description>
+</item>
+<item>
+<title>请问为什么会突然出现这么多文档</title>
+<link>https://ld246.com/article/1797490685219</link>
+<guid isPermaLink="false">bea0b3f02ca5d1b4706ff7c8cbc00bea32ac8876</guid>
+<pubDate>Thu, 17 Dec 2026 08:33:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797490685219">链滴社区</source>
+<description><![CDATA[<p>qihangjihua · 链滴社区</p><p>[图片] 打开设置了目录的文件之后就会突然出现很多一样的空白文档，删除之后又会出现，我已经把目录插件关闭了还是会这样，突然出现的</p>]]></description>
+</item>
+<item>
+<title>文档重命名样式讨论</title>
+<link>https://ld246.com/article/1797487004056</link>
+<guid isPermaLink="false">11d1ffab9a7d1a10dcf36bb781dd74d022f38fd9</guid>
+<pubDate>Thu, 17 Dec 2026 07:01:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797487004056">链滴社区</source>
+<description><![CDATA[<p>LiulangZ · 链滴社区</p><p>[图片] 这个样式有点丑，但又说不上哪里丑，就是感觉怪怪的</p>]]></description>
+</item>
+<item>
+<title>希望思源笔记增加支持手写笔记的功能</title>
+<link>https://ld246.com/article/1797488716140</link>
+<guid isPermaLink="false">1434ba982aa4ded472de1407ec46c4122f61603c</guid>
+<pubDate>Thu, 17 Dec 2026 06:51:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797488716140">链滴社区</source>
+<description><![CDATA[<p>zxstrive · 链滴社区</p><p>尤其是手机和平板端迫切需要。</p>]]></description>
+</item>
+<item>
+<title>忘记加密笔记本主密码怎么办？</title>
+<link>https://ld246.com/article/1797487617285</link>
+<guid isPermaLink="false">c4249e4af9ba42fd0207a8bab3dabe0093ba42b7</guid>
+<pubDate>Thu, 17 Dec 2026 06:45:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797487617285">链滴社区</source>
+<description><![CDATA[<p>Serenite · 链滴社区</p><p>加密笔记本主密码忘记，创建新的加密笔记本也需要主密码，怎么删除之前或者找回主密码，请问新建笔记本</p>]]></description>
+</item>
+<item>
+<title>自动同步失败次数过多</title>
+<link>https://ld246.com/article/1797485894066</link>
+<guid isPermaLink="false">2e38a9fd6993724b7076cb2e729ca1b2f4f9fbc3</guid>
+<pubDate>Thu, 17 Dec 2026 06:01:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797485894066">链滴社区</source>
+<description><![CDATA[<p>zchjeff · 链滴社区</p><p>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈 自动同步将在 14:12:00 重试，也可以手动同步 v3.9.0 同步失败：download path conflict between local &#x27;/plugins/sy-doc-toc/i18n\en_US.json&#x27; and cloud &#x27;/plu ..</p>]]></description>
+</item>
+<item>
+<title>更新完 3.9.0 出现的问题</title>
+<link>https://ld246.com/article/1797469634362</link>
+<guid isPermaLink="false">fa5b0a0c503614a717ca87a85f13be8c32050a29</guid>
+<pubDate>Thu, 17 Dec 2026 04:46:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797469634362">链滴社区</source>
+<description><![CDATA[<p>zengcanhuang · 链滴社区</p><p>[图片] [图片] 文件层级很奇怪，有些文件打开变成一个地址链接</p>]]></description>
+</item>
+<item>
+<title>v3.5.3 手机端 APP 提示同步失败的问题</title>
+<link>https://ld246.com/article/1797476727495</link>
+<guid isPermaLink="false">ac4617f64b8cf6bb3cac76668abc75185a4d27bf</guid>
+<pubDate>Thu, 17 Dec 2026 03:34:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797476727495">链滴社区</source>
+<description><![CDATA[<p>jacoblin · 链滴社区</p><p>购买的功能特性，自建 S3 存储，异地 Tailscale 组网，电脑端一直正常，可以同步，手机端有时正常，有时提示仓库已被损坏，无法同步，应该怎么解决？ [图片]</p>]]></description>
+</item>
+<item>
+<title>手机版思源不能识别 markdown 表格格式</title>
+<link>https://ld246.com/article/1797475577034</link>
+<guid isPermaLink="false">cc3f170966448609bef0340c7cc0a318a27d1984</guid>
+<pubDate>Thu, 17 Dec 2026 03:19:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797475577034">链滴社区</source>
+<description><![CDATA[<p>bj2 · 链滴社区</p><p>[图片] [图片] 复制的 markdown 表格源码粘贴到手机版思源里识别不了</p>]]></description>
+</item>
+<item>
 <title>中国银行：金融润红土 帮扶促振兴</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/17/c07a1a08631d4355b446cafa1eb59eda.html</link>
 <guid isPermaLink="false">84e701b1e6de390f5da0cded0fa7f33f2d51d777</guid>
 <pubDate>Thu, 17 Dec 2026 02:48:43 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/17/c07a1a08631d4355b446cafa1eb59eda.html">参考消息-四栏目</source>
 <description><![CDATA[<p>产经 · 2026-12-17 10:48</p><p></p>]]></description>
+</item>
+<item>
+<title>文档树文档无法排序</title>
+<link>https://ld246.com/article/1797468978527</link>
+<guid isPermaLink="false">28b62ee856019ef00be384304565e417a5e51c2e</guid>
+<pubDate>Thu, 17 Dec 2026 02:27:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797468978527">链滴社区</source>
+<description><![CDATA[<p>LiulangZ · 链滴社区</p><p>在文档树上更改某个文档的名字后，收起后在展开这个笔记本后，文档不能按照排序规则更新排序【以前是可以的】</p>]]></description>
+</item>
+<item>
+<title>（暂时放弃）关于数据库的单选 or 多选 or 新增“标签”字段</title>
+<link>https://ld246.com/article/1797462400820</link>
+<guid isPermaLink="false">b9e98b4fc857d094190c19d4e4a44b8f714fcdfc</guid>
+<pubDate>Thu, 17 Dec 2026 02:25:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797462400820">链滴社区</source>
+<description><![CDATA[<p>zhang3050 · 链滴社区</p><p>背景 最近写日记时候，发觉日记的内容比较零散，记的一年多日记也有几百篇了。但是几百篇日记堆一起，除非想特别回顾固定日期的内容，可能会去看看，平常看到这么多也不想去翻了。 这时候想到标签，对日记内容每次写的时候就打上标签，并且这种零散的内容很适合用标签管理分类。 因为我的日记统一放在了数据库里管理，每天都会新建条目，作为 ..</p>]]></description>
 </item>
 <item>
 <title>外媒分析 俄版“星链”能否改变俄乌战局？</title>
@@ -1767,6 +2007,38 @@
 <description><![CDATA[<p>政策解读 · 2026.12.17</p><p>问：党的二十届五中全会审议通过《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》），明确提出“增强党性是全面从严治党的根本性任务”。公安机关如何深入贯彻落实这一重要部署？ 答...</p>]]></description>
 </item>
 <item>
+<title>简单通用的日志记录方式</title>
+<link>https://ld246.com/article/1797442728614</link>
+<guid isPermaLink="false">30fd10009d2b455f72de5fd2814ff081f6c1ea5e</guid>
+<pubDate>Wed, 16 Dec 2026 17:38:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797442728614">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><p>date: 2026-02-16 up: 纯文本笔记方案 2026-02-16 10:16:12 一种简单通用的日志记录方式，所有日志内容放在一个纯文本文件中，每一条记录用时间戳标识，时间戳采用 markdown 五级标题格式，标题下的内容都归属于这个时间戳，可以随意记录。 2026-02-16 10:18:23 如果 ..</p>]]></description>
+</item>
+<item>
+<title>整个桌面及子目录的文件被未知原因批量复制到思源资源目录</title>
+<link>https://ld246.com/article/1797396396661</link>
+<guid isPermaLink="false">326859640c1f67bd25200a15984e826870fdb693</guid>
+<pubDate>Wed, 16 Dec 2026 16:20:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797396396661">链滴社区</source>
+<description><![CDATA[<p>1ssss · 链滴社区</p><p>今天发现思源笔记的云空间占用从原来的不到 4GB 增长到了 7GB 多。由于平时比较克制地使用图片、视频等附件，因此对这次异常增长进行了排查。 一、异常现象 在「设置—资源」中发现了大量未被引用的资源文件。清理后，通过本地历史目录找回了这批文件，进一步检查发现： 这些文件来自我的 Windows 桌面，包括桌面上各个文 ..</p>]]></description>
+</item>
+<item>
+<title>闪念、即刻、微博真的很适合用来实践卡片笔记和双链笔记</title>
+<link>https://ld246.com/article/1797432806753</link>
+<guid isPermaLink="false">cce8779eb31cc525f51b2769ce9527ea8af06724</guid>
+<pubDate>Wed, 16 Dec 2026 14:53:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797432806753">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><p>date: 2024-03-31 theme: 双链笔记 所以即刻、微博真的很适合用来实践卡片笔记和双链笔记，每一条推文就是一个卡片，闪念笔记多平台快速记录；看到好的文章分享到即刻，摘录金句，附上自己的感想；还可以对已经发布的推文进行继续讨论，这不就是双链吗，在原贴可以看到有哪些转发和评论，这不就是反链；推文直接也可以 ..</p>]]></description>
+</item>
+<item>
+<title>怎样把纯文本笔记分享为数字花园</title>
+<link>https://ld246.com/article/1797432039187</link>
+<guid isPermaLink="false">a80b8bcce2abdc492312ab5d2bdb742243b2fc64</guid>
+<pubDate>Wed, 16 Dec 2026 14:40:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797432039187">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><p>date: 2025-03-27 type: 教程, 推文 share: true 博客搭建方案 数字花园 纯文本笔记方案 怎样把纯文本笔记分享为数字花园 全程只需要在浏览器点点点 + 复制粘贴，Obsidian 中写好笔记就可以直接发布。 不需要复杂的命令行，不需要使用 Git 拉取推送，不需要用电脑本地操作。 笔记 ..</p>]]></description>
+</item>
+<item>
 <title>“默克尔先生”的真实人生</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/16/67111f28967446d5b9550bb221c194c6.html</link>
 <guid isPermaLink="false">9dc5c40f43848d1c09aade2ddcf340bb396efb4a</guid>
@@ -1830,6 +2102,22 @@
 <description><![CDATA[<p>参考人物 · 2026-12-16 20:35</p><p></p>]]></description>
 </item>
 <item>
+<title>思源 3.9.0 闪卡无法识别 HTML 块</title>
+<link>https://ld246.com/article/1797354223414</link>
+<guid isPermaLink="false">ef491cf32ddc6ec9544d0b731532d1f3fd6d4175</guid>
+<pubDate>Wed, 16 Dec 2026 12:13:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797354223414">链滴社区</source>
+<description><![CDATA[<p>bin38121cn · 链滴社区</p><p>正常文档阅读下，可以看到 kmind 导图的镜像块。如下图所示 [图片] 而在闪卡复习中，却无法正常显示 kmind 的镜像块 [图片] 怀疑是 Html 块在闪卡复习中无法正常显示</p>]]></description>
+</item>
+<item>
+<title>当前已禁用所有插件，该插件启用后仍无法使用</title>
+<link>https://ld246.com/article/1797409861140</link>
+<guid isPermaLink="false">c1df4c8039994d03b4e04d1da90e32b2f82503be</guid>
+<pubDate>Wed, 16 Dec 2026 09:38:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797409861140">链滴社区</source>
+<description><![CDATA[<p>Qiuliping · 链滴社区</p><p>软件更新之后就出现了这个问题，所有的插件都禁用了，有没有大佬可以解释一下，如何把禁用解开，插件卸载重新安装也没有用</p>]]></description>
+</item>
+<item>
 <title>索尼娅·甘地自传回顾半世纪浮沉</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/16/39c6ec4073ea4fd7a1e2bd2d4eacdc4c.html</link>
 <guid isPermaLink="false">c4838227bb22bf96588832cd03df48e54ace8d9e</guid>
@@ -1844,6 +2132,14 @@
 <pubDate>Wed, 16 Dec 2026 08:30:28 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/16/b8e4700f928044309ebcfcc070f69075.html">参考消息-四栏目</source>
 <description><![CDATA[<p>参考人物 · 2026-12-16 16:30</p><p></p>]]></description>
+</item>
+<item>
+<title>日记模板图标</title>
+<link>https://ld246.com/article/1797382717148</link>
+<guid isPermaLink="false">e7356ebd78ac940fc7c81433765265b35c498157</guid>
+<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797382717148">链滴社区</source>
+<description><![CDATA[<p>Lu9693 · 链滴社区</p><p>请问各位大佬，附件的日记模板之前可以自动识别并填写对应 XX 周的图标的，最近一个月（大概时间），不会自动使用对应 XX 周的图标了，请问需要怎么修改呢，谢谢。 [图片] [链接]</p>]]></description>
 </item>
 <item>
 <title>乌拉圭造型艺术家比奥拉：“中国极大丰富了我的艺术视野”</title>
@@ -1894,6 +2190,30 @@
 <description><![CDATA[<p>大趋势 · 2026-12-16 15:34</p><p></p>]]></description>
 </item>
 <item>
+<title>思源笔记 3.9.0 版怎么没有保存布局那个选项了？</title>
+<link>https://ld246.com/article/1797405954702</link>
+<guid isPermaLink="false">f249f048de8bc94e309cf7d855a45d9c0bfd7ccf</guid>
+<pubDate>Wed, 16 Dec 2026 07:28:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797405954702">链滴社区</source>
+<description><![CDATA[<p>zh2021 · 链滴社区</p><p>非常好用的功能，可以保存多个不同的固定布局，怎么取消了？之前建立的也没有了</p>]]></description>
+</item>
+<item>
+<title>Siyuan 在鸿蒙平板上布局细节问题</title>
+<link>https://ld246.com/article/1797388571386</link>
+<guid isPermaLink="false">c32665e7edb129ed25f8fca575fd1d847eaa8df5</guid>
+<pubDate>Wed, 16 Dec 2026 07:05:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797388571386">链滴社区</source>
+<description><![CDATA[<p>HanHaocheng · 链滴社区</p><p>环境 SiYuan 3.9.0 Kernel: go1.26.11 android/arm64 Source revision: 50865791ead04917fa871af570f3d47e470aa0fb Source time: 2026-12-10T01:26:37Z Source modified: tru ..</p>]]></description>
+</item>
+<item>
+<title>3.9.0 手动保存时增加的加载窗口比较突兀，可以恢复上版本的逻辑吗？</title>
+<link>https://ld246.com/article/1797352852276</link>
+<guid isPermaLink="false">95f5d07e7eb199001679db3ae2cf76807dc25e36</guid>
+<pubDate>Wed, 16 Dec 2026 05:59:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797352852276">链滴社区</source>
+<description><![CDATA[<p>chenchen123 · 链滴社区</p><p>感觉 3.9.0 手动保存的加载窗口好奇怪，有些突兀。可以恢复到 3.8.9 版本的页面吗？直接选择手动上传本地数据，成功之后自动退出这个机制就蛮好的。 [图片] [图片] [图片]</p>]]></description>
+</item>
+<item>
 <title>微软高管警告：人工智能正用人类无法理解的语言交流</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/16/07d63fe4846a44509cf3f1f3b9ead28b.html</link>
 <guid isPermaLink="false">ed16d7b883c652437c21561147681051ce960208</guid>
@@ -1926,12 +2246,44 @@
 <description><![CDATA[<p>大趋势 · 2026-12-16 12:34</p><p></p>]]></description>
 </item>
 <item>
+<title>agent 管理模板功能反馈</title>
+<link>https://ld246.com/article/1797392903822</link>
+<guid isPermaLink="false">f71e376165dcccdf2aafd6a3220811bb0042dc4c</guid>
+<pubDate>Wed, 16 Dec 2026 04:08:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797392903822">链滴社区</source>
+<description><![CDATA[<p>zhang3050 · 链滴社区</p><p>背景 我今天想用思源内置 agent 管理一下之前整理的一大堆模板，想让它直接把某个模板里的内容替换掉时，agent 跟我说无法修改，替换。 下面是让它给的反馈结论 AI 结论 结论： 目前 AI Agent 的模板管理能力只能完整覆盖模板根目录，不支持管理 data/templates 子目录里的模板。 具体表现：  ..</p>]]></description>
+</item>
+<item>
 <title>港媒：中印关系新篇章有望在市场上书写</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/16/5c51eb9f4e734f3783c0729176d8521d.html</link>
 <guid isPermaLink="false">f254c0b83fdd8246e6fbbbafe767776f40f1b4bc</guid>
 <pubDate>Wed, 16 Dec 2026 03:22:27 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/16/5c51eb9f4e734f3783c0729176d8521d.html">参考消息 · 观点篇</source>
 <description><![CDATA[<p>论道中国 · 2026-12-16 11:22</p><p></p>]]></description>
+</item>
+<item>
+<title>建议优化数据库子条目的筛选逻辑，支持仅筛选父条目</title>
+<link>https://ld246.com/article/1797323075075</link>
+<guid isPermaLink="false">1de34693bccb39f985cfa357c1cd8dcbe849f454</guid>
+<pubDate>Wed, 16 Dec 2026 03:14:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797323075075">链滴社区</source>
+<description><![CDATA[<p>biflow · 链滴社区</p><p>目前的问题 在使用数据库进行任务管理时，通常会设置筛选条件为「状态不包含已完成」。目前思源的筛选条件会同时作用于父条目和子条目，导致子任务一旦完成，就会立即从当前视图中消失，即使其所属的父任务仍在进行中。 随着子任务陆续完成，父任务下的内容越来越少，无法直观地了解整个任务的完成进度，也不方便回顾已经完成的工作。 优化建 ..</p>]]></description>
+</item>
+<item>
+<title>3.9.1 版本的默认主题有变化，大家觉得目前更好还是新版更好？</title>
+<link>https://ld246.com/article/1797246744061</link>
+<guid isPermaLink="false">14a31f8ad255ef0b336fb7e819eb92f65b24d426</guid>
+<pubDate>Wed, 16 Dec 2026 03:11:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797246744061">链滴社区</source>
+<description><![CDATA[<p>Cavendish · 链滴社区</p><p>如果喜欢目前界面更多，可能会回调部分改动 [poll1797246806073] 目前文档页面 [图片] 目前设置页面 [图片] 新版文档页面 [图片] 新版设置页面 [图片]</p>]]></description>
+</item>
+<item>
+<title>编辑当下文档，鼠标点击下方或上方某一行，页面乱动如何关闭</title>
+<link>https://ld246.com/article/1797316278438</link>
+<guid isPermaLink="false">e58f64ab433fa147f858b85baee561429c68bd75</guid>
+<pubDate>Wed, 16 Dec 2026 02:20:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797316278438">链滴社区</source>
+<description><![CDATA[<p>baobaohulu · 链滴社区</p><p>编辑当下文档，鼠标点击下方或上方某一行，页面乱动如何关闭 选择文档时，页面也会乱动，请问如何关闭，苦恼ing、 试了很多次，感觉不是编辑器的问题 [图片]</p>]]></description>
 </item>
 <item>
 <title>新华时评：宏观政策有为，治理效能向优</title>
@@ -1942,12 +2294,28 @@
 <description><![CDATA[<p>政策解读 · 2026.12.16</p><p>新华社北京12月15日电 题：宏观政策有为，治理效能向优 新华社记者吴雨 日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。宏观政策积...</p>]]></description>
 </item>
 <item>
+<title>我用 workbuddy + 思源笔记 + 任务笔记管理插件「助力学习与日常管理」</title>
+<link>https://ld246.com/article/1797319809009</link>
+<guid isPermaLink="false">2240518c2345473a56190f6af135ba3aded43960</guid>
+<pubDate>Wed, 16 Dec 2026 01:38:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797319809009">链滴社区</source>
+<description><![CDATA[<p>accumulate · 链滴社区</p><p>workbuddy+ 思源笔记用法「助力学习与任务管理」 workbuddy 与思源笔记闪卡 workbuddy 与思源笔记与任务笔记管理插件 文中的数字截至 2026-12-14，之后还会涨。看机制就好，不用记数字。 准备工具   这套东西靠三个工具撑着：思源笔记 + 闪卡、任务笔记管理插件、workbuddy+ 思 ..</p>]]></description>
+</item>
+<item>
 <title>持之以恒推进全面从严管党治检 履行好国家法律监督机关职责——访最高人民检察院党组副书记、分管日常工作的副检察长童建明</title>
 <link>https://www.gov.cn/zhengce/202612/content_7089079.htm</link>
 <guid isPermaLink="false">db40339278d06df23e3e0aca013f1a1ec4c5ee56</guid>
 <pubDate>Wed, 16 Dec 2026 00:45:00 +0000</pubDate>
 <source url="https://www.gov.cn/zhengce/202612/content_7089079.htm">国务院政策文件库</source>
 <description><![CDATA[<p>政策解读 · 2026.12.16</p><p>问：党的二十届五中全会审议通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》）明确提出，“增强党性是全面从严治党的根本性任务”。检察机关对此如何理解领会落实？ 答：党的...</p>]]></description>
+</item>
+<item>
+<title>有关思源 v3.9.0 S3 的同步问题</title>
+<link>https://ld246.com/article/1797249684454</link>
+<guid isPermaLink="false">cc83850edb12dd5ee6f4974aae914c12552be7da</guid>
+<pubDate>Tue, 15 Dec 2026 15:39:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797249684454">链滴社区</source>
+<description><![CDATA[<p>gzkemays · 链滴社区</p><p>看了几个帖子目前已经知道 The specified key does not exist 的原因了，但是目前按照新的处理方式是在 bucket 根目录下创建 respo 文件夹，我有办法可以像我之前一样存放到自定义好的文件夹里面吗？ 我看「云端同步目录」里也没有可以选择的目录，是否可以追加 object 路径？还是说 ..</p>]]></description>
 </item>
 <item>
 <title>《新闻联播》 20261215 21:00</title>
@@ -1979,12 +2347,28 @@
 （《新闻联播》 20261215 21:00）</p>]]></description>
 </item>
 <item>
+<title>闪卡体验吐槽</title>
+<link>https://ld246.com/article/1797331372340</link>
+<guid isPermaLink="false">fc7b62bd9d231b8602180f650ac761c48edfb667</guid>
+<pubDate>Tue, 15 Dec 2026 11:42:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797331372340">链滴社区</source>
+<description><![CDATA[<p>203279085 · 链滴社区</p><p>闪卡功能建议 用 /多行卡 创建后仍只有一个答案条目，要多要点还得重选多个段落块重新制卡；那“创建多行卡”这一步意义何在？我完全可以不建卡，直接写好几段再设置为多行卡。建议要么让 /多行卡 支持直接添加多个要点，要么明确区分多行卡与问答卡各自的价值。</p>]]></description>
+</item>
+<item>
 <title>国务院关于《国家重要江河（太湖）流域防洪规划》的批复</title>
 <link>https://www.gov.cn/zhengce/zhengceku/202612/content_7089019.htm</link>
 <guid isPermaLink="false">d12db177b715aea59f2ff1b3f2d2b65bc0c0351d</guid>
 <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
 <source url="https://www.gov.cn/zhengce/zhengceku/202612/content_7089019.htm">国务院政策文件库</source>
 <description><![CDATA[<p>国务院文件 · 国务院 · 国函〔2026〕125号 · 2026.12.15</p><p>国务院关于《国家重要江河（太湖） 流域防洪规划》的批复 国函〔2026〕125号 上海市、江苏省、浙江省、安徽省人民政府，国家发展改革委、财政部、自然资源部、生态环境部、水利部、应急管理部： 《水利部...</p>]]></description>
+</item>
+<item>
+<title>更新 3.9.0 后 S3 无法同步</title>
+<link>https://ld246.com/article/1797332258338</link>
+<guid isPermaLink="false">3652016ded6545fbb8cf98557bf6e15f5c49427d</guid>
+<pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797332258338">链滴社区</source>
+<description><![CDATA[<p>kagamiku · 链滴社区</p><p>[图片] 更新后 Windows、安卓手机和平板都出现这样的同步错误，存储桶还在用，里面有余额</p>]]></description>
 </item>
 <item>
 <title>重构中世纪非洲历史版图——评法国学者新书《中世纪非洲社会》</title>
@@ -2083,6 +2467,22 @@
 <description><![CDATA[<p>产经 · 2026-12-15 15:41</p><p></p>]]></description>
 </item>
 <item>
+<title>思源官网加了动画后，cpu 疯狂转，直接卡死</title>
+<link>https://ld246.com/article/1797219440995</link>
+<guid isPermaLink="false">1b73369c8a4a19ade675e7e879a3d87b9b71530a</guid>
+<pubDate>Tue, 15 Dec 2026 07:12:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797219440995">链滴社区</source>
+<description><![CDATA[<p>mozhu · 链滴社区</p><p>不知道加了干嘛。暂停播放动画也是滚一下卡一下</p>]]></description>
+</item>
+<item>
+<title>v3.9 不支持文档树复习闪卡了吗？能不能把这个功能回档回来呢</title>
+<link>https://ld246.com/article/1797258790535</link>
+<guid isPermaLink="false">f3fa7838726fd9db7a305a0ed1e1111bef7cd78f</guid>
+<pubDate>Tue, 15 Dec 2026 06:54:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797258790535">链滴社区</source>
+<description><![CDATA[<p>supperheart · 链滴社区</p><p>[图片] 之前用渐进阅读插件都是在文档下面做闪卡文档，然后用文档树复习，现在用不了了，希望能回档这个功能</p>]]></description>
+</item>
+<item>
 <title>美媒文章：霍尔木兹海峡危机改写能源安全定义</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/15/fb451827b2394b1da2ca35192c6eccf4.html</link>
 <guid isPermaLink="false">2227e27729294cf0b0a546f4967b338b4501008b</guid>
@@ -2099,12 +2499,44 @@
 <description><![CDATA[<p>论道中国 · 2026-12-15 14:16</p><p></p>]]></description>
 </item>
 <item>
+<title>思源笔记垃圾回收站在哪？找不到哇</title>
+<link>https://ld246.com/article/1797248419997</link>
+<guid isPermaLink="false">60e33c4f36c15c1bfab076bccab7626efb77e1cd</guid>
+<pubDate>Tue, 15 Dec 2026 05:45:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797248419997">链滴社区</source>
+<description><![CDATA[<p>Napa5 · 链滴社区</p><p>思源笔记垃圾回收站在哪？ 找不到哇</p>]]></description>
+</item>
+<item>
+<title>看了油管的思源宣传视频，英文名是不是读错了</title>
+<link>https://ld246.com/article/1797313191457</link>
+<guid isPermaLink="false">b5c783e473535f7eef8e2d8eb2b9c0f5517e0e43</guid>
+<pubDate>Tue, 15 Dec 2026 05:39:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797313191457">链滴社区</source>
+<description><![CDATA[<p>jimmylanny · 链滴社区</p><p>从思源官网能找到思源的油管官号，看了开头。 ai 是不是读不了 siyuan 的拼音，听上去像“斯一隆”，有点生草 链接：[链接]</p>]]></description>
+</item>
+<item>
+<title>思源笔记更新 3.9.0 后同步失败</title>
+<link>https://ld246.com/article/1797309589401</link>
+<guid isPermaLink="false">5815fcbf7b3666482614ff491653e41e3f719e03</guid>
+<pubDate>Tue, 15 Dec 2026 04:42:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797309589401">链滴社区</source>
+<description><![CDATA[<p>kagamiku · 链滴社区</p><p>更新后 windows 和安卓手机、平板都报错，不能同步 [图片]</p>]]></description>
+</item>
+<item>
 <title>Nihao China App：从“来华第一步”到“全旅程” 中国银联携Nihao China App亮相2026中国国际旅游交易会</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/15/f3f2a27bccfa420eac447c45719873d9.html</link>
 <guid isPermaLink="false">24ea7d04be4a0ee8ee6363bf95fbfc6fed1b01f6</guid>
 <pubDate>Tue, 15 Dec 2026 03:50:46 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/15/f3f2a27bccfa420eac447c45719873d9.html">参考消息-四栏目</source>
 <description><![CDATA[<p>产经 · 2026-12-15 11:50</p><p></p>]]></description>
+</item>
+<item>
+<title>思源笔记 3.8.6 mac 版无法同步</title>
+<link>https://ld246.com/article/1797298766119</link>
+<guid isPermaLink="false">c08ba947f95aa125286184ea08d85f7de83376cc</guid>
+<pubDate>Tue, 15 Dec 2026 03:14:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797298766119">链滴社区</source>
+<description><![CDATA[<p>xiyoufang1 · 链滴社区</p><p>退出软件时，突然弹出提示如下： 同步失败：数据仓库密钥不正确，无法解密云端数据。如需重新输入密钥，请先在 [设置 - 账号与同步 - 本地数据仓库 - 数据仓库密钥] 中重置数据仓库，然后导入正确的密钥 (Provider: S3) v3.8.6 重置数据仓库以后，点“通过密码生成密钥”,输入之前的密码生成了秘钥， 依 ..</p>]]></description>
 </item>
 <item>
 <title>美“火星奥德赛”号探测器服役25年后任务终止</title>
@@ -2315,6 +2747,14 @@
 <description><![CDATA[<p>《求是》2026年第24期 · 2026-12-15</p>]]></description>
 </item>
 <item>
+<title>3.8.12 版本内置思维导图导出 pdf 无法显示</title>
+<link>https://ld246.com/article/1797224328693</link>
+<guid isPermaLink="false">6a02150f7aa242f197ecc6dc55103e71307ab964</guid>
+<pubDate>Mon, 14 Dec 2026 15:29:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797224328693">链滴社区</source>
+<description><![CDATA[<p>nowhereman · 链滴社区</p><p>自带无序列表转思维导图导出到 pdf 后，无法显示，版本 3.8.12，最新版改进了么？ [图片]</p>]]></description>
+</item>
+<item>
 <title>新华时评：以改革之力助推转型发展</title>
 <link>https://www.gov.cn/zhengce/202612/content_7088813.htm</link>
 <guid isPermaLink="false">49118ef1513f04ab84666e55dfb41b922b813835</guid>
@@ -2388,6 +2828,14 @@
 （《新闻联播》 20261214 21:00）</p>]]></description>
 </item>
 <item>
+<title>3.9.1alpha12 拖拽图片插入文档图片展示尺寸会变小</title>
+<link>https://ld246.com/article/1797249990701</link>
+<guid isPermaLink="false">928f5e7a84176ebe94d50bb3b4c59f36e5651309</guid>
+<pubDate>Mon, 14 Dec 2026 12:48:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797249990701">链滴社区</source>
+<description><![CDATA[<p>moonaileen · 链滴社区</p><p>使用 /资源 方式插入图片依然是正常的尺寸 但当使用拖拽的方式插入图片时，展示尺寸会变小，还需要自己手动放大 请看录屏 [视频]</p>]]></description>
+</item>
+<item>
 <title>关于调整消费税征收环节等有关事项的公告</title>
 <link>https://www.gov.cn/zhengce/zhengceku/202612/content_7088787.htm</link>
 <guid isPermaLink="false">709077f74ca35632ee7e55a2cb20f1fc0632abf9</guid>
@@ -2404,12 +2852,36 @@
 <description><![CDATA[<p>政策解读 · 2026.12.14</p><p>近日，财政部、海关总署、税务总局发布了《关于调整消费税征收环节等有关事项的公告》（以下简称《公告》）。财政部、海关总署、税务总局有关司负责人就此回答了记者提问： 一、调整消费税部分应税品目的征收环节、...</p>]]></description>
 </item>
 <item>
+<title>光标在标题中异常</title>
+<link>https://ld246.com/article/1797232542616</link>
+<guid isPermaLink="false">d45d122fc019ad536193a105d0e465bbbb2a2936</guid>
+<pubDate>Mon, 14 Dec 2026 10:43:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797232542616">链滴社区</source>
+<description><![CDATA[<p>haotao · 链滴社区</p><p>这个咋解决 [图片]</p>]]></description>
+</item>
+<item>
 <title>聚焦中央经济工作会议｜中央财办有关负责同志详解2026年中央经济工作会议精神</title>
 <link>https://www.gov.cn/zhengce/202612/content_7088743.htm</link>
 <guid isPermaLink="false">73f01eab27932c719025eed1b87df5dfff6db3e1</guid>
 <pubDate>Mon, 14 Dec 2026 09:41:00 +0000</pubDate>
 <source url="https://www.gov.cn/zhengce/202612/content_7088743.htm">国务院政策文件库</source>
 <description><![CDATA[<p>政策解读 · 2026.12.14</p><p>新华社北京12月14日电 题：中央财办有关负责同志详解2026年中央经济工作会议精神 新华社记者 中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工...</p>]]></description>
+</item>
+<item>
+<title>单词学习插件“词林”更新支持思源原生闪卡啦！</title>
+<link>https://ld246.com/article/1797236394222</link>
+<guid isPermaLink="false">669a98494bbbcd6f6e61435fe2a0fa230bc05d68</guid>
+<pubDate>Mon, 14 Dec 2026 08:19:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797236394222">链滴社区</source>
+<description><![CDATA[<p>kedaji · 链滴社区</p><p>缘起 我，一个不断尝试学习英语又不断放弃的人。 交了很多外国朋友，但是英语口语水平只能说堪比国外 6 岁小孩 （错误的，没有那么强） 如果说学习是一个需要坚持不断前行的旅途，那么学习英语对我来说就是枯燥乏味且又臭又长的迷宫。 总是在某个无所事事的时间段重燃对英语学习的热情，又总在坚持一段时间后放弃——就像在迷宫中迷失了 ..</p>]]></description>
+</item>
+<item>
+<title>特性会员变成新手，无法选择 S3 同步</title>
+<link>https://ld246.com/article/1797231493814</link>
+<guid isPermaLink="false">5f531ad5311ec9d54ee38078aec2d278bef0edcb</guid>
+<pubDate>Mon, 14 Dec 2026 07:08:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797231493814">链滴社区</source>
+<description><![CDATA[<p>ZHBL · 链滴社区</p><p>升级 3.9.0 后特性会员变成新手了，数据同步无法选择中 S3 同步，怎么恢复？</p>]]></description>
 </item>
 <item>
 <title>人力资源社会保障部 中央网信办 中央编办 工业和信息化部 公安部 民政部 市场监管总局关于加强职业技能评价协同监管的通知</title>
@@ -2420,12 +2892,52 @@
 <description><![CDATA[<p>部门文件 · 人力资源社会保障部 中央网信办 中央编办 工业和信息化部 公安部 民政部 市场监管总局 · 人社部发〔2026〕84号 · 2026.12.14</p><p>人力资源社会保障部 中央网信办 中央编办 工业和信息化部 公安部 民政部 市场监管总局关于加强职业技能评价协同监管的通知 人社部发〔2026〕84号 各省、自治区、直辖市及新疆生产建设兵团人力资源社会...</p>]]></description>
 </item>
 <item>
+<title>求笔记粘贴后图片不显示的解决方法</title>
+<link>https://ld246.com/article/1797226460028</link>
+<guid isPermaLink="false">5df9e7c1676706339af36ec72fde2242b5e49321</guid>
+<pubDate>Mon, 14 Dec 2026 06:35:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797226460028">链滴社区</source>
+<description><![CDATA[<p>10911 · 链滴社区</p><p>全选复制后粘贴到其他支持 markdown 格式的笔记中（用于分享），图片不显示，手动一个个下载再粘贴非常麻烦，有什么解决方案吗？因为有 GIF 动图，做了动画演示。 有没有什么插件，手动一个个复制也比下载、再 copy 过去快</p>]]></description>
+</item>
+<item>
+<title>3.9.0 docker 版点击同步、数据库页签等按钮无反应或反应慢</title>
+<link>https://ld246.com/article/1797229768911</link>
+<guid isPermaLink="false">e6f2bf0712127ff161488fce71b0d373b34fbf9d</guid>
+<pubDate>Mon, 14 Dec 2026 06:29:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797229768911">链滴社区</source>
+<description><![CDATA[<p>fcloud · 链滴社区</p><p>[视频] 一开始点击无反应，后来多次重启 docker 后，点击有反应了，但非常慢，如上录屏。 也可能是我的 docker 主机问题，但以前从未出现过类似问题。</p>]]></description>
+</item>
+<item>
+<title>思源 v3.9.0 版本 同步失败</title>
+<link>https://ld246.com/article/1797221876424</link>
+<guid isPermaLink="false">9f2ae0f26d180e166f6852fc5d1808cb567b6db9</guid>
+<pubDate>Mon, 14 Dec 2026 04:40:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797221876424">链滴社区</source>
+<description><![CDATA[<p>Clymer · 链滴社区</p><p>[图片] 每次打开思源笔记的时候，Windows 端和 Android 端都会弹窗出这个提示，但是可以去点击同步图标进行同步。</p>]]></description>
+</item>
+<item>
+<title>数据库父子条目显示及交互优化建议</title>
+<link>https://ld246.com/article/1797215620359</link>
+<guid isPermaLink="false">a0cc292aadba32552a58ab835b8cb548a1ca49d5</guid>
+<pubDate>Mon, 14 Dec 2026 03:40:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797215620359">链滴社区</source>
+<description><![CDATA[<p>biflow · 链滴社区</p><p>1. 取消无子条目时的实心圆点 目前开启父子条目功能后，所有没有子条目的条目前都会显示一个实心圆点（如图一红色箭头所示）。尤其是在数据库中仅有少量条目存在父子关系时，大量的实心圆点显得比较冗余。 建议参考 Notion 的设计，取消实心圆点，保留原有的缩进及图标占位，使界面更加简洁。 [图片] 2. 增加快速新建子条目 ..</p>]]></description>
+</item>
+<item>
 <title>步长制药荣膺北京市科学技术进步奖一等奖</title>
 <link>https://ckxxapp.ckxx.net/pages/2026/12/14/2bd8f76f2eaf464dbfefdff3e4e4a680.html</link>
 <guid isPermaLink="false">f0a1e48623a7d402f1fcb206a8d6b1728044f3a2</guid>
 <pubDate>Mon, 14 Dec 2026 03:10:08 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/14/2bd8f76f2eaf464dbfefdff3e4e4a680.html">参考消息-四栏目</source>
 <description><![CDATA[<p>产经 · 2026-12-14 11:10</p><p></p>]]></description>
+</item>
+<item>
+<title>快捷键无法导出</title>
+<link>https://ld246.com/article/1797215988846</link>
+<guid isPermaLink="false">82b67c50e3fb50c70ff380b588544ff0b7f8e3e9</guid>
+<pubDate>Mon, 14 Dec 2026 03:06:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797215988846">链滴社区</source>
+<description><![CDATA[<p>PermanentJJT · 链滴社区</p><p>应该可以将一台机器上的快捷键能够导出一个文件，这样在其他电脑上也可进行快捷键的同步，或者直接实现多机快捷键同步也可</p>]]></description>
 </item>
 <item>
 <title>日报社论：高市美化侵略战争非常危险</title>
