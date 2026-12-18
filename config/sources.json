@@ -64,6 +64,14 @@
       "keywords": []
     },
     {
+      "id": "xwlb",
+      "type": "xwlb",
+      "title": "新闻联播",
+      "url": "https://tv.cctv.com/lm/xwlb/",
+      "api": "https://api.cntv.cn/NewVideo/getVideoListByColumn?id=TOPC1451528971114112&n=20&sort=desc&p=1&mode=0&serviceId=tvcctv",
+      "keywords": []
+    },
+    {
       "id": "ckxx",
       "type": "ckxx",
       "title": "参考消息 · 观点篇",
