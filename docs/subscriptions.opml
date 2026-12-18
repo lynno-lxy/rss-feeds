@@ -6,6 +6,7 @@
 <outline type="rss" text="国务院政策文件库" title="国务院政策文件库" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml" />
 <outline type="rss" text="《求是》杂志" title="《求是》杂志" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/qiushi.xml" />
 <outline type="rss" text="人民日报" title="人民日报" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/rmrb.xml" />
+<outline type="rss" text="新闻联播" title="新闻联播" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/xwlb.xml" />
 <outline type="rss" text="参考消息 · 观点篇" title="参考消息 · 观点篇" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/ckxx.xml" />
 </body>
 </opml>
