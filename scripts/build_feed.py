@@ -461,6 +461,51 @@ def fetch_xhwz(src: dict) -> list[dict]:
     return out
 
 
+def fetch_ld246(src: dict) -> list[dict]:
+    """链滴社区（ld246.com）：抓 /recent 最新页的多页服务端渲染 HTML。
+
+    卡片 li.article-list__item：标题 h2 a、链接、摘要 a.article-list__abstract、
+    作者头像 div[aria-name]、精确发布时间在 a.article-list__date 的 aria-label（北京时间）。
+    分页为 /recent?p=N（每页 32 条）。日期补 +08:00 后转 UTC。
+    """
+    base = "https://ld246.com"
+    pages = int(src.get("pages", 2))
+    out: list[dict] = []
+    seen: set[str] = set()
+    for p in range(1, pages + 1):
+        url = "%s/recent?p=%d" % (base, p)
+        soup = BeautifulSoup(get_html(url), "html.parser")
+        cards = soup.select("li.article-list__item")
+        if not cards:
+            continue
+        for li in cards:
+            a = li.select_one("h2 a[href*='/article/']")
+            if not a:
+                continue
+            link = a.get("href", "")
+            if link in seen:
+                continue
+            title = clean_text(a.get_text(" ", strip=True))
+            if len(title) < 2:
+                continue
+            seen.add(link)
+            abstract = li.select_one("a.article-list__abstract")
+            desc_text = clean_text(abstract.get_text(" ", strip=True)) if abstract else ""
+            author_el = li.select_one("div[aria-name]")
+            author = clean_text(author_el.get("aria-name", "")) if author_el else ""
+            date_el = li.select_one("a.article-list__date[aria-label]")
+            stamp = date_el.get("aria-label", "").strip() if date_el else ""
+            if stamp and "+" not in stamp and stamp[-1] != "Z":
+                stamp += "+08:00"  # 链滴时间为北京时间
+            published = parse_dt(stamp)
+            meta = " · ".join(x for x in [author, "链滴社区"] if x)
+            desc = "<p>%s</p>" % html_lib.escape(meta)
+            if desc_text:
+                desc += "<p>%s</p>" % html_lib.escape(desc_text)
+            out.append(build_item(src, title, link, desc, published))
+    return out
+
+
 FETCHERS = {
     "rss": fetch_rss,
     "scrape": fetch_scrape,
@@ -470,6 +515,7 @@ FETCHERS = {
     "xwlb": fetch_xwlb,
     "ckxx": fetch_ckxx,
     "xhwz": fetch_xhwz,
+    "ld246": fetch_ld246,
 }
 
 
