@@ -188,10 +188,59 @@ def fetch_gov_policy(src: dict) -> list[dict]:
     return out
 
 
+def fetch_qstheory(src: dict) -> list[dict]:
+    """求是网：扫描首页与各栏目页，按 /YYYYMMDD/32位hash/c.html 提取文章。
+
+    标题取同一 URL 下最短的锚文本（避开列表里的摘要长句），日期直接来自 URL，
+    因此不依赖列表页 DOM 结构，也不额外请求文章详情页。
+    """
+    pat = re.compile(r"/(\d{8})/[0-9a-f]{32}/c\.html")
+    found: dict[str, list[tuple[str, str]]] = {}
+    pages = src.get("pages") or [src["url"]]
+    for page in pages:
+        url = page if isinstance(page, str) else page["url"]
+        label = "" if isinstance(page, str) else (page.get("label") or "")
+        try:
+            resp = SESSION.get(url, timeout=TIMEOUT)
+            resp.raise_for_status()
+        except Exception as exc:
+            print("  跳过栏目 %s: %s" % (url, exc), file=sys.stderr)
+            continue
+        soup = BeautifulSoup(resp.content.decode("utf-8", errors="replace"), "html.parser")
+        for a in soup.find_all("a", href=True):
+            full = urljoin(url, a["href"])
+            m = pat.search(full)
+            if not m:
+                continue
+            title = clean_text(a.get_text(" ", strip=True))
+            if len(title) < 6:
+                continue
+            found.setdefault(full, []).append((title, label))
+    out = []
+    for link, cands in found.items():
+        m = pat.search(link)
+        if not m:
+            continue
+        datestr = m.group(1)
+        # 同一链接常出现「完整标题 + 摘要长句 + 短碎片」（如"李强出席会议并讲话"），
+        # 先排除过短碎片，再在剩余候选里取最短的，通常就是完整标题。
+        long = [c for c in cands if len(c[0]) >= 12]
+        title, label = min(long or cands, key=lambda c: len(c[0]))
+        try:
+            published = datetime.strptime(datestr, "%Y%m%d").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        meta = " · ".join(x for x in [label or "求是网", "%s-%s-%s" % (datestr[:4], datestr[4:6], datestr[6:])] if x)
+        desc = "<p>%s</p>" % html_lib.escape(meta)
+        out.append(build_item(src, title, link, desc, published))
+    return out
+
+
 FETCHERS = {
     "rss": fetch_rss,
     "scrape": fetch_scrape,
     "gov_policy": fetch_gov_policy,
+    "qstheory": fetch_qstheory,
 }
 
 
