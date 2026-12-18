@@ -188,51 +188,65 @@ def fetch_gov_policy(src: dict) -> list[dict]:
     return out
 
 
-def fetch_qstheory(src: dict) -> list[dict]:
-    """求是网：扫描首页与各栏目页，按 /YYYYMMDD/32位hash/c.html 提取文章。
+def fetch_qiushi(src: dict) -> list[dict]:
+    """《求是》杂志：目录页（按年）→ 年份页（按期）→ 期目录页 → 文章。
 
-    标题取同一 URL 下最短的锚文本（避开列表里的摘要长句），日期直接来自 URL，
-    因此不依赖列表页 DOM 结构，也不额外请求文章详情页。
+    目录页本身不含文章，只列年份；年份页列出全年各期；每期目录页列出该期全部文章。
+    文章 URL 自带出版日期（/YYYYMMDD/），无需请求文章详情页。
+    只抓最近若干期，跨年时自动回看上一年，请求数量极少。
     """
-    pat = re.compile(r"/(\d{8})/[0-9a-f]{32}/c\.html")
-    found: dict[str, list[tuple[str, str]]] = {}
-    pages = src.get("pages") or [src["url"]]
-    for page in pages:
-        url = page if isinstance(page, str) else page["url"]
-        label = "" if isinstance(page, str) else (page.get("label") or "")
-        try:
-            resp = SESSION.get(url, timeout=TIMEOUT)
-            resp.raise_for_status()
-        except Exception as exc:
-            print("  跳过栏目 %s: %s" % (url, exc), file=sys.stderr)
-            continue
-        soup = BeautifulSoup(resp.content.decode("utf-8", errors="replace"), "html.parser")
-        for a in soup.find_all("a", href=True):
-            full = urljoin(url, a["href"])
-            m = pat.search(full)
-            if not m:
+    year_pat = re.compile(r"(\d{4})年")
+    issue_pat = re.compile(r"(\d{4})年第(\d+)期")
+    art_pat = re.compile(r"/(\d{8})/[0-9a-f]{32}/c\.html")
+
+    def get(url: str) -> BeautifulSoup:
+        resp = SESSION.get(url, timeout=TIMEOUT)
+        resp.raise_for_status()
+        return BeautifulSoup(resp.content.decode("utf-8", errors="replace"), "html.parser")
+
+    def canon(url: str) -> str:
+        # 年份页里既有相对路径也有 http:// 绝对地址，统一成 https
+        return re.sub(r"^http://", "https://", url)
+
+    # 1) 目录页 → 年份入口
+    years: dict[int, str] = {}
+    for a in get(src["url"]).find_all("a", href=True):
+        m = year_pat.fullmatch(clean_text(a.get_text()))
+        if m:
+            years[int(m.group(1))] = urljoin(src["url"], a["href"])
+    if not years:
+        raise RuntimeError("目录页未找到年份入口")
+
+    # 2) 最近 N 个年份页 → 全部期号
+    issues: dict[tuple[int, int], str] = {}
+    for year in sorted(years, reverse=True)[: int(src.get("years", 2))]:
+        year_url = years[year]
+        for a in get(year_url).find_all("a", href=True):
+            m = issue_pat.search(clean_text(a.get_text()))
+            if m and int(m.group(1)) == year:
+                issues[(year, int(m.group(2)))] = canon(urljoin(year_url, a["href"]))
+    if not issues:
+        raise RuntimeError("年份页未找到任何期号")
+
+    # 3) 最近 N 期 → 文章
+    out = []
+    for key in sorted(issues, reverse=True)[: int(src.get("issues", 3))]:
+        issue_label = "%d年第%d期" % key
+        issue_url = issues[key]
+        found: dict[str, str] = {}
+        for a in get(issue_url).find_all("a", href=True):
+            full = canon(urljoin(issue_url, a["href"]))
+            if not art_pat.search(full):
                 continue
             title = clean_text(a.get_text(" ", strip=True))
-            if len(title) < 6:
-                continue
-            found.setdefault(full, []).append((title, label))
-    out = []
-    for link, cands in found.items():
-        m = pat.search(link)
-        if not m:
-            continue
-        datestr = m.group(1)
-        # 同一链接常出现「完整标题 + 摘要长句 + 短碎片」（如"李强出席会议并讲话"），
-        # 先排除过短碎片，再在剩余候选里取最短的，通常就是完整标题。
-        long = [c for c in cands if len(c[0]) >= 12]
-        title, label = min(long or cands, key=lambda c: len(c[0]))
-        try:
-            published = datetime.strptime(datestr, "%Y%m%d").replace(tzinfo=timezone.utc)
-        except ValueError:
-            continue
-        meta = " · ".join(x for x in [label or "求是网", "%s-%s-%s" % (datestr[:4], datestr[4:6], datestr[6:])] if x)
-        desc = "<p>%s</p>" % html_lib.escape(meta)
-        out.append(build_item(src, title, link, desc, published))
+            if len(title) >= 4 and full not in found:
+                found[full] = title
+        datestr = art_pat.search(issue_url).group(1)
+        published = datetime.strptime(datestr, "%Y%m%d").replace(tzinfo=timezone.utc)
+        meta = "《求是》%s · %s-%s-%s" % (issue_label, datestr[:4], datestr[4:6], datestr[6:])
+        for link, title in found.items():
+            desc = "<p>%s</p>" % html_lib.escape(meta)
+            out.append(build_item(src, title, link, desc, published))
     return out
 
 
@@ -240,7 +254,7 @@ FETCHERS = {
     "rss": fetch_rss,
     "scrape": fetch_scrape,
     "gov_policy": fetch_gov_policy,
-    "qstheory": fetch_qstheory,
+    "qiushi": fetch_qiushi,
 }
 
 
@@ -301,7 +315,8 @@ def main() -> int:
     OPML_FILE.parent.mkdir(parents=True, exist_ok=True)
 
     old_items = json.loads(ITEMS_FILE.read_text(encoding="utf-8")) if ITEMS_FILE.exists() else []
-    pool = {it["guid"]: it for it in old_items}
+    active_ids = {s["id"] for s in cfg["sources"]}
+    pool = {it["guid"]: it for it in old_items if it.get("source_id") in active_ids}
     added = 0
     cutoff = now_utc() - timedelta(days=cfg.get("max_age_days", 30))
 
