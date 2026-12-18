@@ -383,100 +383,81 @@ def fetch_ckxx(src: dict) -> list[dict]:
 
 
 def fetch_xhwz(src: dict) -> list[dict]:
-    """《新华文摘》网刊（网络版）：网刊汇总页 → 最近 N 期详情页 → 文章。
+    """《新华文摘》纸刊电子版：纸刊汇总页 → 最近 N 期 → 目录接口 → 文章。
 
-    只取「网刊/网络版」数据库，不碰纸刊（大字本）。两条线在官网完全独立：
-      网刊：netBookList.aspx → netJournalDetail.aspx?doi=<期doi> → 文章链接
-            /knReader/Default.aspx?type=2&issue=N&year=YYYY&page=P
-      纸刊：NewJournal.aspx → Getcatalog.ashx（本函数不使用）
-    netBookList 的每期条目自带年月（如"2025年12月"）；详情页按栏目分组，
-    文章 <a> 的 title 属性是完整标题，其后紧跟作者与页码。
-    网刊是稳定存量内容（更新较慢），日期用真实年月月中，避免挤占每日新闻排序。
+    官网纸刊电子版不区分大字本/小字本（那只是印刷字号，邮发代号 2-244/2-243），
+    电子版目录是同一套数据，走纸刊数据库：
+      纸刊汇总页 JournalList.aspx: 每期文本形如 "2026-12-05/年期号23/总期号851"，
+        带真实出版日期与期刊 doi（NewJournal.aspx?doi=<期doi>）
+      目录接口 /Ajax/Getcatalog.ashx?doi=<期doi> 返回栏目数组，每项含
+        Title（栏目）/ Names（标题）/ Authors（作者）/ Dois（文章 doi）
+      文章链接 /knReader/Default.aspx?doi=<文章doi>&type=11
+    出版日期用汇总页给的真实日期（比按年期推算更准确）。网刊停更，故改用纸刊。
     """
     base = "https://www.xinhuawz.com"
-    listing = get_html("%s/page/netBookList.aspx" % base)
+    listing = get_html("%s/page/JournalList.aspx" % base)
     soup = BeautifulSoup(listing, "html.parser")
     periods: list[dict] = []
     for a in soup.find_all("a", href=True):
-        href = a["href"]
-        m = re.search(r"netJournalDetail\.aspx\?doi=([0-9a-f\-]+)", href, re.I)
+        m = re.search(r"NewJournal\.aspx\?doi=([0-9a-f\-]+)", a["href"], re.I)
         if not m:
             continue
         text = clean_text(a.get_text(" ", strip=True))
-        im = re.search(r"(\d{4})年(\d{1,2})期", text)
-        # 年月通常在条目的兄弟/父级文本里，稍后统一从该 <a> 周围文本提取
-        year = int(im.group(1)) if im else 0
-        issue = int(im.group(2)) if im else 0
-        periods.append({"doi": m.group(1), "year": year, "issue": issue, "node": a})
+        dm = re.search(r"(20\d{2})-(\d{1,2})-(\d{1,2})", text)
+        im = re.search(r"年期号\s*(\d+)", text)
+        tm = re.search(r"总期号\s*(\d+)", text)
+        if not (dm and im):
+            continue
+        try:
+            pub = datetime(int(dm.group(1)), int(dm.group(2)), int(dm.group(3)), tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        periods.append({
+            "doi": m.group(1),
+            "published": pub,
+            "issue": int(im.group(1)),
+            "total": int(tm.group(1)) if tm else 0,
+        })
     if not periods:
-        raise RuntimeError("网刊汇总页未找到任何期")
+        raise RuntimeError("纸刊汇总页未找到任何期")
 
     # 期号大的在前；只取最近 N 期（默认 1）
-    periods.sort(key=lambda p: (p["year"], p["issue"]), reverse=True)
+    periods.sort(key=lambda p: p["published"], reverse=True)
+    # 同一期可能被封面/查看目录等多个链接重复引用，按 doi 去重
+    uniq: dict[str, dict] = {}
+    for p in periods:
+        uniq.setdefault(p["doi"], p)
+    periods = sorted(uniq.values(), key=lambda p: p["published"], reverse=True)
+
     out = []
     for period in periods[: int(src.get("issues", 1))]:
-        journal_doi = period["doi"]
-        year, issue = period["year"], period["issue"]
-        # 从汇总页该条目附近文本提取年月（如 2025年12月）
-        parent_text = ""
-        parent = period["node"].parent
-        if parent is not None:
-            parent_text = clean_text(parent.get_text(" ", strip=True))
-        ym = re.search(r"(20\d{2})年(\d{1,2})月", parent_text)
-        if ym:
-            pub_year, pub_month = int(ym.group(1)), int(ym.group(2))
-        elif year:
-            pub_year, pub_month = year, 1
-        else:
-            pub_year, pub_month = now_utc().year, 1
         try:
-            published = datetime(pub_year, pub_month, 15, tzinfo=timezone.utc)
-        except ValueError:
-            published = now_utc()
-
-        detail_url = "%s/page/netJournalDetail.aspx?doi=%s" % (base, journal_doi)
-        html = get_html(detail_url)
-        dsoup = BeautifulSoup(html, "html.parser")
-        issue_label = "%d年第%d期" % (year, issue) if year else "网络版"
-        section = ""
-        seen: set[str] = set()
-        # 按文档顺序遍历：栏目标题（如"政治"）与其下的文章链接交替出现
-        for el in dsoup.find_all(["a", "p", "div", "h1", "h2", "h3", "h4", "span", "td"]):
-            if el.name == "a":
-                href = el.get("href", "")
-                qm = re.search(r"knReader/Default\.aspx\?[^\"']*type=2[^\"']*", href)
-                if not qm:
+            catalog = json.loads(get_html("%s/Ajax/Getcatalog.ashx?doi=%s" % (base, period["doi"])))
+        except Exception:
+            continue
+        published = period["published"]
+        issue_label = "%d年第%d期" % (published.year, period["issue"])
+        if period["total"]:
+            issue_label += "（总第%d期）" % period["total"]
+        for cat in catalog:
+            section = clean_text(cat.get("Title"))
+            names = cat.get("Names") or []
+            authors = cat.get("Authors") or []
+            dois = cat.get("Dois") or []
+            for idx, art_doi in enumerate(dois):
+                if not art_doi or idx >= len(names):
                     continue
-                title = clean_text(el.get("title") or el.get_text(" ", strip=True))
-                if len(title) < 4 or title.startswith("——"):
-                    # 破折号开头的是副标题，并入上一条
-                    if title.startswith("——") and out:
-                        out[-1]["title"] = (out[-1]["title"] + " " + title).strip()
+                title = clean_text(names[idx])
+                if len(title) < 4:
                     continue
-                link = urljoin(detail_url, href)
-                if link in seen:
-                    continue
-                seen.add(link)
-                # 作者/页码通常在链接所在行的文本里；剔除本行所有文章标题（含副标题）
-                row = el.parent.get_text(" ", strip=True) if el.parent else ""
-                row = clean_text(html_lib.unescape(row))
-                row = re.sub(r"\*\d+\*", " ", row)
-                for sib in el.parent.find_all("a", href=True) if el.parent else []:
-                    t = clean_text(sib.get("title") or sib.get_text(" ", strip=True))
-                    if t:
-                        row = row.replace(t, " ")
-                author = clean_text(row)[:80]
-                meta = "《新华文摘》网络版 %s · %d年%d月" % (issue_label, pub_year, pub_month)
+                link = "%s/knReader/Default.aspx?doi=%s&type=11" % (base, art_doi)
+                author = clean_text(html_lib.unescape(authors[idx])) if idx < len(authors) else ""
+                meta = "《新华文摘》%s" % issue_label
                 if section:
                     meta += " · %s" % section
                 if author:
                     meta += " · %s" % author
                 out.append(build_item(src, title, link, "<p>%s</p>" % html_lib.escape(meta), published))
-            else:
-                txt = clean_text(el.get_text(" ", strip=True))
-                # 栏目标题：短、无标点、且不含日期/页码
-                if 2 <= len(txt) <= 10 and re.fullmatch(r"[\u4e00-\u9fff]+", txt):
-                    section = txt
     return out
 
 
