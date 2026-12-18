@@ -8,5 +8,6 @@
 <outline type="rss" text="人民日报" title="人民日报" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/rmrb.xml" />
 <outline type="rss" text="新闻联播" title="新闻联播" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/xwlb.xml" />
 <outline type="rss" text="参考消息-四栏目" title="参考消息-四栏目" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/ckxx.xml" />
+<outline type="rss" text="新华文摘（网刊）" title="新华文摘（网刊）" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/xhwz.xml" />
 </body>
 </opml>
