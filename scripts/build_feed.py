@@ -382,6 +382,104 @@ def fetch_ckxx(src: dict) -> list[dict]:
     return out
 
 
+def fetch_xhwz(src: dict) -> list[dict]:
+    """《新华文摘》网刊（网络版）：网刊汇总页 → 最近 N 期详情页 → 文章。
+
+    只取「网刊/网络版」数据库，不碰纸刊（大字本）。两条线在官网完全独立：
+      网刊：netBookList.aspx → netJournalDetail.aspx?doi=<期doi> → 文章链接
+            /knReader/Default.aspx?type=2&issue=N&year=YYYY&page=P
+      纸刊：NewJournal.aspx → Getcatalog.ashx（本函数不使用）
+    netBookList 的每期条目自带年月（如"2025年12月"）；详情页按栏目分组，
+    文章 <a> 的 title 属性是完整标题，其后紧跟作者与页码。
+    网刊是稳定存量内容（更新较慢），日期用真实年月月中，避免挤占每日新闻排序。
+    """
+    base = "https://www.xinhuawz.com"
+    listing = get_html("%s/page/netBookList.aspx" % base)
+    soup = BeautifulSoup(listing, "html.parser")
+    periods: list[dict] = []
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        m = re.search(r"netJournalDetail\.aspx\?doi=([0-9a-f\-]+)", href, re.I)
+        if not m:
+            continue
+        text = clean_text(a.get_text(" ", strip=True))
+        im = re.search(r"(\d{4})年(\d{1,2})期", text)
+        # 年月通常在条目的兄弟/父级文本里，稍后统一从该 <a> 周围文本提取
+        year = int(im.group(1)) if im else 0
+        issue = int(im.group(2)) if im else 0
+        periods.append({"doi": m.group(1), "year": year, "issue": issue, "node": a})
+    if not periods:
+        raise RuntimeError("网刊汇总页未找到任何期")
+
+    # 期号大的在前；只取最近 N 期（默认 1）
+    periods.sort(key=lambda p: (p["year"], p["issue"]), reverse=True)
+    out = []
+    for period in periods[: int(src.get("issues", 1))]:
+        journal_doi = period["doi"]
+        year, issue = period["year"], period["issue"]
+        # 从汇总页该条目附近文本提取年月（如 2025年12月）
+        parent_text = ""
+        parent = period["node"].parent
+        if parent is not None:
+            parent_text = clean_text(parent.get_text(" ", strip=True))
+        ym = re.search(r"(20\d{2})年(\d{1,2})月", parent_text)
+        if ym:
+            pub_year, pub_month = int(ym.group(1)), int(ym.group(2))
+        elif year:
+            pub_year, pub_month = year, 1
+        else:
+            pub_year, pub_month = now_utc().year, 1
+        try:
+            published = datetime(pub_year, pub_month, 15, tzinfo=timezone.utc)
+        except ValueError:
+            published = now_utc()
+
+        detail_url = "%s/page/netJournalDetail.aspx?doi=%s" % (base, journal_doi)
+        html = get_html(detail_url)
+        dsoup = BeautifulSoup(html, "html.parser")
+        issue_label = "%d年第%d期" % (year, issue) if year else "网络版"
+        section = ""
+        seen: set[str] = set()
+        # 按文档顺序遍历：栏目标题（如"政治"）与其下的文章链接交替出现
+        for el in dsoup.find_all(["a", "p", "div", "h1", "h2", "h3", "h4", "span", "td"]):
+            if el.name == "a":
+                href = el.get("href", "")
+                qm = re.search(r"knReader/Default\.aspx\?[^\"']*type=2[^\"']*", href)
+                if not qm:
+                    continue
+                title = clean_text(el.get("title") or el.get_text(" ", strip=True))
+                if len(title) < 4 or title.startswith("——"):
+                    # 破折号开头的是副标题，并入上一条
+                    if title.startswith("——") and out:
+                        out[-1]["title"] = (out[-1]["title"] + " " + title).strip()
+                    continue
+                link = urljoin(detail_url, href)
+                if link in seen:
+                    continue
+                seen.add(link)
+                # 作者/页码通常在链接所在行的文本里；剔除本行所有文章标题（含副标题）
+                row = el.parent.get_text(" ", strip=True) if el.parent else ""
+                row = clean_text(html_lib.unescape(row))
+                row = re.sub(r"\*\d+\*", " ", row)
+                for sib in el.parent.find_all("a", href=True) if el.parent else []:
+                    t = clean_text(sib.get("title") or sib.get_text(" ", strip=True))
+                    if t:
+                        row = row.replace(t, " ")
+                author = clean_text(row)[:80]
+                meta = "《新华文摘》网络版 %s · %d年%d月" % (issue_label, pub_year, pub_month)
+                if section:
+                    meta += " · %s" % section
+                if author:
+                    meta += " · %s" % author
+                out.append(build_item(src, title, link, "<p>%s</p>" % html_lib.escape(meta), published))
+            else:
+                txt = clean_text(el.get_text(" ", strip=True))
+                # 栏目标题：短、无标点、且不含日期/页码
+                if 2 <= len(txt) <= 10 and re.fullmatch(r"[\u4e00-\u9fff]+", txt):
+                    section = txt
+    return out
+
+
 FETCHERS = {
     "rss": fetch_rss,
     "scrape": fetch_scrape,
@@ -390,6 +488,7 @@ FETCHERS = {
     "rmrb": fetch_rmrb,
     "xwlb": fetch_xwlb,
     "ckxx": fetch_ckxx,
+    "xhwz": fetch_xhwz,
 }
 
 
@@ -451,6 +550,7 @@ def main() -> int:
 
     old_items = json.loads(ITEMS_FILE.read_text(encoding="utf-8")) if ITEMS_FILE.exists() else []
     active_ids = {s["id"] for s in cfg["sources"]}
+    keep_ids = {s["id"] for s in cfg["sources"] if s.get("keep_forever")}
     pool = {it["guid"]: it for it in old_items if it.get("source_id") in active_ids}
     added = 0
     cutoff = now_utc() - timedelta(days=cfg.get("max_age_days", 30))
@@ -465,10 +565,17 @@ def main() -> int:
         except Exception as exc:
             print("跳过源 %s: %s" % (src["id"], exc), file=sys.stderr)
             continue
+        # replace 源：抓取成功后用本次结果整体替换该源旧条目（存量快照型源）
+        if src.get("replace"):
+            for gid in [g for g, it in pool.items() if it.get("source_id") == src["id"]]:
+                del pool[gid]
         fresh = [it for it in fetched if match_keywords(it, src.get("keywords") or [])]
+        exempt = src["id"] in keep_ids
         before = added
         for it in fresh:
-            if parse_dt(it["published"]) < cutoff or it["guid"] in pool:
+            if it["guid"] in pool:
+                continue
+            if not exempt and parse_dt(it["published"]) < cutoff:
                 continue
             pool[it["guid"]] = it
             added += 1
@@ -476,7 +583,10 @@ def main() -> int:
               (src["id"], len(fetched), len(fresh), added - before))
 
     items = sorted(pool.values(), key=lambda x: x["published"], reverse=True)
-    items = [it for it in items if parse_dt(it["published"]) >= cutoff][: cfg.get("max_items", 120)]
+    items = [
+        it for it in items
+        if it.get("source_id") in keep_ids or parse_dt(it["published"]) >= cutoff
+    ][: cfg.get("max_items", 120)]
     ITEMS_FILE.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     all_url = "%s/feeds/all.xml" % base
