@@ -668,7 +668,7 @@ def fetch_thepaper(src: dict) -> list[dict]:
             parts.append("<p>%s</p>" % html_lib.escape(summary))
         out.append(build_item(src, title, link, "".join(parts), parse_dt(stamp)))
     if not out:
-        # 所有频道都没抓到：抛错让 main 跳过本源，避免 replace 源被清空
+        # 所有频道都没抓到：抛错让 main 跳过本源，打印警告而非静默返回空
         raise RuntimeError("澎湃所有频道均未抓到内容，本次跳过以保护已有条目")
     return out
 
