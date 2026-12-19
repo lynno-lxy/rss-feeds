@@ -766,7 +766,11 @@ def main() -> int:
             build_xml(src.get("title") or src["id"], url, subset), encoding="utf-8"
         )
         feeds.append((src.get("title") or src["id"], url))
-    OPML_FILE.write_text(build_opml(cfg["feed_title"], feeds), encoding="utf-8")
+    opml_text = build_opml(cfg["feed_title"], feeds)
+    OPML_FILE.write_text(opml_text, encoding="utf-8")
+    # 同时输出 .xml 版本：GitHub Pages 对 .opml 返回 text/x-opml，部分 iOS 阅读器
+    # （如清阅）据此导入会得到空列表；.xml 返回 application/xml 可正常导入。
+    OPML_FILE.with_suffix(".xml").write_text(opml_text, encoding="utf-8")
 
     print("完成: 本次新入库 %d 条，按时间裁剪后保留 %d 条，生成 %d 个 feed" %
           (added, len(items), len(feeds)))

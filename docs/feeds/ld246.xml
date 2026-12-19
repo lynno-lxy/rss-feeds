@@ -5,8 +5,16 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 06:22:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:40:04 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>怎样在思源笔记中实现提前引用功能</title>
+<link>https://ld246.com/article/1797662099758</link>
+<guid isPermaLink="false">28a98aeb2d16ffc83efeff66bb1ceda0df1b31c5</guid>
+<pubDate>Sat, 19 Dec 2026 06:39:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797662099758">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><p>在 obsidian 中 用 [[文档名称]] 即可提前引用一个文档，即便这个文档还没有创建，这个文档创建之后，自然可以跳转到这个文档。 这个功能有什么用？ 可以提前引用未来的日记，即便日期没到这个日记还没创建。 可以引用而不必创建这个文档，当引用了几次之后再创建也不迟，也不需要考虑文档放在哪。 可以通过 api 或者 ..</p>]]></description>
+</item>
 <item>
 <title>社区客户端 CLI 文档</title>
 <link>https://ld246.com/article/1797652018580</link>
