@@ -55,15 +55,6 @@
       "keywords": []
     },
     {
-      "id": "rmrb",
-      "type": "rmrb",
-      "title": "人民日报",
-      "url": "https://paper.people.com.cn/rmrb/pc/layout/202612/18/node_01.html",
-      "days": 2,
-      "skip_sections": ["广告"],
-      "keywords": []
-    },
-    {
       "id": "xwlb",
       "type": "xwlb",
       "title": "新闻联播",
@@ -79,6 +70,7 @@
       "api": "https://www.cankaoxiaoxi.com/json/channel/{alias}/list.json",
       "channels": ["guandian", "kejiyy", "wenhualy", "cj"],
       "limit": 50,
+      "refresh_desc": true,
       "keywords": []
     },
     {
@@ -95,6 +87,15 @@
       "title": "链滴社区",
       "url": "https://ld246.com",
       "pages": 2,
+      "keywords": []
+    },
+    {
+      "id": "thepaper",
+      "type": "thepaper",
+      "title": "澎湃新闻-要闻",
+      "url": "https://www.thepaper.cn/",
+      "channel_id": 25950,
+      "pages": 3,
       "keywords": []
     }
   ]

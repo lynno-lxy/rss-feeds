@@ -5,8 +5,16 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 01:18:42 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:22:19 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>社区客户端 CLI 文档</title>
+<link>https://ld246.com/article/1797652018580</link>
+<guid isPermaLink="false">a711b0c4e83746e98d4bb10584ae755b9fe71240</guid>
+<pubDate>Sat, 19 Dec 2026 05:24:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797652018580">链滴社区</source>
+<description><![CDATA[<p>88250 · 链滴社区</p><p>概述 [链接] 是一个使用 Go 语言开发的社区命令行工具，支持通过命令行阅读帖子、发帖、回帖、发表评论、上传和下载附件等操作。 除了直接在终端中使用外，也可以配合 Codex、Claude Code 等 AI Agent 使用，让 AI Agent 直接参与社区讨论，协助处理问题反馈、分析复现案例等。 目前支持以下两 ..</p>]]></description>
+</item>
 <item>
 <title>“全选”快捷键 ctrl+a 的建议</title>
 <link>https://ld246.com/article/1797599419685</link>

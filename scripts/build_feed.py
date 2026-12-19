@@ -17,6 +17,7 @@ from xml.sax.saxutils import escape, quoteattr
 import feedparser
 import requests
 from bs4 import BeautifulSoup
+from concurrent.futures import ThreadPoolExecutor
 from dateutil import parser as dateparser
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -343,19 +344,46 @@ def fetch_xwlb(src: dict) -> list[dict]:
     return out
 
 
-def fetch_ckxx(src: dict) -> list[dict]:
-    """参考消息网栏目：直接读取栏目列表 JSON（/json/channel/{alias}/list.json）。
+def _js_unescape(raw: str) -> str:
+    """反转义 JS 双引号字符串里的内容（如 var contentTxt = "..."）。"""
+    return (raw.replace("\\/", "/").replace('\\"', '"')
+               .replace("\\n", "\n").replace("\\r", "").replace("\\\\", "\\"))
 
-    页面是 hash 路由的 SPA，但每个栏目有现成的静态列表接口，无需模拟前端。
-    支持 channels 列多个栏目合并成一个源；单栏目时沿用 api 字段。
-    列表 50 条约覆盖两周；publishTime 为北京时间，解析时显式补 +08:00。
+
+def fetch_ckxx_body(url: str) -> str:
+    """抓参考消息原文页，从内联脚本的 contentTxt 变量提取正文 HTML。
+
+    列表接口只给一句摘要，正文以 `var contentTxt = "<p>...</p>"` 内嵌在页面里。
+    抓不到时返回空串，由调用方降级为列表摘要，不影响出条。
+    """
+    try:
+        resp = SESSION.get(url, timeout=TIMEOUT)
+        if resp.status_code != 200:
+            return ""
+        m = re.search(r'var\s+contentTxt\s*=\s*"(.*?)"\s*;', resp.text, re.S)
+        if not m:
+            return ""
+        body = _js_unescape(m.group(1)).strip()
+        # 去掉末尾残留的转义反斜杠等噪声
+        return body if len(re.sub(r"<[^>]+>", "", body).strip()) >= 20 else ""
+    except Exception:
+        return ""
+
+
+def fetch_ckxx(src: dict) -> list[dict]:
+    """参考消息网栏目：列表 JSON（/json/channel/{alias}/list.json）+ 原文全文。
+
+    页面是 hash 路由的 SPA，每个栏目有现成的静态列表接口。
+    列表只给一句摘要，正文内嵌在原文页的 contentTxt 变量里，并发抓取写进 RSS，
+    让阅读器内直接可读全文；失败则降级为列表摘要。
+    支持 channels 列多个栏目合并成一个源；publishTime 为北京时间，显式补 +08:00。
     """
     channels = src.get("channels") or []
     apis = (
         [(alias, src["api"].format(alias=alias)) for alias in channels]
         if channels else [(None, src["api"])]
     )
-    out = []
+    records = []
     for _alias, api in apis:
         resp = SESSION.get(api, timeout=TIMEOUT)
         resp.raise_for_status()
@@ -374,11 +402,27 @@ def fetch_ckxx(src: dict) -> list[dict]:
                 clean_text(d.get("reporter")) or clean_text(d.get("author")),
                 stamp[:16],
             ] if x)
-            desc = "<p>%s</p><p>%s</p>" % (
-                html_lib.escape(meta),
-                html_lib.escape(clean_text(d.get("description"))),
-            )
-            out.append(build_item(src, title, link, desc, parse_dt(stamp)))
+            summary = clean_text(d.get("description"))
+            records.append((title, link, meta, summary, parse_dt(stamp)))
+
+    # 并发抓正文（列表本身很快，正文每篇一个请求但耗时极短）
+    bodies = [""] * len(records)
+    with ThreadPoolExecutor(max_workers=8) as pool_ex:
+        futs = {pool_ex.submit(fetch_ckxx_body, rec[1]): i for i, rec in enumerate(records)}
+        for fut, i in futs.items():
+            try:
+                bodies[i] = fut.result()
+            except Exception:
+                pass
+
+    out = []
+    for (title, link, meta, summary, published), body in zip(records, bodies):
+        parts = ["<p>%s</p>" % html_lib.escape(meta)]
+        if body:
+            parts.append(body)
+        elif summary:
+            parts.append("<p>%s</p>" % html_lib.escape(summary))
+        out.append(build_item(src, title, link, "".join(parts), published))
     return out
 
 
@@ -429,7 +473,7 @@ def fetch_xhwz(src: dict) -> list[dict]:
         uniq.setdefault(p["doi"], p)
     periods = sorted(uniq.values(), key=lambda p: p["published"], reverse=True)
 
-    out = []
+    records = []
     for period in periods[: int(src.get("issues", 1))]:
         try:
             catalog = json.loads(get_html("%s/Ajax/Getcatalog.ashx?doi=%s" % (base, period["doi"])))
@@ -457,7 +501,12 @@ def fetch_xhwz(src: dict) -> list[dict]:
                     meta += " · %s" % section
                 if author:
                     meta += " · %s" % author
-                out.append(build_item(src, title, link, "<p>%s</p>" % html_lib.escape(meta), published))
+                records.append((title, link, meta, published))
+
+    # 纸刊全文只在付费阅读器中提供，网页不公开正文；本源仅提供半月刊目录。
+    out = []
+    for title, link, meta, published in records:
+        out.append(build_item(src, title, link, "<p>%s</p>" % html_lib.escape(meta), published))
     return out
 
 
@@ -506,6 +555,93 @@ def fetch_ld246(src: dict) -> list[dict]:
     return out
 
 
+def fetch_thepaper_body(cont_id: str) -> str:
+    """抓澎湃文章页，从 __NEXT_DATA__ 取正文 HTML；失败返回空串。"""
+    try:
+        # m 域名对各类 UA 均放行；www 域名对非浏览器 UA 会返回 403 WAF 拦截页
+        resp = SESSION.get(
+            "https://m.thepaper.cn/newsDetail_forward_%s" % cont_id,
+            headers={"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+                                   "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
+                                   "Mobile/15E148 Safari/604.1"},
+            timeout=TIMEOUT,
+        )
+        if resp.status_code != 200:
+            return ""
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', resp.text, re.S)
+        if not m:
+            return ""
+        detail = json.loads(m.group(1))["props"]["pageProps"]["detailData"]["contentDetail"]
+        return (detail.get("content") or "").strip()
+    except Exception:
+        return ""
+
+
+def fetch_thepaper(src: dict) -> list[dict]:
+    """澎湃新闻栏目：栏目列表接口（POST，每页最多 20 条）+ 文章页正文。
+
+    接口 cache.thepaper.cn/contentapi/nodeCont/getByChannelId 只接受 POST，
+    GET 会返回“系统繁忙”。频道 channelId=25950 为“要闻”。    列表里 forwardType 非 0 且带 link 的是转发外站（新华社、央视等），直接用外链；
+    其余为澎湃自有内容，文章页 __NEXT_DATA__ 内含完整正文。
+    publishTime 为北京时间，解析时显式补 +08:00。
+    """
+    api = src.get("api") or "https://cache.thepaper.cn/contentapi/nodeCont/getByChannelId"
+    headers = {"Referer": "https://www.thepaper.cn/", "Origin": "https://www.thepaper.cn"}
+    records = []
+    seen: set[str] = set()
+    # 翻页靠上一页返回的游标 startTime，pageNum 无效
+    cursor: int | None = None
+    for _page in range(int(src.get("pages", 3))):
+        payload = {"channelId": src["channel_id"], "pageSize": 20, "pageNum": 1}
+        if cursor:
+            payload["startTime"] = cursor
+        resp = SESSION.post(api, json=payload, headers=headers, timeout=TIMEOUT)
+        resp.raise_for_status()
+        data = resp.json()
+        if data.get("code") != 200:
+            raise RuntimeError("接口返回 code=%s" % data.get("code"))
+        rows = (data.get("data") or {}).get("list") or []
+        cursor = (data.get("data") or {}).get("startTime")
+        for row in rows:
+            cont_id = str(row.get("contId") or "")
+            title = clean_text(row.get("name"))
+            if not cont_id or cont_id in seen or len(title) < 4:
+                continue
+            seen.add(cont_id)
+            if row.get("link"):
+                link, internal = row["link"], False
+            else:
+                link, internal = "https://m.thepaper.cn/newsDetail_forward_%s" % cont_id, True
+            stamp = (row.get("publishTime") or "").strip()
+            if stamp and "+" not in stamp and stamp[-1] != "Z":
+                stamp += "+08:00"
+            author = clean_text(row.get("trackAuthor")) or clean_text(row.get("nodeInfo", {}).get("name")
+                              if isinstance(row.get("nodeInfo"), dict) else "")
+            records.append((title, link, author, clean_text(row.get("summary")), stamp, internal))
+        if not rows or not (data.get("data") or {}).get("hasNext"):
+            break
+
+    bodies = [""] * len(records)
+    with ThreadPoolExecutor(max_workers=8) as pool_ex:
+        futs = {pool_ex.submit(fetch_thepaper_body, rec[1].rsplit("_", 1)[-1]): i
+                for i, rec in enumerate(records) if rec[5]}
+        for fut, i in futs.items():
+            try:
+                bodies[i] = fut.result()
+            except Exception:
+                pass
+
+    out = []
+    for (title, link, author, summary, stamp, _internal), body in zip(records, bodies):
+        parts = ["<p>%s</p>" % html_lib.escape(author or "澎湃新闻")]
+        if body:
+            parts.append(body)
+        elif summary:
+            parts.append("<p>%s</p>" % html_lib.escape(summary))
+        out.append(build_item(src, title, link, "".join(parts), parse_dt(stamp)))
+    return out
+
+
 FETCHERS = {
     "rss": fetch_rss,
     "scrape": fetch_scrape,
@@ -516,6 +652,7 @@ FETCHERS = {
     "ckxx": fetch_ckxx,
     "xhwz": fetch_xhwz,
     "ld246": fetch_ld246,
+    "thepaper": fetch_thepaper,
 }
 
 
@@ -601,6 +738,9 @@ def main() -> int:
         before = added
         for it in fresh:
             if it["guid"] in pool:
+                # 正文型源：抓到更丰富的正文时回填旧条目，让全文改造能生效
+                if src.get("refresh_desc") and len(it.get("description", "")) > len(pool[it["guid"]].get("description", "")):
+                    pool[it["guid"]]["description"] = it["description"]
                 continue
             if not exempt and parse_dt(it["published"]) < cutoff:
                 continue
