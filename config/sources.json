@@ -65,7 +65,7 @@
     {
       "id": "ckxx",
       "type": "ckxx",
-      "title": "参考消息-四栏目",
+      "title": "参考消息-精选",
       "url": "https://www.cankaoxiaoxi.com/#/generalColumns/guandian",
       "api": "https://www.cankaoxiaoxi.com/json/channel/{alias}/list.json",
       "channels": ["guandian", "kejiyy", "wenhualy", "cj"],
