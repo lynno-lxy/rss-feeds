@@ -5,8 +5,32 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 07:30:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:36:08 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>报错 PC 端 json: cannot unmarshal string into Go struct field .ID of type int v3.9.0</title>
+<link>https://ld246.com/article/1797682105757</link>
+<guid isPermaLink="false">0b8b1b651912f5d2c6f1804de875b3798b0ffd62</guid>
+<pubDate>Sat, 19 Dec 2026 12:08:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797682105757">链滴社区</source>
+<description><![CDATA[<p>YLongyu · 链滴社区</p><p>有人知道怎么解决吗，一打开就弹出来</p>]]></description>
+</item>
+<item>
+<title>鸿蒙笔记本电脑版启动完成后窗口无法自由拖动</title>
+<link>https://ld246.com/article/1797678855605</link>
+<guid isPermaLink="false">b7d69aa6db5713e56e5fa1f847adae2d6d6dd41f</guid>
+<pubDate>Sat, 19 Dec 2026 11:26:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797678855605">链滴社区</source>
+<description><![CDATA[<p>Illx828 · 链滴社区</p><p>SiYuan 3.9.0 Kernel: go1.26.11 android/arm64 Source revision: 50865791ead04917fa871af570f3d47e470aa0fb Source time: 2026-12-10T01:26:37Z Source modified: true K ..</p>]]></description>
+</item>
+<item>
+<title>在反向链接面板中删除块引用, 光标会自动跳到行首</title>
+<link>https://ld246.com/article/1797668310928</link>
+<guid isPermaLink="false">81c7760119cd6b0f78125e40c8004fcc196e6c73</guid>
+<pubDate>Sat, 19 Dec 2026 09:25:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797668310928">链滴社区</source>
+<description><![CDATA[<p>HL1100888 · 链滴社区</p><p>版本 v3.9.0 在反向链接面板中, 把一句话中间的块引用删除之后, 光标会自动移动到行首</p>]]></description>
+</item>
 <item>
 <title>怎样在思源笔记中实现提前引用功能</title>
 <link>https://ld246.com/article/1797662099758</link>
