@@ -578,48 +578,76 @@ def fetch_thepaper_body(cont_id: str) -> str:
 
 
 def fetch_thepaper(src: dict) -> list[dict]:
-    """澎湃新闻栏目：栏目列表接口（POST，每页最多 20 条）+ 文章页正文。
+    """澎湃新闻：遍历多个顶层频道，只取最近 hours 小时内新内容 + 文章页正文。
 
-    接口 cache.thepaper.cn/contentapi/nodeCont/getByChannelId 只接受 POST，
-    GET 会返回“系统繁忙”。频道 channelId=25950 为“要闻”。    列表里 forwardType 非 0 且带 link 的是转发外站（新华社、央视等），直接用外链；
-    其余为澎湃自有内容，文章页 __NEXT_DATA__ 内含完整正文。
-    publishTime 为北京时间，解析时显式补 +08:00。
+    顶层频道列表接口返回的文章已带 nodeInfo（子栏目），故抓顶层即覆盖其所有子栏目。
+    - 25950 时事 / 25951 财经 / 25952 思想 / 25953 生活（父频道 25948）。
+    - 接口 cache.thepaper.cn/contentapi/nodeCont/getByChannelId 只接受 POST。
+    - 翻页靠上一页返回的游标 startTime；列表按时间倒序，遇到早于时间窗的条目即停止该频道。
+    - publishTime 为北京时间字符串（YYYY-MM-DD HH:MM:SS），按北京时间比较时间窗。
+    - 转发外站（带 link）用外链；自有内容用 m 域名（避免 www 的 WAF 403），正文在 __NEXT_DATA__。
     """
     api = src.get("api") or "https://cache.thepaper.cn/contentapi/nodeCont/getByChannelId"
     headers = {"Referer": "https://www.thepaper.cn/", "Origin": "https://www.thepaper.cn"}
+    channels = src.get("channels") or [{"id": src.get("channel_id", 25950), "name": "要闻"}]
+    hours = int(src.get("hours", 6))
+    # 北京时间时间窗
+    tz_cn = timezone(timedelta(hours=8))
+    cutoff = datetime.now(tz_cn) - timedelta(hours=hours)
+
     records = []
     seen: set[str] = set()
-    # 翻页靠上一页返回的游标 startTime，pageNum 无效
-    cursor: int | None = None
-    for _page in range(int(src.get("pages", 3))):
-        payload = {"channelId": src["channel_id"], "pageSize": 20, "pageNum": 1}
-        if cursor:
-            payload["startTime"] = cursor
-        resp = SESSION.post(api, json=payload, headers=headers, timeout=TIMEOUT)
-        resp.raise_for_status()
-        data = resp.json()
-        if data.get("code") != 200:
-            raise RuntimeError("接口返回 code=%s" % data.get("code"))
-        rows = (data.get("data") or {}).get("list") or []
-        cursor = (data.get("data") or {}).get("startTime")
-        for row in rows:
-            cont_id = str(row.get("contId") or "")
-            title = clean_text(row.get("name"))
-            if not cont_id or cont_id in seen or len(title) < 4:
-                continue
-            seen.add(cont_id)
-            if row.get("link"):
-                link, internal = row["link"], False
-            else:
-                link, internal = "https://m.thepaper.cn/newsDetail_forward_%s" % cont_id, True
-            stamp = (row.get("publishTime") or "").strip()
-            if stamp and "+" not in stamp and stamp[-1] != "Z":
-                stamp += "+08:00"
-            author = clean_text(row.get("trackAuthor")) or clean_text(row.get("nodeInfo", {}).get("name")
-                              if isinstance(row.get("nodeInfo"), dict) else "")
-            records.append((title, link, author, clean_text(row.get("summary")), stamp, internal))
-        if not rows or not (data.get("data") or {}).get("hasNext"):
-            break
+    for ch in channels:
+        cid = ch["id"] if isinstance(ch, dict) else ch
+        ch_name = ch.get("name", "") if isinstance(ch, dict) else ""
+        channel_records = []
+        cursor: int | None = None
+        stop_channel = False
+        for _page in range(int(src.get("pages", 5))):
+            payload = {"channelId": cid, "pageSize": 20, "pageNum": 1}
+            if cursor:
+                payload["startTime"] = cursor
+            resp = SESSION.post(api, json=payload, headers=headers, timeout=TIMEOUT)
+            resp.raise_for_status()
+            data = resp.json()
+            if data.get("code") != 200:
+                break  # 该频道接口异常，跳过不影响其他频道
+            d = data.get("data") or {}
+            rows = d.get("list") or []
+            cursor = d.get("startTime")
+            if not rows:
+                break
+            for row in rows:
+                stamp_raw = (row.get("publishTime") or "").strip()
+                # 时间窗过滤：列表按时间倒序，遇到第一条超时条目即可停止本频道
+                try:
+                    pub = datetime.strptime(stamp_raw[:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=tz_cn)
+                except (ValueError, TypeError):
+                    pub = None
+                if pub and pub < cutoff:
+                    stop_channel = True
+                    break
+                cont_id = str(row.get("contId") or "")
+                title = clean_text(row.get("name"))
+                if not cont_id or cont_id in seen or len(title) < 4:
+                    continue
+                seen.add(cont_id)
+                if row.get("link"):
+                    link, internal = row["link"], False
+                else:
+                    link, internal = "https://m.thepaper.cn/newsDetail_forward_%s" % cont_id, True
+                stamp = stamp_raw
+                if stamp and "+" not in stamp and stamp[-1] != "Z":
+                    stamp += "+08:00"
+                ni = row.get("nodeInfo") if isinstance(row.get("nodeInfo"), dict) else {}
+                sub = clean_text(ni.get("name"))
+                source = sub or ch_name or "澎湃新闻"
+                author = clean_text(row.get("trackAuthor"))
+                meta = " · ".join(x for x in [source, author, stamp_raw[:16]] if x)
+                channel_records.append((title, link, meta, clean_text(row.get("summary")), stamp, internal))
+            if stop_channel or not d.get("hasNext"):
+                break
+        records.extend(channel_records)
 
     bodies = [""] * len(records)
     with ThreadPoolExecutor(max_workers=8) as pool_ex:
@@ -632,13 +660,16 @@ def fetch_thepaper(src: dict) -> list[dict]:
                 pass
 
     out = []
-    for (title, link, author, summary, stamp, _internal), body in zip(records, bodies):
-        parts = ["<p>%s</p>" % html_lib.escape(author or "澎湃新闻")]
+    for (title, link, meta, summary, stamp, _internal), body in zip(records, bodies):
+        parts = ["<p>%s</p>" % html_lib.escape(meta)]
         if body:
             parts.append(body)
         elif summary:
             parts.append("<p>%s</p>" % html_lib.escape(summary))
         out.append(build_item(src, title, link, "".join(parts), parse_dt(stamp)))
+    if not out:
+        # 所有频道都没抓到：抛错让 main 跳过本源，避免 replace 源被清空
+        raise RuntimeError("澎湃所有频道均未抓到内容，本次跳过以保护已有条目")
     return out
 
 

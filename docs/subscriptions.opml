@@ -9,6 +9,6 @@
 <outline type="rss" text="参考消息-精选" title="参考消息-精选" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/ckxx.xml" />
 <outline type="rss" text="新华文摘-纸刊" title="新华文摘-纸刊" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/xhwz.xml" />
 <outline type="rss" text="链滴社区" title="链滴社区" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" />
-<outline type="rss" text="澎湃新闻-要闻" title="澎湃新闻-要闻" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/thepaper.xml" />
+<outline type="rss" text="澎湃新闻" title="澎湃新闻" xmlUrl="https://lynno-lxy.github.io/rss-feeds/feeds/thepaper.xml" />
 </body>
 </opml>

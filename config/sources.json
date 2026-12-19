@@ -92,10 +92,17 @@
     {
       "id": "thepaper",
       "type": "thepaper",
-      "title": "澎湃新闻-要闻",
+      "title": "澎湃新闻",
       "url": "https://www.thepaper.cn/",
-      "channel_id": 25950,
-      "pages": 3,
+      "channels": [
+        {"id": 25950, "name": "时事"},
+        {"id": 25951, "name": "财经"},
+        {"id": 25952, "name": "思想"},
+        {"id": 25953, "name": "生活"}
+      ],
+      "hours": 6,
+      "pages": 5,
+      "replace": true,
       "keywords": []
     }
   ]
