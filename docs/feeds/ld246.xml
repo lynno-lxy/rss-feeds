@@ -5,8 +5,16 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:36:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:10:19 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>在数据库关联字段中关联其他项目时，一旦在弹出的关联菜单中选择按某字段排序后，无法再变回默认排序</title>
+<link>https://ld246.com/article/1797685293851</link>
+<guid isPermaLink="false">b53f4f3e4cb3637fda733aa771878aeccfa0757d</guid>
+<pubDate>Sat, 19 Dec 2026 13:01:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797685293851">链滴社区</source>
+<description><![CDATA[<p>moonaileen · 链滴社区</p><p>或者有什么办法可以恢复默认排序吗？我没找到…… 以及如果设置的显示字段多到产生滚动条，滚动的时候主键的内容会跟后面的字段内容重叠 当前使用的版本是 Windows 的 3.9.1-beta.2</p>]]></description>
+</item>
 <item>
 <title>报错 PC 端 json: cannot unmarshal string into Go struct field .ID of type int v3.9.0</title>
 <link>https://ld246.com/article/1797682105757</link>
