@@ -1,5 +1,505 @@
 [
   {
+    "guid": "8dd4a21672ca11f8c2cb8c6b3c76e4bdd71561ad",
+    "title": "中央农村工作会议在京召开",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197804.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714282+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "70d4b4ee4c719ff0982bbecf3502e774ef18cd2d",
+    "title": "发布《中外联合军事训练条例》",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197805.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714308+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "dc86eda210add13bda0a86277f705a7cee021457",
+    "title": "发布《军队卫生条例》",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197806.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714326+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "44fc75fcdf4bba9f67be9a40927ed9ed52cd18fc",
+    "title": "“一个践行人类命运共同体理念、同世界各国携手发展的中国”",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197807.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714344+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "8f43283c5f7bc60ebd8aca567c4456f3229bf784",
+    "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197808.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714360+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "5bbca693b00a2ebfc51970d5082d328e1aa24629",
+    "title": "李强主持召开国务院常务会议",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197809.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714376+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "2bbf500bff7a283245c3a597a1d8a2c2c036c509",
+    "title": "赵乐际对印度尼西亚进行正式友好访问",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197810.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714392+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "d2b85f0a4db0a45b8d78a1d086a651846edc791f",
+    "title": "王沪宁主持召开全国政协主席会议",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197811.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714408+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 01版：要闻</p>"
+  },
+  {
+    "guid": "7ae56b346e4db588e2d924881401ebca114e0cb1",
+    "title": "国务院举行宪法宣誓仪式",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197812.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714425+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "5a5dcd1637c832313edd0b14ea6e0f185beb4b40",
+    "title": "王沪宁将访问越南、柬埔寨",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197813.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714442+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "01bc2cd0342fabbdeed2883b6b60fcad8354ca74",
+    "title": "快递业务收入增速“跑赢”业务量增速（大数据观察）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197814.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714459+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "8dd5a3d3210b2f2920b404349804a83a836ffc8c",
+    "title": "雪假连秋假，错峰游带动消费热",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197815.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714475+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "1590e888aead5350a7292108571dce05675356da",
+    "title": "我国首个科考船专用口岸启用",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197816.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714490+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "49ef9e2b3b33b36a54ac18ed2606f58a233adf44",
+    "title": "中央农村工作会议在京召开",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197817.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714506+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "6fd0f4b7b967197e37535c27eae9630c51c9c2c1",
+    "title": "国务院任免国家工作人员",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197818.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714522+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "f43c7c4d58690f74e367e41f7fe8aa2b27b1b07b",
+    "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197819.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714538+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "acbf7597edafd8c4237354a4a878d4a87b1cc09f",
+    "title": "许昆林当选中共辽宁省委书记",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197820.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714555+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "d56c473a39da726981ce4d39f25c1d34bcb97f7a",
+    "title": "一版责编：胡安琪  赵  政  张宇杰 二版责编：吕  莉  张安宇  陈  震 三版责编：吴  刚  周  輖  谢佳宁 四版责编：刘  念  韩春瑶  崔  斌",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197821.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714571+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 02版：要闻</p>"
+  },
+  {
+    "guid": "b00aa93804c26d4177a99ddb1d499fcd33c82e60",
+    "title": "中国是维护世界稳定繁荣的中坚力量",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197822.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714588+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 03版：要闻</p>"
+  },
+  {
+    "guid": "d5c81ddcc9f071fbae0054829b192ecf4aa38173",
+    "title": "继续把稳中美关系这艘大船的航向（钟声）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197823.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714604+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 03版：要闻</p>"
+  },
+  {
+    "guid": "a3ec4bcb8070a209793aa32f221a47b976b7381f",
+    "title": "“一个践行人类命运共同体理念、同世界各国携手发展的中国”",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197824.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714619+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 03版：要闻</p>"
+  },
+  {
+    "guid": "636c2c32804f5869cae66859871ab2279223af48",
+    "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197825.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714635+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 03版：要闻</p>"
+  },
+  {
+    "guid": "7b7c199a1b7e25a692326d8d4f29e5a564585c58",
+    "title": "王毅将出席世界人工智能合作组织理事会全体会议",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197826.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714650+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 03版：要闻</p>"
+  },
+  {
+    "guid": "e316dc4edad54d35d5a93d5cf3fc8253952050e1",
+    "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197827.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714667+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 03版：要闻</p>"
+  },
+  {
+    "guid": "b7930cb6a63797b3e759c5cad1bc73b603d4620c",
+    "title": "入耳入心、见人见事、求实求效（学习贯彻党的二十届五中全会精神）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197828.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714683+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "027c7100475019292c6ecc2c3806b6f0dd31808b",
+    "title": "努力培养合格的社会主义建设者和接班人",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197829.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714701+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "6dc4f28159c71d8efe2b3c3c28ca95d7cbfcd2ce",
+    "title": "教“卡嫂”手艺  解顾家难题（新就业群体的巾帼风采）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197830.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714718+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "2db7681e99a519968f817d6d9f318ab9c7d3f3f8",
+    "title": "我国又一型重复使用火箭完成垂直起降技术验证",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197831.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714734+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "a8bb05a6786dd259e0b96e933a6d8be2261e6c74",
+    "title": "支持安徽湖北湖南应对低温雨雪冰冻灾害",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197832.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714751+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "46f325c0efe9faebed753f0e67ab8d7b51e73b1d",
+    "title": "预计今年底全国发电总装机增长10.5%",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197833.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714767+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "03814f9731d2bd987eaa21faef60f4d0da11d179",
+    "title": "甘肃会宁攻坚震区村组道路通行堵点",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197834.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714783+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "9a56b8304c0d91fc0094f85f0cc9054d6b4d9461",
+    "title": "赵乐际对印度尼西亚进行正式友好访问",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197835.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714803+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "2f277128fa7e3b18a43c9d24e243304c918c2ec3",
+    "title": "王沪宁主持召开全国政协主席会议",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197836.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714819+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 04版：要闻</p>"
+  },
+  {
+    "guid": "ac2d512dc1ee68a3c48b9783659cf78107823120",
+    "title": "以法治之力守护青藏高原",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197786.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714835+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "7f1e267e21c53dbfd608f3ed8626c70f13da75dd",
+    "title": "全国工商联十三届五次执委会议举行",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197787.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714851+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "7c2fc3234c18a34db10b98312e2d6db66703523e",
+    "title": "第十二届国家治理高峰论坛在北京举行",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197788.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714868+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "0c220153ce24363e180c42eef9b90d4777b41737",
+    "title": "200余件优秀体育文化作品在京发布",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197789.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714883+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "dd0335a3c0fdba308fa9b93d78c9220ab1fa0f73",
+    "title": "湖南省政协原副主席张灼华严重职务违法被开除公职",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197790.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714900+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "1159c0080867268333bdadf52231ef871e9f44c8",
+    "title": "中国民航局原党组成员、纪检组组长梁潮平严重违纪违法被开除党籍",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197791.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714916+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "2cbeba50e21bcab721ed597ba0871a69c9c74d95",
+    "title": "五省市卫视4K超高清频道正式开播",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197792.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714944+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "2970679b3059f9667edd20bb3f91a36445cad024",
+    "title": "长沙银行投资者教育基地：践行金融为民使命，书写投教实践新篇",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197793.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714960+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "133d605b6d067ebf846fd6c98765bfba5b1fc9e9",
+    "title": "本版责编：纪雅林  张伟昊  翟钦奇",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197794.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714976+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 05版：要闻</p>"
+  },
+  {
+    "guid": "f98115ba92640d3e0beeac07746b1f16d13b1769",
+    "title": "大国重器  科技强国的坚实底气（院士讲科普·年终特别报道）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197795.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.714992+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 06版：科技·新知</p>"
+  },
+  {
+    "guid": "980b8647a79a72152f5fe7e4f4663f96d05ca2f1",
+    "title": "本版责编：陈圆圆  陈世涵  董映雪",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197796.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.715008+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 06版：科技·新知</p>"
+  },
+  {
+    "guid": "b9d4cd168ded7b6684b223667a02cc5c1d34c72a",
+    "title": "石峁：从一座石城到一个王国（考古中国）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197798.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.715024+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 08版：文化遗产</p>"
+  },
+  {
+    "guid": "94b81d0289183539df6122d37276c58bcb8a2b86",
+    "title": "柴达木盆地并非自古为荒漠（博古知今）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197799.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.715040+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 08版：文化遗产</p>"
+  },
+  {
+    "guid": "8c8eba068eccc66533f2b6b43e5af8707c14318a",
+    "title": "寻找校歌里的明伦堂（我家门口有文物）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197800.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.715057+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 08版：文化遗产</p>"
+  },
+  {
+    "guid": "301ad4837e2a6227f9f0980ac58c0804b6224548",
+    "title": "辽代刺绣手套“重生记”（上新了）",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197801.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.715073+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 08版：文化遗产</p>"
+  },
+  {
+    "guid": "dfba7cf9fe011b84afe494aee021de0ec56fd386",
+    "title": "大巴山里的银耳传奇",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197802.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.715090+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 08版：文化遗产</p>"
+  },
+  {
+    "guid": "4856a075ff08b4974aaafb1981707cfe56fb62f5",
+    "title": "本版责编：周飞亚",
+    "link": "https://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197803.html",
+    "published": "2026-12-19T00:00:00+00:00",
+    "first_seen": "2026-12-19T01:17:10.715105+00:00",
+    "source_id": "rmrb",
+    "source_title": "人民日报",
+    "description": "<p>人民日报 2026-12-19 · 08版：文化遗产</p>"
+  },
+  {
     "guid": "cc01bc18fa124aac829b39b66b9cba4c5c191dc6",
     "title": "“全选”快捷键 ctrl+a 的建议",
     "link": "https://ld246.com/article/1797599419685",
