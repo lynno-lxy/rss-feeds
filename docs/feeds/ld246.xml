@@ -5,8 +5,144 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 11:19:53 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:25:18 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>手机端 3.9.0 后在落后安卓设备上易杀后台</title>
+<link>https://ld246.com/article/1797767967651</link>
+<guid isPermaLink="false">a34924e02991d0889687c7e13e3e8a2bcc999739</guid>
+<pubDate>Sun, 20 Dec 2026 12:07:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797767967651">链滴社区</source>
+<description><![CDATA[<p>hsxsvgd · 链滴社区</p><article class="vditor-reset article-content" data-author="hsxsvgd" data-link="https://ld246.com/article/1797767967651">
+<p>关闭屏幕后，立刻被系统杀死</p>
+<p>Android 17，Lineage OS 24，Pixel 7 8+128</p>
+</article>]]></description>
+</item>
+<item>
+<title>为知笔记导入插件</title>
+<link>https://ld246.com/article/1797764545316</link>
+<guid isPermaLink="false">fd683ee79ff03658278f284d0f04b16ff831c3ec</guid>
+<pubDate>Sun, 20 Dec 2026 12:07:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797764545316">链滴社区</source>
+<description><![CDATA[<p>qiancang · 链滴社区</p><article class="vditor-reset article-content" data-author="qiancang" data-link="https://ld246.com/article/1797764545316">
+<p>最近发现为知笔记还能够将服务器上的笔记免费同步到本地（本地修改的无法上传到服务器），做了个插件将为知笔记本地数据导入到了思源笔记。</p>
+<p>主要采用内核 <code>/api/lute/html2BlockDOM</code> API 来实现转换，尽量保留富文本格式。</p>
+<p>使用方法：</p>
+<p>1、先安装为知笔记客户端将数据下载到本地。建议安装经典版，重构版我没试过</p>
+<p><a href="https://ld246.com/forward?goto=https%3A%2F%2Fwww.wiz.cn%2Fzh-cn%2Fdownload.html" rel="nofollow ugc" target="_blank">为知笔记 | 下载</a></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-byccHIM.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>2、到集市安装“为知笔记导入”插件</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-deol43c.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>3、新建一个笔记本用于导入</p>
+<p>4、点击顶栏的 W 按钮</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-LF16VmY.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>5、选择为知笔记数据目录、导入文件夹后点击开始导入</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-dcyp4BV.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>转换效果示例：</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-KXkMCPh.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>@<a aria-name="88250" class="tooltipped__user" href="https://ld246.com/member/88250" target="_blank">88250</a> 思源的智能体会自动压缩上下文吗？不知道是不是手动设置的上下文上限有误，开发插件过程中遇到过好几次超出上下文限制的情况，然后就动不了了😂</p>
+</article>]]></description>
+</item>
+<item>
+<title>手机端上块的多选旁有“全选”功能的按钮，建议改为范围选择</title>
+<link>https://ld246.com/article/1797767738316</link>
+<guid isPermaLink="false">1f582122662a91558a4986d5009182ed512ec762</guid>
+<pubDate>Sun, 20 Dec 2026 11:57:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797767738316">链滴社区</source>
+<description><![CDATA[<p>hsxsvgd · 链滴社区</p><article class="vditor-reset article-content" data-author="hsxsvgd" data-link="https://ld246.com/article/1797767738316">
+<p>全选有一定的意义，但单纯的全选还是不够的。建议如 PC 端的 Shift+ 选择，进行范围选择。</p>
+</article>]]></description>
+</item>
+<item>
+<title>手机端无法拖动多块在本页滚动</title>
+<link>https://ld246.com/article/1797767595140</link>
+<guid isPermaLink="false">20faaaa772026a50647429792cf05b7b8db152c6</guid>
+<pubDate>Sun, 20 Dec 2026 11:53:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797767595140">链滴社区</source>
+<description><![CDATA[<p>hsxsvgd · 链滴社区</p><article class="vditor-reset article-content" data-author="hsxsvgd" data-link="https://ld246.com/article/1797767595140">
+<p>应类似手机 app 在桌面上移动一样，而目前无法滚动</p>
+</article>]]></description>
+</item>
+<item>
+<title>3.9.0 后置顶功能失去意义</title>
+<link>https://ld246.com/article/1797767371264</link>
+<guid isPermaLink="false">64ec0bb14ba136ea57c375fe448310885dfa10d7</guid>
+<pubDate>Sun, 20 Dec 2026 11:49:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797767371264">链滴社区</source>
+<description><![CDATA[<p>hsxsvgd · 链滴社区</p><article class="vditor-reset article-content" data-author="hsxsvgd" data-link="https://ld246.com/article/1797767371264">
+<p>电脑端、手机端的置顶功能，随着目录一同滚动，置顶和不置顶没差别</p>
+</article>]]></description>
+</item>
+<item>
+<title>闪卡功能异常</title>
+<link>https://ld246.com/article/1797763856169</link>
+<guid isPermaLink="false">b6d45ffebb5a0efce32e1926cb542f991b0abd6a</guid>
+<pubDate>Sun, 20 Dec 2026 11:31:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797763856169">链滴社区</source>
+<description><![CDATA[<p>guixianren2 · 链滴社区</p><p>闪卡无法学习 [图片]</p>]]></description>
+</item>
+<item>
+<title>《鲸鱼快速批注》书摘 8 套主题上线</title>
+<link>https://ld246.com/article/1797763829996</link>
+<guid isPermaLink="false">dd7d4a5b4212c80e31b2cb3a1f57c32f8423a6f3</guid>
+<pubDate>Sun, 20 Dec 2026 11:27:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797763829996">链滴社区</source>
+<description><![CDATA[<p>HaoCeans · 链滴社区</p><article class="vditor-reset article-content" data-author="HaoCeans" data-link="https://ld246.com/article/1797763829996">
+<h2 id="v3-1-0版本支持">v3.1.0 版本支持</h2>
+<p><img alt="c03103a3de7a353db55676432be6e959" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/c03103a3de7a353db55676432be6e959-20260627122542-5ztv71v.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="悬浮工具栏-免费书摘按钮">悬浮工具栏：免费书摘按钮</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184619-tvgmlwy.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184645-rrvmzmb.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="经典">经典</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184653-2d8axja.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="信笺">信笺</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184704-hwcqb27.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="夜读">夜读</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184710-tncmd0p.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="胶片">胶片</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184716-7o5i3pa.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="素白">素白</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184722-k3k9mb4.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="黑白">黑白</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184729-0o7gt4m.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="流光">流光</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184734-yuetei2.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="小红伞">小红伞</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184741-aolniio.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="批注弹窗-书摘按钮">批注弹窗：书摘按钮</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220184355-hmjxr3l.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183621-bisfndv.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="经典-">经典</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183649-w7d0xj2.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="信笺-">信笺</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183707-zrpmomw.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="夜读-">夜读</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183716-o89sw2s.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="胶片-">胶片</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183722-ralzcyd.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="素白-">素白</h2>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-RBvnI68.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="黑白-">黑白</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183734-pwygdt9.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="流光-">流光</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183740-h750rb3.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="小红书">小红书</h2>
+<p><img alt="image" data-src="https://b3logfile.com/file/2026/12/siyuan/1712762285010/assets/image-20261220183745-k479lct.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
+</item>
+<item>
+<title>思源的插件有没有 AI 开发准则</title>
+<link>https://ld246.com/article/1797762387947</link>
+<guid isPermaLink="false">f7a25efe1cbf4afce3ab5aff9d8b9806d5c568df</guid>
+<pubDate>Sun, 20 Dec 2026 10:38:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797762387947">链滴社区</source>
+<description><![CDATA[<p>siyuan100861186 · 链滴社区</p><article class="vditor-reset article-content" data-author="siyuan100861186" data-link="https://ld246.com/article/1797762387947">
+<p>目前想开发一个插件，现在还在计划阶段。</p>
+<p>我平时智能体工具用的多，最近一直在用 opencode，现在想开发一个思源笔记插件。</p>
+<p>我看了看论坛内都说直接使用思源自带的智能体开发，不过这样开发没有 git 跟踪，如果抽卡失败回退就比较繁琐。</p>
+<p>我在想有没有能够对接 opencode 这种 agent 的开发准则， 能够让只智能体依靠准则开发，这样能有 git 跟踪和代码托管，并且也不用担心开发环境搞坏原有的笔记空间</p>
+</article>]]></description>
+</item>
 <item>
 <title>安卓系统用应用分身功能会有闪退问题</title>
 <link>https://ld246.com/article/1797740633833</link>
@@ -405,11 +541,12 @@ ld246 --site liuyun article create --title "Hello" --tags "SiYuan" -F post.md
 <p>安装并配置好 CLI 后，可以在项目的 <code>AGENTS.md</code> 或 <code>CLAUDE.md</code> 中加入以下内容：</p>
 <pre><code class="language-markdown">## 链滴和流云
 
-- 使用 [ld246](https://github.com/88250/ld246-cli) 命令行工具操作社区，通过 `ld246 --help` 查看用法。
-- 优先使用完整链接，自动识别社区。没有链接时默认操作链滴，操作流云使用 `--site liuyun`。
-- 使用 `ld246 article view "&lt;URL&gt;" --all` 阅读帖子及全部讨论，添加 `--download-dir DIR` 下载附件。
-- 使用 `-F FILE` 传入 Markdown 正文，使用 `--image FILE` 插入图片，使用 `--file FILE` 添加附件。
-- 仅在获得用户授权后发表或修改内容，提交结果不明确时先检查目标，避免重复发布。
+- 访问链滴（`ld246.com`）和流云（`liuyun.io`）时，一律使用 [ld246](https://github.com/88250/ld246-cli) 命令行工具。用 `ld246 --help` 查看用法
+- 优先传入带引号的完整 HTTPS 链接，由工具识别站点。仅有数字 ID 或没有链接时，默认站点是链滴，操作流云必须加 `--site liuyun`
+- 使用 `ld246 article view "&lt;URL&gt;" --all` 阅读帖子及全部讨论。回复帖子用 `ld246 comment create`，引用回帖用 `ld246 comment reply`，楼中楼评论用 `ld246 comment2 create`
+- 正文使用 `-F FILE` 传入 UTF-8 Markdown 文件。每张图片使用 `--image FILE`，每个下载附件使用 `--file FILE`
+- 使用 `ld246 download "&lt;URL&gt;" -o FILE` 下载单个附件，阅读帖子时添加 `--download-dir DIR` 批量下载附件
+- 仅在用户授权范围内执行写操作。写入后核对目标、正文或状态。结果不明确时，先回读确认，避免重复发布
 </code></pre>
 <p>然后就可以直接让 AI Agent 帮忙处理社区相关的工作了，比如：</p>
 <ul>
