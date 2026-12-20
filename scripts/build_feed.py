@@ -643,6 +643,53 @@ def fetch_thepaper_body(cont_id: str) -> str:
         return ""
 
 
+def fetch_external_body(url: str) -> str:
+    """抓外链新闻（澎湃转载/引用的新华社、央视、央广等）的正文纯文本。
+
+    这些站点大多服务端渲染或把正文放在 JS 变量里，逐个适配；失败返回空串。
+    返回纯文本（不含 HTML 标签），由调用方转义后放入 description。
+    """
+    try:
+        resp = SESSION.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+                                   "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
+                                   "Mobile/15E148 Safari/604.1"},
+            timeout=TIMEOUT,
+        )
+        if resp.status_code != 200:
+            return ""
+        if not resp.encoding or resp.encoding.lower() == "iso-8859-1":
+            resp.encoding = resp.apparent_encoding or "utf-8"
+        html = resp.text
+        soup = BeautifulSoup(html, "html.parser")
+
+        # 央视网 news.cctv.com / news.cntv.cn：正文在 JS 变量 var contentdate='<p>...'
+        m = re.search(r"var\s+contentdate\s*=\s*'(.*?)'\s*[;,]", html, re.S)
+        if m and len(m.group(1)) > 100:
+            text = BeautifulSoup(m.group(1), "html.parser").get_text(" ", strip=True)
+            text = re.sub(r"\[!--.*?--\]", "", text)  # 去掉视频占位标记
+            text = re.sub(r"\s+", " ", text).strip()
+            if len(text) > 80:
+                return text
+
+        # 通用正文容器选择器（新华网 #detail、央广网 .article 等）
+        for sel in ["#detail", "#p-detail", ".detail_content", ".article",
+                    "#text_area", ".text_area", ".content_area", ".cnt_bd",
+                    ".TRS_Editor", ".v_news_content", ".text_con", ".left_zw",
+                    ".article-content", ".article-body", ".rich_media_content",
+                    "#ozoom", ".post_body"]:
+            el = soup.select_one(sel)
+            if not el:
+                continue
+            text = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+            if len(text) > 150:
+                return text
+        return ""
+    except Exception:
+        return ""
+
+
 def fetch_thepaper(src: dict) -> list[dict]:
     """澎湃新闻：遍历多个顶层频道，只取最近 hours 小时内新内容 + 文章页正文。
 
@@ -717,8 +764,12 @@ def fetch_thepaper(src: dict) -> list[dict]:
 
     bodies = [""] * len(records)
     with ThreadPoolExecutor(max_workers=8) as pool_ex:
-        futs = {pool_ex.submit(fetch_thepaper_body, rec[1].rsplit("_", 1)[-1]): i
-                for i, rec in enumerate(records) if rec[5]}
+        futs = {}
+        for i, rec in enumerate(records):
+            if rec[5]:  # 澎湃自有文章：用 contId 抓 __NEXT_DATA__
+                futs[pool_ex.submit(fetch_thepaper_body, rec[1].rsplit("_", 1)[-1])] = i
+            else:  # 外链新闻：抓原站正文（新华社/央视/央广等）
+                futs[pool_ex.submit(fetch_external_body, rec[1])] = i
         for fut, i in futs.items():
             try:
                 bodies[i] = fut.result()
@@ -726,12 +777,22 @@ def fetch_thepaper(src: dict) -> list[dict]:
                 pass
 
     out = []
-    for (title, link, meta, summary, stamp, _internal), body in zip(records, bodies):
+    for (title, link, meta, summary, stamp, internal), body in zip(records, bodies):
         parts = ["<p>%s</p>" % html_lib.escape(meta)]
         if body:
-            parts.append(body)
+            if internal:
+                parts.append(body)  # 澎湃自有正文本身是 HTML
+            else:
+                # 外链抓到的是纯文本，按句切成段落再转义
+                for para in re.split(r"\n+|(?<=[。！？])\s{2,}", body):
+                    para = para.strip()
+                    if para:
+                        parts.append("<p>%s</p>" % html_lib.escape(para))
         elif summary:
             parts.append("<p>%s</p>" % html_lib.escape(summary))
+        else:
+            # 外链且正文/摘要都抓不到：给出明确提示，避免清阅里只有一行元信息
+            parts.append("<p>（原文为外部链接，正文请点“在浏览器中打开”查看）</p>")
         out.append(build_item(src, title, link, "".join(parts), parse_dt(stamp)))
     if not out:
         # 所有频道都没抓到：抛错让 main 跳过本源，打印警告而非静默返回空
