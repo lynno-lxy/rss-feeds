@@ -510,6 +510,56 @@ def fetch_xhwz(src: dict) -> list[dict]:
     return out
 
 
+def _ld246_acw_cookie(html: str) -> str:
+    """从加速乐(acw_sc__v2)挑战页计算验证 cookie。抓不到返回空串。"""
+    m = re.search(r"var arg1='([0-9A-Fa-f]+)'", html)
+    if not m:
+        return ""
+    arg1 = m.group(1)
+    box = [0xf, 0x23, 0x1d, 0x18, 0x21, 0x10, 0x1, 0x26, 0xa, 0x9,
+           0x13, 0x1f, 0x28, 0x1b, 0x16, 0x17, 0x19, 0xd, 0x6, 0xb,
+           0x27, 0x12, 0x14, 0x8, 0xe, 0x15, 0x20, 0x1a, 0x2, 0x1e,
+           0x7, 0x4, 0x11, 0x5, 0x3, 0x1c, 0x22, 0x25, 0xc, 0x24]
+    shuffled = [""] * 40
+    for i, ch in enumerate(arg1):
+        for j, mv in enumerate(box):
+            if mv == i + 1:
+                shuffled[j] = ch
+    key = "3000176000856006061501533003690027800375"
+    s = "".join(shuffled)
+    out = []
+    for i in range(0, min(len(s), len(key)), 2):
+        out.append("%02x" % (int(s[i:i + 2], 16) ^ int(key[i:i + 2], 16)))
+    return "".join(out)
+
+
+def fetch_ld246_body(url: str) -> str:
+    """抓链滴文章正文。文章页有 acw_sc__v2 反爬，先解挑战再取 .vditor-reset。失败返回空串。"""
+    ua = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+          "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+    try:
+        sess = requests.Session()
+        sess.headers.update({"User-Agent": ua})
+        first = sess.get(url, timeout=TIMEOUT)
+        cookie = _ld246_acw_cookie(first.text)
+        if cookie:
+            sess.cookies.set("acw_sc__v2", cookie, domain="ld246.com", path="/")
+            resp = sess.get(url, timeout=TIMEOUT)
+        else:
+            resp = first
+        if resp.status_code != 200:
+            return ""
+        soup = BeautifulSoup(resp.text, "html.parser")
+        node = soup.select_one(".vditor-reset") or soup.select_one(".article__content")
+        if not node:
+            return ""
+        # 去掉脚注/版权脚本残留，保留正文 HTML
+        body = str(node).strip()
+        return body if len(node.get_text(" ", strip=True)) >= 10 else ""
+    except Exception:
+        return ""
+
+
 def fetch_ld246(src: dict) -> list[dict]:
     """链滴社区（ld246.com）：抓 /recent 最新页的多页服务端渲染 HTML。
 
@@ -519,7 +569,7 @@ def fetch_ld246(src: dict) -> list[dict]:
     """
     base = "https://ld246.com"
     pages = int(src.get("pages", 2))
-    out: list[dict] = []
+    records: list[tuple] = []
     seen: set[str] = set()
     for p in range(1, pages + 1):
         url = "%s/recent?p=%d" % (base, p)
@@ -548,10 +598,26 @@ def fetch_ld246(src: dict) -> list[dict]:
                 stamp += "+08:00"  # 链滴时间为北京时间
             published = parse_dt(stamp)
             meta = " · ".join(x for x in [author, "链滴社区"] if x)
-            desc = "<p>%s</p>" % html_lib.escape(meta)
-            if desc_text:
-                desc += "<p>%s</p>" % html_lib.escape(desc_text)
-            out.append(build_item(src, title, link, desc, published))
+            records.append((title, link, meta, desc_text, published))
+
+    # 并发抓正文（文章页有反爬，逐篇过 acw 挑战；失败降级为列表摘要）
+    bodies = [""] * len(records)
+    with ThreadPoolExecutor(max_workers=6) as pool_ex:
+        futs = {pool_ex.submit(fetch_ld246_body, rec[1]): i for i, rec in enumerate(records)}
+        for fut, i in futs.items():
+            try:
+                bodies[i] = fut.result()
+            except Exception:
+                pass
+
+    out: list[dict] = []
+    for (title, link, meta, desc_text, published), body in zip(records, bodies):
+        parts = ["<p>%s</p>" % html_lib.escape(meta)]
+        if body:
+            parts.append(body)
+        elif desc_text:
+            parts.append("<p>%s</p>" % html_lib.escape(desc_text))
+        out.append(build_item(src, title, link, "".join(parts), published))
     return out
 
 

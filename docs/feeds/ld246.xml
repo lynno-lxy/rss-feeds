@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:58:18 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:02:43 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>安卓系统用应用分身功能会有闪退问题</title>
@@ -13,7 +13,9 @@
 <guid isPermaLink="false">63289618ffd504402b9a586ac0ee060b6f3cb9ee</guid>
 <pubDate>Sun, 20 Dec 2026 04:48:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797740633833">链滴社区</source>
-<description><![CDATA[<p>wzcerror · 链滴社区</p><p>因为个人记笔记的习惯，目前有两个工作空间，一个是做个人长期知识库，一个是短期内要通过的考试笔记。在安卓手机上做了个应用分身。但是出现的问题是不能同时打开两个应用。如果先开了其中的一个，再开后一个会导致后一个闪退，求解决方案？</p>]]></description>
+<description><![CDATA[<p>wzcerror · 链滴社区</p><article class="vditor-reset article-content" data-author="wzcerror" data-link="https://ld246.com/article/1797740633833">
+<p>因为个人记笔记的习惯，目前有两个工作空间，一个是做个人长期知识库，一个是短期内要通过的考试笔记。在安卓手机上做了个应用分身。但是出现的问题是不能同时打开两个应用。如果先开了其中的一个，再开后一个会导致后一个闪退，求解决方案？</p>
+</article>]]></description>
 </item>
 <item>
 <title>想请教下思源在长文档编辑场景下的性能优化思路</title>
@@ -21,7 +23,15 @@
 <guid isPermaLink="false">4ead9887035a12f34f95e200f5feee03dcc0b249</guid>
 <pubDate>Sun, 20 Dec 2026 04:25:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797740399534">链滴社区</source>
-<description><![CDATA[<p>203279085 · 链滴社区</p><p>作者您好！我最近使用 Edge（Chromium）作为前端运行环境，结合 Go 后端开发了一款自用的笔记软件，但目前遇到了一个长文本编辑的性能瓶颈。 当单篇文档的文字数量达到一定规模时，字符输入、删除、换行等基本编辑操作都会出现明显的延迟和卡顿，严重影响编辑体验。 作为对比，我尝试在思源笔记中加载一份十万字的长文本，发 ..</p>]]></description>
+<description><![CDATA[<p>203279085 · 链滴社区</p><article class="vditor-reset article-content" data-author="203279085" data-link="https://ld246.com/article/1797740399534">
+<p>作者您好！我最近使用 Edge（Chromium）作为前端运行环境，结合 Go 后端开发了一款自用的笔记软件，但目前遇到了一个长文本编辑的性能瓶颈。</p>
+<p>当单篇文档的文字数量达到一定规模时，字符输入、删除、换行等基本编辑操作都会出现明显的延迟和卡顿，严重影响编辑体验。</p>
+<p>作为对比，我尝试在思源笔记中加载一份十万字的长文本，发现即使在如此大的文本体量下，思源依然能够保持相对流畅的编辑体验，输入延迟和卡顿感都非常低。</p>
+<p>因此，想向作者请教一下，思源在处理大体量文档的编辑性能方面，主要采用了哪些技术思路和优化策略？</p>
+<p>不需要涉及具体的代码实现，我更希望从软件架构、编辑器设计、文档数据结构、渲染机制以及性能优化策略等宏观技术层面，了解思源是如何解决这一问题的。例如，是否涉及分块渲染、虚拟化渲染、增量更新、局部重绘或异步处理等机制？</p>
+<p>希望能够借鉴一些设计思路和技术方向，为后续的性能优化提供参考。</p>
+<p>感谢作者的解答，也感谢您一直以来对思源笔记的开发与维护。</p>
+</article>]]></description>
 </item>
 <item>
 <title>ContextFlow 笺流 v1.2.0：零 DOM 侵入网页原位批注，通过思源 Kernel API 持续增量同步同一篇文档</title>
@@ -29,7 +39,54 @@
 <guid isPermaLink="false">c3182a343175b746a8155d34247e57c64abf7a03</guid>
 <pubDate>Sun, 20 Dec 2026 04:16:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797740215568">链滴社区</source>
-<description><![CDATA[<p>nianyuwusheng · 链滴社区</p><p>用思源笔记沉淀网页精读内容时，我一直卡在一个很别扭的断层上：常规剪藏插件适合一次性把整篇网页存档，但只要过两天回到原网页补两条想法、贴一张截图或追问一个概念，重新剪藏往往会多出一篇重复文档，最后还得手动去思源里拼接。 为了补齐「浏览器深度精读 → 思源笔记持续沉淀」这一环，我做了一个 MIT 开源、本地优先 的 Chr ..</p>]]></description>
+<description><![CDATA[<p>nianyuwusheng · 链滴社区</p><article class="vditor-reset article-content" data-author="nianyuwusheng" data-link="https://ld246.com/article/1797740215568">
+<p>用思源笔记沉淀网页精读内容时，我一直卡在一个很别扭的断层上：常规剪藏插件适合一次性把整篇网页存档，但只要过两天回到原网页补两条想法、贴一张截图或追问一个概念，重新剪藏往往会多出一篇重复文档，最后还得手动去思源里拼接。</p>
+<p>为了补齐「浏览器深度精读 → 思源笔记持续沉淀」这一环，我做了一个 <strong>MIT 开源、本地优先</strong> 的 Chrome 阅读工作台 —— <strong>ContextFlow 笺流</strong>。刚在 Chrome 应用商店上线的 <strong>v1.2.0</strong> 专门补齐了<strong>思源笔记原生平权兼容</strong>，来链滴社区向大家汇报并听取思源用户的真实建议。</p>
+<h3 id="针对思源笔记的核心实现-v1-2-0-">针对思源笔记的核心实现（v1.2.0）</h3>
+<ol>
+<li><strong>思源 Kernel API 自动探活 + 扩展底栏自动切换「同步思源」</strong>
+<ul>
+<li>配套本地桌面端新增只读回环探活（<code>GET /siyuan/detect</code>），打开设置页即可自动发现本机运行中的思源笔记与版本号，与本地 Markdown / Obsidian 并列为一级同步目标。</li>
+<li>配置思源后，浏览器扩展底栏的主同步按钮会自动切换为 <strong>「同步思源」</strong>。</li>
+<li>内置 <code>urlKey</code> 归一化（自动清理 <code>utm_*</code>、hash 等追踪参数，并归并 arXiv <code>/abs/</code> 与 <code>/html/</code>）以及 <code>siyuanBlockId</code> 追踪：通过思源本地 Kernel API（<code>createDocWithMd</code> 等）<strong>将同一篇文章的多次高亮、批注、截图与 AI 追问持续增量更新到同一份思源文档</strong>，避免重复剪藏。</li>
+</ul>
+</li>
+<li><strong>思源 Token 绝不进浏览器扩展</strong>
+<ul>
+<li>思源 API Token、本地服务凭据与模型 Key 只保存在本机桌面服务中，绝不写入浏览器扩展。扩展仅通过 MV3 Native Messaging 弹窗人工确认后，经由 <code>127.0.0.1</code> 回环与本地服务通信。</li>
+</ul>
+</li>
+<li><strong>零 DOM 侵入四色高亮 + 1px 避让字形空间连线</strong>
+<ul>
+<li>基于浏览器原生 <code>CSS Custom Highlight API</code> 渲染高亮，不往宿主网页插入 <code>&lt;span&gt;</code>，避免破坏 React / Vue 技术文档排版（实测 22 个常见阅读站通过率 95.5%）；</li>
+<li>常态阅读零干扰，仅在悬停或跳转时以 1px 极细虚线绕开同行正文连接原文与侧栏卡片；收起侧栏也可悬停速览与一键换色，附带右缘批注热力标尺与 <code>Alt+[</code> / <code>Alt+]</code> 键盘巡览。</li>
+</ul>
+</li>
+<li><strong>按需开启本地 Agent（仅同步思源完全无需配置 AI）</strong>
+<ul>
+<li>如果只用「网页批注 + 同步思源」，完全不需要配置任何 AI 模型；</li>
+<li>如需在阅读现场追问，桌面端支持自动发现本机 <strong>Claude Code、Codex、OpenCode、Antigravity、DeepSeek Harness、Kimi Code、ZCode、Pi</strong> 以及本地 <strong>Ollama / LM Studio</strong>，支持联网查证或结合你独立授权的只读笔记目录回答（写入目标与 Agent 只读目录严格分离；支持的 Agent 默认开启只读 Safe 档，其中 Codex 额外使用隔离 <code>CODEX_HOME</code>，Kimi Code 为尽力隔离，DeepSeek Harness 暂不支持 Safe 档）。</li>
+</ul>
+</li>
+</ol>
+<h3 id="坦诚说明当前边界">坦诚说明当前边界</h3>
+<ul>
+<li><strong>仅装扩展即可离线使用基础能力</strong>：零注册、零遥测，可零配置高亮批注、全文检索离线阅读库、导出 Markdown 与 2× 阅读金句分享卡，支持 32 MB JSON 本地备份。</li>
+<li><strong>桌面端四端安装包暂未购买商业签名</strong>：v1.2.0 提供 macOS（Apple Silicon / Intel）与 Windows（x64 / ARM64）独立安装包（内置运行环境，免装 Node.js / 终端）与 SHA-256 校验，首次打开会触发系统拦截，需按官网指引走系统官方「仍要打开 / 仍要运行」放行（切勿关闭 Gatekeeper）；源码完全 MIT 开源，可直接审查或自行构建。</li>
+<li><strong>暂不支持 Chrome 内置 PDF 阅读器</strong>：受 MV3 权限限制，读论文推荐优先打开 arXiv <code>/html/</code> 页面。</li>
+</ul>
+<h3 id="体验与源码入口-MIT-开源免费-">体验与源码入口（MIT 开源免费）</h3>
+<ul>
+<li><strong>免安装在线互动体验</strong>（零 DOM 高亮与 1px 连线）：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fpengheliu.github.io%2FContextFlow%2Fdemo.html%3Futm_source%3Dld246%26utm_medium%3Dcommunity%26utm_campaign%3Dv1_2_0" rel="nofollow ugc" target="_blank">https://pengheliu.github.io/ContextFlow/demo.html?utm_source=ld246&amp;utm_medium=community&amp;utm_campaign=v1_2_0</a></li>
+<li><strong>Chrome 应用商店（v1.2.0 已上线）</strong>：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fcontextflow%2Faemncphfnlpbhlddifhohpgegejjejfm" rel="nofollow ugc" target="_blank">https://chromewebstore.google.com/detail/contextflow/aemncphfnlpbhlddifhohpgegejjejfm</a></li>
+<li><strong>官网与 1:41 有声演示</strong>：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fpengheliu.github.io%2FContextFlow%2F%3Futm_source%3Dld246%26utm_medium%3Dcommunity%26utm_campaign%3Dv1_2_0%23promo-video" rel="nofollow ugc" target="_blank">https://pengheliu.github.io/ContextFlow/?utm_source=ld246&amp;utm_medium=community&amp;utm_campaign=v1_2_0#promo-video</a></li>
+<li><strong>桌面端四端下载</strong>：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fpengheliu.github.io%2FContextFlow%2Fdownload.html%3Futm_source%3Dld246%26utm_medium%3Dcommunity%26utm_campaign%3Dv1_2_0" rel="nofollow ugc" target="_blank">https://pengheliu.github.io/ContextFlow/download.html?utm_source=ld246&amp;utm_medium=community&amp;utm_campaign=v1_2_0</a></li>
+<li><strong>GitHub 开源仓库</strong>：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2FPengheLiu%2FContextFlow" rel="nofollow ugc" target="_blank">https://github.com/PengheLiu/ContextFlow</a></li>
+</ul>
+<p>非常希望能听听思源社区朋友的真实反馈——特别是思源文档块结构、文档属性（如自定义 <code>custom-source-url</code>）、笔记本/子文档挂载路径，以及是否希望支持直接搜索思源本机块内容来对照回答，我会按大家的需求持续迭代。</p>
+<p><img alt="01spatialreading.png" data-src="https://b3logfile.com/file/2026/12/01-spatial-reading-ruh3OyD.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/><br/>
+<img alt="03desktopcompanion.png" data-src="https://b3logfile.com/file/2026/12/03-desktop-companion-DxOeyWd.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>手机版思源   会自动变成链接怎么办</title>
@@ -45,7 +102,73 @@
 <guid isPermaLink="false">11a5e8d800092990f7d247a0760c229dc1d4f873</guid>
 <pubDate>Sun, 20 Dec 2026 01:07:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797694104705">链滴社区</source>
-<description><![CDATA[<p>ennea · 链滴社区</p><p>通过文件夹或文档树常被诟病不够灵活，以至于很多人要 kill folder。 The Folders Fail: A PKM Solution - Read the article here https://erfanrahmani.com/folders-fail-pkm-solution/ 在电脑文件夹里面当然没有 ..</p>]]></description>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797694104705">
+<p>通过文件夹或文档树常被诟病不够灵活，以至于很多人要 kill folder。</p>
+<p>The Folders Fail: A PKM Solution - Read the article here <a href="https://ld246.com/forward?goto=https%3A%2F%2Ferfanrahmani.com%2Ffolders-fail-pkm-solution%2F" rel="nofollow ugc" target="_blank">https://erfanrahmani.com/folders-fail-pkm-solution/</a></p>
+<p>在电脑文件夹里面当然没有办法。但是思源笔记中父子文档关系不是可以直接在属性中定义吗，既然一个文档可以有一个父文档，为啥不能有多个父文档呢。同一个文档既可以在 a 文档下，也可以作为 b 文档的子文档。</p>
+<p>卢曼笔记法、双链笔记法提倡让笔记之间互相连接，有父文档、子文档，其实双链笔记与文档树并不冲突，完全可以用文档树映射文档间父子关系，只需要让文档采用虚拟关联的方式，支持虚拟文档树功能，就可以直观的组织管理笔记。</p>
+<p>Obsidian 中插件 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Frahmanierfan%2Fabstract-folder" rel="nofollow ugc" target="_blank">https://github.com/rahmanierfan/abstract-folder</a> 就实现了类似的功能。在笔记属性区定义父文档，即可通过文档间父子关系，构建虚拟文档树结构。</p>
+<p>我参考这个插件，在思源笔记中通过插件实现了类似的功能，我把文档顶部第一个块内的块引的文档，视为该文档的父文档，并建立虚拟文档树，同时更进一步，我把文件夹的包含关系也视为父子关系，也就是一个文档的引用子文档和目录子文档都视为他的子文档，从而构建父子层级关系。</p>
+<p><img alt="Screenshot20261219232121739org.b3log.siyuan.jpg" data-src="https://b3logfile.com/file/2026/12/Screenshot_2026-12-19-23-21-21-739_org.b3log.siyuan-kk0SIAZ.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="Screenshot20261219232152046org.b3log.siyuan.jpg" data-src="https://b3logfile.com/file/2026/12/Screenshot_2026-12-19-23-21-52-046_org.b3log.siyuan-I1g3ZUf.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>支持虚拟文档树的笔记软件:</p>
+<table>
+<thead>
+<tr>
+<th>软件</th>
+<th>机制</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Trilium / TriliumNext</strong></td>
+<td>克隆（Clone）+ 分支（Branch）</td>
+<td>数据模型级支持：笔记可克隆到多个父节点下，无"原件"概念，Ctrl+C 默认即克隆，多父笔记在树中以 * 标记</td>
+</tr>
+<tr>
+<td><strong>TheBrain</strong></td>
+<td>动态网状节点</td>
+<td>节点天然可有多父、多跳转、多子；最纯粹的网状笔记，树只是视图</td>
+</tr>
+<tr>
+<td><strong>DEVONthink</strong></td>
+<td>Replicant（复制体）</td>
+<td>同一文档可同时归入多个 Group，改一处处处生效，等价于多标签</td>
+</tr>
+<tr>
+<td><strong>Roam Research / Logseq</strong></td>
+<td>块引用 / 块嵌入</td>
+<td>块级多对多，一个块可出现在任意多处以形成多父层级</td>
+</tr>
+<tr>
+<td><strong>Tana</strong></td>
+<td>Supertag + 字段</td>
+<td>大纲 + 结构化标签，节点通过字段关系归属多个上下文</td>
+</tr>
+<tr>
+<td><strong>RemNote</strong></td>
+<td>Portal（虚拟引用）</td>
+<td>同一 Rem 可嵌入多个文档，块级"软链接"</td>
+</tr>
+<tr>
+<td><strong>Anytype / Capacities</strong></td>
+<td>Set / Collection</td>
+<td>对象可同时放入多个集合，集合即虚拟文件夹</td>
+</tr>
+<tr>
+<td><strong>Tinderbox</strong></td>
+<td>Alias（别名）</td>
+<td>一份内容以别名挂在不同父 note 下</td>
+</tr>
+<tr>
+<td><strong>org-brain</strong>（Emacs）</td>
+<td>概念图</td>
+<td>headline 可声明多个父级，Org 模式生态内的多父方案</td>
+</tr>
+</tbody>
+</table>
+</article>]]></description>
 </item>
 <item>
 <title>v3.9.0 导出 docx 自带首行缩进 2 字符（关了该选项）</title>
@@ -53,7 +176,11 @@
 <guid isPermaLink="false">46f76b38928af222f6e09c4c8134a875468db6b0</guid>
 <pubDate>Sat, 19 Dec 2026 17:25:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797694972839">链滴社区</source>
-<description><![CDATA[<p>EberhardLin · 链滴社区</p><p>[图片] [图片] 导出为 Word.docx 必带首行缩进 2 字符，即使 SiYuan 设置中该选项关闭。</p>]]></description>
+<description><![CDATA[<p>EberhardLin · 链滴社区</p><article class="vditor-reset article-content" data-author="EberhardLin" data-link="https://ld246.com/article/1797694972839">
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-yHK0Bq1.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-zmbVUxU.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>导出为 Word.docx 必带首行缩进 2 字符，即使 SiYuan 设置中该选项关闭。</p>
+</article>]]></description>
 </item>
 <item>
 <title>在数据库关联字段中关联其他项目时，一旦在弹出的关联菜单中选择按某字段排序后，无法再变回默认排序</title>
@@ -61,7 +188,11 @@
 <guid isPermaLink="false">b53f4f3e4cb3637fda733aa771878aeccfa0757d</guid>
 <pubDate>Sat, 19 Dec 2026 13:01:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797685293851">链滴社区</source>
-<description><![CDATA[<p>moonaileen · 链滴社区</p><p>或者有什么办法可以恢复默认排序吗？我没找到…… 以及如果设置的显示字段多到产生滚动条，滚动的时候主键的内容会跟后面的字段内容重叠 当前使用的版本是 Windows 的 3.9.1-beta.2</p>]]></description>
+<description><![CDATA[<p>moonaileen · 链滴社区</p><article class="vditor-reset article-content" data-author="moonaileen" data-link="https://ld246.com/article/1797685293851">
+<p>或者有什么办法可以恢复默认排序吗？我没找到……</p>
+<p>以及如果设置的显示字段多到产生滚动条，滚动的时候主键的内容会跟后面的字段内容重叠</p>
+<p>当前使用的版本是 Windows 的 3.9.1-beta.2</p>
+</article>]]></description>
 </item>
 <item>
 <title>报错 PC 端 json: cannot unmarshal string into Go struct field .ID of type int v3.9.0</title>
@@ -69,7 +200,9 @@
 <guid isPermaLink="false">0b8b1b651912f5d2c6f1804de875b3798b0ffd62</guid>
 <pubDate>Sat, 19 Dec 2026 12:08:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797682105757">链滴社区</source>
-<description><![CDATA[<p>YLongyu · 链滴社区</p><p>有人知道怎么解决吗，一打开就弹出来</p>]]></description>
+<description><![CDATA[<p>YLongyu · 链滴社区</p><article class="vditor-reset article-content" data-author="YLongyu" data-link="https://ld246.com/article/1797682105757">
+<p>有人知道怎么解决吗，一打开就弹出来</p>
+</article>]]></description>
 </item>
 <item>
 <title>鸿蒙笔记本电脑版启动完成后窗口无法自由拖动</title>
@@ -77,7 +210,26 @@
 <guid isPermaLink="false">b7d69aa6db5713e56e5fa1f847adae2d6d6dd41f</guid>
 <pubDate>Sat, 19 Dec 2026 11:26:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797678855605">链滴社区</source>
-<description><![CDATA[<p>Illx828 · 链滴社区</p><p>SiYuan 3.9.0 Kernel: go1.26.11 android/arm64 Source revision: 50865791ead04917fa871af570f3d47e470aa0fb Source time: 2026-12-10T01:26:37Z Source modified: true K ..</p>]]></description>
+<description><![CDATA[<p>Illx828 · 链滴社区</p><article class="vditor-reset article-content" data-author="Illx828" data-link="https://ld246.com/article/1797678855605">
+<p>SiYuan 3.9.0<br/>
+Kernel: go1.26.11 android/arm64<br/>
+Source revision: 50865791ead04917fa871af570f3d47e470aa0fb<br/>
+Source time: 2026-12-10T01:26:37Z<br/>
+Source modified: true<br/>
+Kernel OS: 7.0.0.130<br/>
+Container: harmony<br/>
+Runtime mode: prod<br/>
+Read only: false<br/>
+Database version: 202612050001<br/>
+CPU logical cores: 20<br/>
+System memory: 31914 MiB total, 12599 MiB available<br/>
+Kernel memory (RSS): 461.6 MiB<br/>
+Kernel Go heap: 189.1 MiB in use, 342.5 MiB reserved<br/>
+Workspace storage: unknown<br/>
+Frontend: 3.9.0<br/>
+User agent: SiYuan/3.9.0 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fb3log.org%2Fsiyuan" rel="nofollow ugc" target="_blank">https://b3log.org/siyuan</a> Harmony Mozilla/5.0 (PC; OpenHarmony 7.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36  ArkWeb/7.0.0.117</p>
+<p>鸿蒙笔记本电脑版 启动完成后 窗口无法自由拖动，未启动完成前可以正常拖动。</p>
+</article>]]></description>
 </item>
 <item>
 <title>在反向链接面板中删除块引用, 光标会自动跳到行首</title>
@@ -85,7 +237,10 @@
 <guid isPermaLink="false">81c7760119cd6b0f78125e40c8004fcc196e6c73</guid>
 <pubDate>Sat, 19 Dec 2026 09:25:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797668310928">链滴社区</source>
-<description><![CDATA[<p>HL1100888 · 链滴社区</p><p>版本 v3.9.0 在反向链接面板中, 把一句话中间的块引用删除之后, 光标会自动移动到行首</p>]]></description>
+<description><![CDATA[<p>HL1100888 · 链滴社区</p><article class="vditor-reset article-content" data-author="HL1100888" data-link="https://ld246.com/article/1797668310928">
+<p>版本 v3.9.0</p>
+<p>在反向链接面板中, 把一句话中间的块引用删除之后, 光标会自动移动到行首</p>
+</article>]]></description>
 </item>
 <item>
 <title>怎样在思源笔记中实现提前引用功能</title>
@@ -93,7 +248,13 @@
 <guid isPermaLink="false">28a98aeb2d16ffc83efeff66bb1ceda0df1b31c5</guid>
 <pubDate>Sat, 19 Dec 2026 06:39:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797662099758">链滴社区</source>
-<description><![CDATA[<p>ennea · 链滴社区</p><p>在 obsidian 中 用 [[文档名称]] 即可提前引用一个文档，即便这个文档还没有创建，这个文档创建之后，自然可以跳转到这个文档。 这个功能有什么用？ 可以提前引用未来的日记，即便日期没到这个日记还没创建。 可以引用而不必创建这个文档，当引用了几次之后再创建也不迟，也不需要考虑文档放在哪。 可以通过 api 或者 ..</p>]]></description>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797662099758">
+<p>在 obsidian 中 用 [[文档名称]] 即可提前引用一个文档，即便这个文档还没有创建，这个文档创建之后，自然可以跳转到这个文档。</p>
+<p>这个功能有什么用？</p>
+<p>可以提前引用未来的日记，即便日期没到这个日记还没创建。</p>
+<p>可以引用而不必创建这个文档，当引用了几次之后再创建也不迟，也不需要考虑文档放在哪。</p>
+<p>可以通过 api 或者 ai 操作文档时，不必知道文档 id，只需要知道文档名称即可链接。</p>
+</article>]]></description>
 </item>
 <item>
 <title>社区客户端 CLI 文档</title>
@@ -101,7 +262,166 @@
 <guid isPermaLink="false">a711b0c4e83746e98d4bb10584ae755b9fe71240</guid>
 <pubDate>Sat, 19 Dec 2026 05:24:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797652018580">链滴社区</source>
-<description><![CDATA[<p>88250 · 链滴社区</p><p>概述 [链接] 是一个使用 Go 语言开发的社区命令行工具，支持通过命令行阅读帖子、发帖、回帖、发表评论、上传和下载附件等操作。 除了直接在终端中使用外，也可以配合 Codex、Claude Code 等 AI Agent 使用，让 AI Agent 直接参与社区讨论，协助处理问题反馈、分析复现案例等。 目前支持以下两 ..</p>]]></description>
+<description><![CDATA[<p>88250 · 链滴社区</p><article class="vditor-reset article-content" data-author="88250" data-link="https://ld246.com/article/1797652018580">
+<h2 id="概述">概述</h2>
+<p><a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2F88250%2Fld246-cli" rel="nofollow ugc" target="_blank">ld246</a> 是一个使用 Go 语言开发的社区命令行工具，支持通过命令行阅读帖子、发帖、回帖、发表评论、上传和下载附件等操作。</p>
+<p>除了直接在终端中使用外，也可以配合 Codex、Claude Code 等 AI Agent 使用，让 AI Agent 直接参与社区讨论，协助处理问题反馈、分析复现案例等。</p>
+<p>目前支持以下两个社区：</p>
+<ul>
+<li><a href="https://ld246.com">链滴</a></li>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Fliuyun.io" rel="nofollow ugc" target="_blank">流云</a></li>
+</ul>
+<p>如果你需要直接调用社区的 HTTP API，请参考<a href="https://ld246.com/article/1488603534762">社区客户端 API 文档</a>。</p>
+<h2 id="下载安装">下载安装</h2>
+<p>前往 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2F88250%2Fld246-cli%2Freleases%2Flatest" rel="nofollow ugc" target="_blank">GitHub Releases</a> 下载对应操作系统和处理器架构的压缩包。</p>
+<p>目前支持 Windows、macOS 和 Linux，均提供 amd64 和 arm64 版本。</p>
+<p>解压后将可执行文件放到 <code>PATH</code> 环境变量包含的目录中，然后打开终端执行：</p>
+<pre><code class="language-bash">ld246 --version
+</code></pre>
+<p>查看命令帮助：</p>
+<pre><code class="language-bash">ld246 --help
+</code></pre>
+<h2 id="配置令牌">配置令牌</h2>
+<p>在社区的<a href="https://ld246.com/settings/account">设置 - 账号</a> 中找到 API Token，将其配置到系统环境变量中。</p>
+<table>
+<thead>
+<tr>
+<th>社区</th>
+<th>环境变量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>链滴</td>
+<td><code>LD_TOKEN</code></td>
+</tr>
+<tr>
+<td>流云</td>
+<td><code>LIUYUN_TOKEN</code></td>
+</tr>
+</tbody>
+</table>
+<p>只需要配置自己使用的社区对应的令牌即可。</p>
+<p>配置完成后执行以下命令检查登录状态：</p>
+<pre><code class="language-bash">ld246 auth status
+</code></pre>
+<p><strong>请妥善保管 API Token，不要将其提交到代码仓库或直接提供给 AI 模型。</strong></p>
+<h2 id="使用示例">使用示例</h2>
+<h3 id="阅读帖子">阅读帖子</h3>
+<pre><code class="language-bash">ld246 article view "https://ld246.com/article/1488603534762"
+</code></pre>
+<p>阅读帖子及全部回帖和评论：</p>
+<pre><code class="language-bash">ld246 article view "https://ld246.com/article/1488603534762" --all
+</code></pre>
+<h3 id="发帖">发帖</h3>
+<pre><code class="language-bash">ld246 article create --title "帖子标题" --tags "思源笔记,使用技巧" -F post.md
+</code></pre>
+<h3 id="回帖">回帖</h3>
+<pre><code class="language-bash">ld246 comment create &lt;帖子ID&gt; -b "回帖内容"
+</code></pre>
+<p>引用指定回帖进行回复：</p>
+<pre><code class="language-bash">ld246 comment reply &lt;回帖ID&gt; -F reply.md
+</code></pre>
+<h3 id="发表评论">发表评论</h3>
+<p>在指定回帖下发表楼中楼评论：</p>
+<pre><code class="language-bash">ld246 comment2 create &lt;回帖ID&gt; -b "评论内容"
+</code></pre>
+<h3 id="编辑内容">编辑内容</h3>
+<pre><code class="language-bash">ld246 article edit &lt;帖子ID&gt; -F post.md
+ld246 comment edit &lt;回帖ID&gt; -F reply.md
+ld246 comment2 edit &lt;评论ID&gt; -b "修改后的评论内容"
+</code></pre>
+<h3 id="上传图片和附件">上传图片和附件</h3>
+<pre><code class="language-bash">ld246 comment create &lt;帖子ID&gt; -F reply.md --image screenshot.png --file demo.zip
+</code></pre>
+<p>也可以单独上传，获取 Markdown 链接：</p>
+<pre><code class="language-bash">ld246 upload screenshot.png
+ld246 upload --file demo.zip
+</code></pre>
+<h3 id="下载附件">下载附件</h3>
+<p>下载单个附件：</p>
+<pre><code class="language-bash">ld246 download "&lt;附件URL&gt;" -o demo.zip
+</code></pre>
+<p>下载帖子及全部讨论中的附件：</p>
+<pre><code class="language-bash">ld246 article view "&lt;帖子URL&gt;" --all --download-dir ./attachments
+</code></pre>
+<h3 id="常用参数">常用参数</h3>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-b</code></td>
+<td>直接指定正文内容</td>
+</tr>
+<tr>
+<td><code>-F</code></td>
+<td>从 UTF-8 文件读取正文</td>
+</tr>
+<tr>
+<td><code>--image</code></td>
+<td>插入图片，可重复指定</td>
+</tr>
+<tr>
+<td><code>--file</code></td>
+<td>添加下载附件，可重复指定</td>
+</tr>
+<tr>
+<td><code>--html</code></td>
+<td>使用 HTML 格式，默认使用 Markdown</td>
+</tr>
+<tr>
+<td><code>--json</code></td>
+<td>输出精简的 JSON 数据，方便程序处理</td>
+</tr>
+<tr>
+<td><code>--raw</code></td>
+<td>仅输出正文</td>
+</tr>
+<tr>
+<td><code>--all</code></td>
+<td>读取全部讨论</td>
+</tr>
+<tr>
+<td><code>--download-dir</code></td>
+<td>指定附件下载目录</td>
+</tr>
+</tbody>
+</table>
+<p>上述示例中的帖子 ID、回帖 ID 和评论 ID 均可替换为对应的完整链接。</p>
+<h3 id="使用流云">使用流云</h3>
+<p>传入完整链接时会自动识别社区：</p>
+<pre><code class="language-bash">ld246 article view "https://liuyun.io/article/1686530886208"
+</code></pre>
+<p>使用数字 ID 或者没有链接时默认操作链滴，操作流云需要指定 <code>--site liuyun</code>：</p>
+<pre><code class="language-bash">ld246 --site liuyun auth status
+ld246 --site liuyun article create --title "Hello" --tags "SiYuan" -F post.md
+</code></pre>
+<h2 id="配合-AI-Agent-使用">配合 AI Agent 使用</h2>
+<p>安装并配置好 CLI 后，可以在项目的 <code>AGENTS.md</code> 或 <code>CLAUDE.md</code> 中加入以下内容：</p>
+<pre><code class="language-markdown">## 链滴和流云
+
+- 使用 [ld246](https://github.com/88250/ld246-cli) 命令行工具操作社区，通过 `ld246 --help` 查看用法。
+- 优先使用完整链接，自动识别社区。没有链接时默认操作链滴，操作流云使用 `--site liuyun`。
+- 使用 `ld246 article view "&lt;URL&gt;" --all` 阅读帖子及全部讨论，添加 `--download-dir DIR` 下载附件。
+- 使用 `-F FILE` 传入 Markdown 正文，使用 `--image FILE` 插入图片，使用 `--file FILE` 添加附件。
+- 仅在获得用户授权后发表或修改内容，提交结果不明确时先检查目标，避免重复发布。
+</code></pre>
+<p>然后就可以直接让 AI Agent 帮忙处理社区相关的工作了，比如：</p>
+<ul>
+<li>阅读用户反馈的帖子，结合项目源码分析问题</li>
+<li>下载用户上传的复现文件，尝试复现并修复问题</li>
+<li>修复问题后，在原帖下回复处理结果</li>
+<li>根据版本更新记录整理并发布更新公告</li>
+</ul>
+<h2 id="反馈建议">反馈建议</h2>
+<p>项目开源地址 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2F88250%2Fld246-cli" rel="nofollow ugc" target="_blank">88250/ld246-cli</a>，欢迎大家参与改进。</p>
+<p>如果有任何使用问题或者功能建议，欢迎跟帖讨论。</p>
+</article>]]></description>
 </item>
 <item>
 <title>“全选”快捷键 ctrl+a 的建议</title>
@@ -109,7 +429,11 @@
 <guid isPermaLink="false">cc01bc18fa124aac829b39b66b9cba4c5c191dc6</guid>
 <pubDate>Fri, 18 Dec 2026 14:11:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797599419685">链滴社区</source>
-<description><![CDATA[<p>bronzetree · 链滴社区</p><p>OneNote 使用快捷键 ctrl+a，可以实现多层级的全选。点按一次的时候是复制一个字、词，继续点按可以复制对应的整个段落，最后到全文。在表格中去进行连续点击的时候，先是选中整个单元格，然后再是这个表格。 这种功能迁移过来，那我们在多级列表、表格、数据库中也可以实现类似的功能。还有一个特别的，就是段落里面的行级代码 ..</p>]]></description>
+<description><![CDATA[<p>bronzetree · 链滴社区</p><article class="vditor-reset article-content" data-author="bronzetree" data-link="https://ld246.com/article/1797599419685">
+<p>OneNote 使用快捷键 ctrl+a，可以实现多层级的全选。点按一次的时候是复制一个字、词，继续点按可以复制对应的整个段落，最后到全文。在表格中去进行连续点击的时候，先是选中整个单元格，然后再是这个表格。</p>
+<p>这种功能迁移过来，那我们在多级列表、表格、数据库中也可以实现类似的功能。还有一个特别的，就是段落里面的行级代码。当光标落在这个行级代码上的时候，其实我按 Ctrl+a 优先想去选中的是当前行级代码的完整内容，而不是整个段落。</p>
+<p>ctrl+a 在码字过程中太常用了。如果可以实现这种多级的复制，鉴于其极高的使用频率，相信会给很多人带来便利</p>
+</article>]]></description>
 </item>
 <item>
 <title>希望远程内核模式也能支持 App Link</title>
@@ -117,7 +441,10 @@
 <guid isPermaLink="false">f33a71caec0bf6ddb32e021e40c7a13668b50457</guid>
 <pubDate>Fri, 18 Dec 2026 12:58:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797594830854">链滴社区</source>
-<description><![CDATA[<p>WinfredX · 链滴社区</p><p>之前用 Obsidian + Excalidraw 时，可以直接通过链接跳转到其他应用，挺方便的。 如果思源连接远程内核后，也能支持 Zotero、VS Code 等常用应用的链接就更好了（虽然目前拿插件覆盖了 hh）。感谢考虑~</p>]]></description>
+<description><![CDATA[<p>WinfredX · 链滴社区</p><article class="vditor-reset article-content" data-author="WinfredX" data-link="https://ld246.com/article/1797594830854">
+<p>之前用 Obsidian + Excalidraw 时，可以直接通过链接跳转到其他应用，挺方便的。</p>
+<p>如果思源连接远程内核后，也能支持 Zotero、VS Code 等常用应用的链接就更好了（虽然目前拿插件覆盖了 hh）。感谢考虑~</p>
+</article>]]></description>
 </item>
 <item>
 <title>Mac 端自动同步一直失败，且没找到手动同步按钮</title>
@@ -125,7 +452,11 @@
 <guid isPermaLink="false">eaecdd7deddda4d6cc02d766b431728a737eb0c6</guid>
 <pubDate>Fri, 18 Dec 2026 12:28:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797592206340">链滴社区</source>
-<description><![CDATA[<p>cxzizz123 · 链滴社区</p><p>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈 自动同步将在 20:03:06 重试，也可以手动同步 v3.9.0 在 windows 端，ipad 均能找到云朵形的手动同步按钮，但是这里好像没看见</p>]]></description>
+<description><![CDATA[<p>cxzizz123 · 链滴社区</p><article class="vditor-reset article-content" data-author="cxzizz123" data-link="https://ld246.com/article/1797592206340">
+<p>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈<br/>
+自动同步将在 20:03:06 重试，也可以手动同步 v3.9.0</p>
+<p>在 windows 端，ipad 均能找到云朵形的手动同步按钮，但是这里好像没看见</p>
+</article>]]></description>
 </item>
 <item>
 <title>大家有什么使用思源的小技巧吗？</title>
@@ -133,7 +464,9 @@
 <guid isPermaLink="false">094bda281ed65fdba43ce491fa554664cf11a364</guid>
 <pubDate>Fri, 18 Dec 2026 08:38:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797432534382">链滴社区</source>
-<description><![CDATA[<p>10617 · 链滴社区</p><p>用了好久的思源，但是还是感觉非常不会使用，或者说不会很好的合理使用，大家有什么好的小技巧和小建议吗？谢谢啦！</p>]]></description>
+<description><![CDATA[<p>10617 · 链滴社区</p><article class="vditor-reset article-content" data-author="10617" data-link="https://ld246.com/article/1797432534382">
+<p>用了好久的思源，但是还是感觉非常不会使用，或者说不会很好的合理使用，大家有什么好的小技巧和小建议吗？谢谢啦！</p>
+</article>]]></description>
 </item>
 <item>
 <title>手机端 S3 同步失败</title>
@@ -141,7 +474,9 @@
 <guid isPermaLink="false">a4cebf72883088cc5b907bdc27d66a6bc45db8d6</guid>
 <pubDate>Fri, 18 Dec 2026 08:16:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797578627397">链滴社区</source>
-<description><![CDATA[<p>guchuanmeng · 链滴社区</p><p>同步失败：operation error S3: PutObject, exceeded maximum number of attempts, 3, https response error StatusCode: 503, RequestID: 3539bab5-c16f-418a-a245-80384d813fe ..</p>]]></description>
+<description><![CDATA[<p>guchuanmeng · 链滴社区</p><article class="vditor-reset article-content" data-author="guchuanmeng" data-link="https://ld246.com/article/1797578627397">
+<p>同步失败：operation error S3: PutObject, exceeded maximum number of attempts, 3, https response error StatusCode: 503, RequestID: 3539bab5-c16f-418a-a245-80384d813fe0, HostID: , api error ServiceUnavailable: The service is unavailable. Please retry. (Provider: S3) v3.9.0</p>
+</article>]]></description>
 </item>
 <item>
 <title>免交互 SSH 认证</title>
@@ -157,7 +492,10 @@
 <guid isPermaLink="false">3a088513ae521ac321f25271a193184f0f9e0d0e</guid>
 <pubDate>Fri, 18 Dec 2026 07:51:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797580207608">链滴社区</source>
-<description><![CDATA[<p>YangZhang · 链滴社区</p><p>打开多个文档后，通过顶部标签切换当前文档后，左侧文档树选中的依旧是最后点击的文档，而不是当前文档。 这点看上去有些不舒服</p>]]></description>
+<description><![CDATA[<p>YangZhang · 链滴社区</p><article class="vditor-reset article-content" data-author="YangZhang" data-link="https://ld246.com/article/1797580207608">
+<p>打开多个文档后，通过顶部标签切换当前文档后，左侧文档树选中的依旧是最后点击的文档，而不是当前文档。</p>
+<p>这点看上去有些不舒服</p>
+</article>]]></description>
 </item>
 <item>
 <title>Anyway，希望论坛上的 AI 帖少一点吧，AI 文真是看着头疼</title>
@@ -165,7 +503,18 @@
 <guid isPermaLink="false">fdafcca24152b8dd5d2585a881eeb2ede7127592</guid>
 <pubDate>Fri, 18 Dec 2026 07:25:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797519668016">链滴社区</source>
-<description><![CDATA[<p>gender9441 · 链滴社区</p><p>最近论坛里的 AI 帖确实有点多了。我倒不是反对大家使用新工具，查资料、整理信息、修改病句，这些都很正常。但现在有些帖子，从观点组织到文字表达，几乎都能交给 AI 完成了。读起来结构完整、层次清楚，甚至每一段都能找到一个恰到好处的总结。说实话，看多了还是挺累的。 我自己写东西比较慢。一篇稍微认真点的帖子，断断续续琢磨几 ..</p>]]></description>
+<description><![CDATA[<p>gender9441 · 链滴社区</p><article class="vditor-reset article-content" data-author="gender9441" data-link="https://ld246.com/article/1797519668016">
+<p>最近论坛里的 AI 帖确实有点多了。我倒不是反对大家使用新工具，查资料、整理信息、修改病句，这些都很正常。但现在有些帖子，从观点组织到文字表达，几乎都能交给 AI 完成了。读起来结构完整、层次清楚，甚至每一段都能找到一个恰到好处的总结。说实话，看多了还是挺累的。</p>
+<p>我自己写东西比较慢。一篇稍微认真点的帖子，断断续续琢磨几天很正常。查资料，整理思路，写完觉得不对，再删掉重来。有时候一个段落改了好几遍，最后也未必满意。不过我觉得这倒是写作有意思的地方。一个人怎么理解问题，为什么会形成某个观点，经历过怎样的犹豫，这些东西不是简单把句子排列整齐就能替代的。</p>
+<p>当然，我也不认为花时间多就一定写得好。只是如果有人几分钟就能生成一篇和别人花几天写出来的东西差不多的文章，那多少会让人重新思考写作的意义。毕竟我们过去投入那么多时间练习表达、积累经验，总不能说这些都不重要吧？</p>
+<p>论坛毕竟是一个社区，不是内容工厂。大家的注意力有限，帖子数量也不是越多越好。如果 AI 内容大量涌入，出现重复选题、相似结构和差不多的表达方式，原本愿意认真分享经验的人可能反而得不到关注。我觉得要求作者标注 AI 参与程度很合理。至于社区要不要限制某些类型的内容，也应该尊重版规和管理者的判断。</p>
+<p>另外，有一种东西我觉得很难忽视，就是 AI 味。</p>
+<p>有些文章看起来确实没什么明显问题。语句通顺，逻辑完整，甚至引用也安排得很好。但读起来就是有点别扭，感觉每句话都说得很妥当，合在一起却又显得不太自然。你很难说清楚具体是哪一句有问题，反正读完以后就是觉得不像一个人在认真表达自己的想法。</p>
+<p>我知道有人会要求给出具体标准。可文字本来就不是流水线产品，难道每一种阅读感受都必须量化吗？一个长期阅读和写作的人，应该有自己的判断力。至于判断是否准确，我觉得也不必每次都争个结果。毕竟读者有权决定自己愿意看什么。</p>
+<p>还有一点，有些作者被质疑使用 AI 后，会反复解释自己为什么写这篇文章，之前做过多少实践，思考了多长时间。我觉得这些经历当然值得尊重，但它们和帖子本身还是两回事。读者没必要先了解作者的全部经历，才能决定是否认可一篇文章。创作过程可以很复杂，最终呈现出来的东西却未必有价值。</p>
+<p>说到这里，顺便交代一下，这篇帖子也使用了 AI。我把想讨论的问题和一些想法交给它整理，自己看了几遍，删改了一些内容。这样做确实省了不少时间，至少不用像以前那样为了几个段落反复折腾。</p>
+<p>不过，我还是觉得论坛应该少一点这样的帖子。Anyway，希望论坛上的 AI 帖少一点吧。AI 文真是看着头疼。</p>
+</article>]]></description>
 </item>
 <item>
 <title>思源笔记未来会不会支持远程 MCP</title>
@@ -181,7 +530,10 @@
 <guid isPermaLink="false">996ea60f56a97a1faec9e20c7b9016529788b6a6</guid>
 <pubDate>Fri, 18 Dec 2026 06:11:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797574201977">链滴社区</source>
-<description><![CDATA[<p>dbj1011 · 链滴社区</p><p>电脑端遇到的报错提示“同步失败：数据仓库已被损坏，请重置数据仓库 (Provider: SiYuan) v3.9.0”，当前版本 v3.9.0，检查更新已是最新版。目前电脑端的新文档已无法上传同步，急求各位大佬支持，感谢！ [图片]</p>]]></description>
+<description><![CDATA[<p>dbj1011 · 链滴社区</p><article class="vditor-reset article-content" data-author="dbj1011" data-link="https://ld246.com/article/1797574201977">
+<p>电脑端遇到的报错提示“同步失败：数据仓库已被损坏，请重置数据仓库 (Provider: SiYuan) v3.9.0”，当前版本 v3.9.0，检查更新已是最新版。目前电脑端的新文档已无法上传同步，急求各位大佬支持，感谢！</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-BlpsDii.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>原来用户拿 AI 写几篇长文就能让思源 slogan 任凭打扮</title>
@@ -189,7 +541,11 @@
 <guid isPermaLink="false">a398b6f20789054bcbe0b9b547bcd87439d7451d</guid>
 <pubDate>Fri, 18 Dec 2026 04:54:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797559439655">链滴社区</source>
-<description><![CDATA[<p>Imuvux · 链滴社区</p><p>不仅很符合【与智能体同行】，还能升级成【被智能体栓绳】。要是随便一个人写个两万字毫无感情的脱离现实的小作文就能改变思源的方向，那我一天能让思源换十八个方向，四面出击这一块( 需要说明的是，以上内容不是理性分析，而是情绪化吐槽，并不代表本人对思源笔记发展方向存在否定意图，也不意味着思源与 AI 深度结合是错误的方向。不能 ..</p>]]></description>
+<description><![CDATA[<p>Imuvux · 链滴社区</p><article class="vditor-reset article-content" data-author="Imuvux" data-link="https://ld246.com/article/1797559439655">
+<p>不仅很符合【与智能体同行】，还能升级成【被智能体栓绳】。要是随便一个人写个两万字毫无感情的脱离现实的小作文就能改变思源的方向，那我一天能让思源换十八个方向，四面出击这一块(</p>
+<p>需要说明的是，以上内容不是理性分析，而是情绪化吐槽，并不代表本人对思源笔记发展方向存在否定意图，也不意味着思源与 AI 深度结合是错误的方向。不能因为思源官方声称与智能体同行，就认为全局属性兑现不了、白板兑现不了、手写笔记兑现不了。部分用户坐井观天的言论不能由此推出思源整体的发展方向，不能仅凭以上言论就将自己代入抨击对象。</p>
+<p>需要我为思源笔记生成 42 个可行 slogan 吗？</p>
+</article>]]></description>
 </item>
 <item>
 <title>任务列表块下的有序列表块，提示未找到内容块</title>
@@ -197,7 +553,11 @@
 <guid isPermaLink="false">0f82e38f4db7775125b7d7bf812ce92f39313a71</guid>
 <pubDate>Fri, 18 Dec 2026 03:31:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797564258360">链滴社区</source>
-<description><![CDATA[<p>wJay · 链滴社区</p><p>请问有大佬遇到这种情况吗？在任务列表块下的子项做有序列表块，随便一动就提示未找到内容块 [图片] [图片]</p>]]></description>
+<description><![CDATA[<p>wJay · 链滴社区</p><article class="vditor-reset article-content" data-author="wJay" data-link="https://ld246.com/article/1797564258360">
+<p>请问有大佬遇到这种情况吗？在任务列表块下的子项做有序列表块，随便一动就提示未找到内容块</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-O5v2mto.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-gVnJsdc.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>输出已达到最大补全 Token 数限制</title>
@@ -205,7 +565,9 @@
 <guid isPermaLink="false">3e3a727e2f628ac8a6c28160ffa7f95eab73425f</guid>
 <pubDate>Fri, 18 Dec 2026 01:12:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797497556959">链滴社区</source>
-<description><![CDATA[<p>Ganymede · 链滴社区</p><p>我在使用 3.9 更新的思源 DeepSeek 的时候，会经常出现这个提示。但使用 DeepSeek 官网的 API 却没事。请问思源中转的 DeepSeek 跟官网 API 有区别吗？如果有的话，可以通过什么方式让中转的使用体验跟官网 API 一样？</p>]]></description>
+<description><![CDATA[<p>Ganymede · 链滴社区</p><article class="vditor-reset article-content" data-author="Ganymede" data-link="https://ld246.com/article/1797497556959">
+<p>我在使用 3.9 更新的思源 DeepSeek 的时候，会经常出现这个提示。但使用 DeepSeek 官网的 API 却没事。请问思源中转的 DeepSeek 跟官网 API 有区别吗？如果有的话，可以通过什么方式让中转的使用体验跟官网 API 一样？</p>
+</article>]]></description>
 </item>
 <item>
 <title>点击制卡出现以下提示，怎么解决？</title>
@@ -221,7 +583,9 @@
 <guid isPermaLink="false">994de4a01d11324440b6bbc1a3c5cd0dfc7da3d3</guid>
 <pubDate>Thu, 17 Dec 2026 23:39:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797549184492">链滴社区</source>
-<description><![CDATA[<p>xnyshu · 链滴社区</p><p>记得几个版本前标题就允许半角斜杠了的。</p>]]></description>
+<description><![CDATA[<p>xnyshu · 链滴社区</p><article class="vditor-reset article-content" data-author="xnyshu" data-link="https://ld246.com/article/1797549184492">
+<p>记得几个版本前标题就允许半角斜杠了的。</p>
+</article>]]></description>
 </item>
 <item>
 <title>我发现了 AI 带来的最大坏处</title>
@@ -229,7 +593,19 @@
 <guid isPermaLink="false">ed61ec4c1fa31d23b5b224bbe43625bd9dbd91bc</guid>
 <pubDate>Thu, 17 Dec 2026 23:04:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797515503266">链滴社区</source>
-<description><![CDATA[<p>wfan14513 · 链滴社区</p><p>我是一个编程纯小白，连 markdown 语法也是早期学着用 obsidian 和思源的时候学的。从 10 月底开始使用 workbuddy，用 DeepSeek flash 模型，做了下面这些东西： 做了一个期货复盘软件（为了用期货复盘软件，每年要花千把块，现在就从闲鱼花了 16 块买 K 线数据） 做了 1 个 o ..</p>]]></description>
+<description><![CDATA[<p>wfan14513 · 链滴社区</p><article class="vditor-reset article-content" data-author="wfan14513" data-link="https://ld246.com/article/1797515503266">
+<p>我是一个编程纯小白，连 markdown 语法也是早期学着用 obsidian 和思源的时候学的。从 10 月底开始使用 workbuddy，用 DeepSeek flash 模型，做了下面这些东西：</p>
+<ol>
+<li>做了一个期货复盘软件（为了用期货复盘软件，每年要花千把块，现在就从闲鱼花了 16 块买 K 线数据）</li>
+<li>做了 1 个 obsidian 插件</li>
+<li>做了 2 个思源插件</li>
+<li>做了 2 个安卓 app（一款取代了滴答清单）</li>
+<li>做了几个 skill 把一些重复的工作给自动化了</li>
+</ol>
+<p>然后，我发现了用 ai 带来的最大的坏处——久坐！！！</p>
+<p>每天对着电脑的时间超大幅增加，痔疮都要出来了，奶奶的，打算做一个定时提醒 app 来提醒自己时不时起来运动一下。</p>
+<p>珍惜健康，远离 ai<img alt="trollface" class="emoji" src="https://cdn.jsdelivr.net/npm/vditor/dist/images/emoji/trollface.png" title="trollface"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>「与智能体同行」根本兑现不了</title>
@@ -245,7 +621,55 @@
 <guid isPermaLink="false">381c6d94d4a18602e62ba03e64781c173b201be9</guid>
 <pubDate>Thu, 17 Dec 2026 10:51:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797504679080">链滴社区</source>
-<description><![CDATA[<p>7758 · 链滴社区</p><p>笔记类 语雀 有道云笔记 Typora Notion obsidian 办公软件 WPS 坚果云 欧陆词典 百度网盘 Microsoft 办公套装 XMind -- 思维导图 uPic -- 图床工具 PDF Professional -- PDF 阅读、标注 Developer tools Wox -- 效率软件 F ..</p>]]></description>
+<description><![CDATA[<p>7758 · 链滴社区</p><article class="vditor-reset article-content" data-author="7758" data-link="https://ld246.com/article/1797504679080">
+<h2 id="笔记类">笔记类</h2>
+<ul>
+<li>语雀</li>
+<li>有道云笔记</li>
+<li>Typora</li>
+<li>Notion</li>
+<li>obsidian</li>
+</ul>
+<h2 id="办公软件">办公软件</h2>
+<ul>
+<li>WPS</li>
+<li>坚果云</li>
+<li>欧陆词典</li>
+<li>百度网盘</li>
+<li>Microsoft 办公套装</li>
+<li>XMind  -- 思维导图</li>
+<li>uPic  -- 图床工具</li>
+<li>PDF Professional -- PDF 阅读、标注</li>
+</ul>
+<h2 id="Developer-tools">Developer tools</h2>
+<ul>
+<li>Wox  -- 效率软件</li>
+<li>FileZilla  -- FTP 工具</li>
+<li>PxCook  -- 图片测量</li>
+<li>Postman  -- 接口测试</li>
+<li>VS code   -- 代码编辑器</li>
+<li>VMware Fusion  -- 虚拟机</li>
+<li>IntelliJ IDEA  -- 代码编辑器</li>
+<li>WebStorm  -- 代码编辑器</li>
+<li>XShell、FinalShell  -- ssh 工具</li>
+<li>Navicat Premium  -- 数据库可视化工具</li>
+</ul>
+<h2 id="工具类">工具类</h2>
+<ul>
+<li>迅雷</li>
+<li>7-Zip  -- 解压</li>
+<li>IDM  -- 下载工具</li>
+<li>Geek  -- App 删除工具</li>
+<li>PotPlayer  -- 播放视频</li>
+<li>ShadowsocksX-NG  -- 小火箭</li>
+<li>TrafficMonitor  -- 网速监控悬浮窗软件</li>
+<li>文件名精灵  -- 批量修改文件、文件夹名称</li>
+<li>FastoneCapture、 Snipaste、sinplite  -- 截图</li>
+<li>Twinkle Tray  -- Windows 10 和 11 的外接显示器亮度控制应用</li>
+<li>Auto Dark Mode  -- 让 Windows 跟随日出日落，自动切换深色与浅色</li>
+<li>EaseUS Data Recovery Wizard（易我数据恢复） --误删文件恢复工具</li>
+</ul>
+</article>]]></description>
 </item>
 <item>
 <title>siyuan-pledger 一个基于思源笔记的账本插件</title>
@@ -253,7 +677,43 @@
 <guid isPermaLink="false">03dc1eb08e71d17fa430f49ee2d13be3933f6781</guid>
 <pubDate>Thu, 17 Dec 2026 08:58:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797497883930">链滴社区</source>
-<description><![CDATA[<p>double3 · 链滴社区</p><p>什么是 siyuan-pledger [链接] 发布第一版于 2026 年 2 月 11 日，到现在最新的一版（0.3.0）已经 10 个月了 pLedger 也就是 Personal Ledger，意味着这个插件目标是服务于私人的资产管理，也希望其『本子』的形态能够跟笔记软件很好的融合 截至目前，本插件已经有 1k  ..</p>]]></description>
+<description><![CDATA[<p>double3 · 链滴社区</p><article class="vditor-reset article-content" data-author="double3" data-link="https://ld246.com/article/1797497883930">
+<h3 id="什么是-siyuan-pledger">什么是 siyuan-pledger</h3>
+<p><a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fdouble3-org%2Fsiyuan-pledger" rel="nofollow ugc" target="_blank">siyuan-pLedger</a> 发布第一版于 2026 年 2 月 11 日，到现在最新的一版（0.3.0）已经 10 个月了</p>
+<p>pLedger 也就是 Personal Ledger，意味着这个插件目标是服务于私人的资产管理，也希望其『本子』的形态能够跟笔记软件很好的融合</p>
+<p>截至目前，本插件已经有 1k 的下载量，在 GitHub 上也俘获 8 颗 star，有 8 位朋友通过 issues 指出本项目的问题和不足，真心感谢你们</p>
+<p>考虑到这个需求并不大众，加之作者能力平庸，尽管这不是一个很喜人的成绩，但是我依然挺满意的</p>
+<h3 id="siyuan-pledger-能做什么">siyuan-pledger 能做什么</h3>
+<p>其实它的功能很简单，准确说只有『记一笔』和『登记资产』两个功能，在 26 年的今天，即使作为插件，它都单薄的令人心疼，这两个功能也简单的几乎不需要介绍</p>
+<p><strong>记一笔</strong> 将每笔收入或支出保存为思源文档中的独立块，正文展示账单内容，块属性保存金额、日期、分类等信息，支持按月集中存放或写入对应日期的日记，插件中可以查看收支趋势、分类占比和每日明细，也可以编辑记录、跳转到原始块</p>
+<p><strong>登记资产</strong> 将各账户的余额，以日期为单位保存为资产快照，以表格形式存放在指定文档的年度子文档中，插件中可以查看最新总资产、历史变化、目标进度和各账户明细，并支持新增、修改和删除快照</p>
+<p>我之前在一个 issues 回答过，siyuan-pledger 实际上就是对 siyuan 的特殊数据（既包含 <code>pledge</code> 属性的块或放置在特定位置的数据），进行可视化展示，反之，则是通过插件在 siyuan 中写入适配插件的数据</p>
+<p>仅此而已</p>
+<h3 id="siyuan-pledger-有什么特色">siyuan-pledger 有什么特色</h3>
+<p>当然，市面上有很多记账软件，开源的、收费的、离线的、多人协作的、甚至在思源中 pledger 也不是唯一的记账插件，它们大多都很成熟，功能很齐全，一些 app 甚至可以捕捉用户的付/收款行为，实现无感记账，但是它们太大了，现在许多的软件都太大了</p>
+<p>最开始，用 excel 就可以很好的管理我可怜的资产了，再后来，我想在笔记软件中记录，这就是 pLedger 是 siyuan 插件而不是独立程序的原因</p>
+<p>所以功能简单，正是特点之一</p>
+<p>在 0.3.0 版本之前，siyuan-pledger 都是一个非常传统的插件，但是现在『云导入』功能的加入，再配合我提供的 skills（<a href="https://ld246.com/forward?goto=%5Bhttps%3A%2F%2Fgithub.com%2Fdouble3-org%2Fsiyuan-pledger%5D%28https%3A%2F%2Fgithub.com%2Fdouble3-org%2Fskills%2Ftree%2Fmain%2Fsiyuan-pledger-helper%29" rel="nofollow ugc" target="_blank">siyuan-pledger-helper</a>），让它勉强算是攀上了 AI 的高枝</p>
+<p>『云导入』有一套很好理解的工作流：首先在你喜欢的智能体上安装 skills，然后将你的账单或者资产截图发给它（载体不局限于图片，虽然 skills 没有直接适配其他情况，但是我相信现有的 AI 足够可以理解），它会在你指定的飞书文档中以 json 格式保存这些数据，最后你可以通过 siyuan-pledger 的『云导入』功能，按需导入账单或者资产</p>
+<p>这不是最优雅的方式，但是，这是我能想到的，平衡了易用、成本、操作门槛的方案，如果有更好的方案，欢迎提交 issues 或者直接提交 PR</p>
+<p>Q：为什么选择飞书文档作为中转？</p>
+<p>飞书当然不是唯一的选择，而且由于这套工作流需要创建飞书企业版（为了能自建应用），使得有一定的操作门槛和不便捷</p>
+<p>我的理由如下：首先飞书对于 AI 的拥抱相当积极，API 调用的额度也足够用；其次豆包是国民级软件，普及率很高，而且实测下来，我一次调用（指一次会话发送 1~7 张图片并指定使用 siyuan-pledger-helper）实际消耗 1 ~ 3 个积分，如果模型是 auto 的话基本都会触发小额免费，额度是足够用的，并且直接操作飞书的技能；最后，豆包是多端的，飞书也是云端的，几乎覆盖了所有的使用场景。几经权衡，我选用了飞书作为中转</p>
+<p>当然，其实 siyuan 提供的收集箱或者直接通过 S3 对象存储来实现可能会更贴合 siyuan 原生的表现，但是，收集箱的功能我并没有开通（之前开通过一年，使用频率很低），我无法测试实际的可用性；而通过 S3 存储的方式使用门槛就更高了（尽管能通过 S3 存储笔记是我使用 siyuan 的最重要的原因之一）</p>
+<h3 id="写在最后">写在最后</h3>
+<p>siyuan-pledger 的另一个作者是 Codex，差不多消耗了两轮 plus 的 5 小时限额（包含 UI 设计）</p>
+<p>AI 的的发展速度令人惊叹，AI 的能力强大的让人失落</p>
+<p>还记得我最早接触 AI 是 23 年，在同事口中听说了有一个叫 ChatGPT 的东西，体验之后，惊为天人，当时类似 Agent、Skills 的概念还不流行，只是在页面进行简单的对话或者调用 API，彼时国产 AI 起步，能力像孱弱的孩童（有一次，我跟国内某 AI 就小年的第二天是不是除夕展开过激烈的争吵 😂）</p>
+<p>之前我一直自诩是一个比较专业的程序员（至少在某些方面），但时至今日，我必须承认，AI 在编程上的能力对我简直是降维打击，什么『内功』什么『护城河』，在 AI 面前简直不值一提</p>
+<p>就拿 pledger 来说，我用 Codex 只用了两天的时间（如果按小时的话可能不到 10 个小时）就完成了设计、开发、测试、发布，如果我用古法编程，可能需要一周的时间来完成，而且质量肯定不如 Codex</p>
+<p>更令人沮丧的是，我对于 AI 生成的代码也基本失控了，它写的实在太多太快了，我不知道这样的项目还算不算自己的项目，它可能只是在我的 GitHub 仓库上罢了</p>
+<p>而且，我相信，随着模型的逐渐强大，作为 AI 使用者的差距也会被抹平，你只需要残留对结果的判断和基本的表达能力即可</p>
+<p>我甚至怀疑，未来我们的终端设备（手机、电脑等）也可能不需要各种应用了，尽管许愿就好了，你唯一要做的，便是把常用的指令整理到桌面上，方便点击就行了</p>
+<p>如果你问我，我要怎么办？</p>
+<p>睡大觉、喝大水、散大步</p>
+<p>就像一个骑手看到汽车在身边呼啸，他只会继续骑马，同时在心里盘算着如何能躺在汽车里睡觉</p>
+<p>而不会想要在速度上超过汽车</p>
+</article>]]></description>
 </item>
 <item>
 <title>思源笔记多个数据库字段关联同步</title>
@@ -261,7 +721,14 @@
 <guid isPermaLink="false">5161efabbb92348b19c101341a0ff4ae0612057a</guid>
 <pubDate>Thu, 17 Dec 2026 08:47:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797435149215">链滴社区</source>
-<description><![CDATA[<p>Daiman · 链滴社区</p><p>[图片] 使用场景。 我有数据库 A，字段 α。 我又数据库 B，字段 β。 我在数据库 C 中，希望当字段甲满足某种条件时，字段乙能自动填入数据库 A 字段 α 和数据库 B 字段 β 对应条目的内容。且当我修改 α 和 β 对应条目的内容时，数据库 C 中字段乙中的内容也能够实时同步更新。 要实现这个使用场景，要如 ..</p>]]></description>
+<description><![CDATA[<p>Daiman · 链滴社区</p><article class="vditor-reset article-content" data-author="Daiman" data-link="https://ld246.com/article/1797435149215">
+<p><img alt="PixPin20261216232530.png" data-src="https://b3logfile.com/file/2026/12/PixPin_2026-12-16_23-25-30-S7YPJBj.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>使用场景。</p>
+<p>我有数据库 A，字段 α。</p>
+<p>我又数据库 B，字段 β。</p>
+<p>我在数据库 C 中，希望当字段甲满足某种条件时，字段乙能自动填入数据库 A 字段 α 和数据库 B 字段 β 对应条目的内容。且当我修改 α 和 β 对应条目的内容时，数据库 C 中字段乙中的内容也能够实时同步更新。</p>
+<p>要实现这个使用场景，要如何做呀？</p>
+</article>]]></description>
 </item>
 <item>
 <title>请问为什么会突然出现这么多文档</title>
@@ -269,7 +736,10 @@
 <guid isPermaLink="false">bea0b3f02ca5d1b4706ff7c8cbc00bea32ac8876</guid>
 <pubDate>Thu, 17 Dec 2026 08:33:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797490685219">链滴社区</source>
-<description><![CDATA[<p>qihangjihua · 链滴社区</p><p>[图片] 打开设置了目录的文件之后就会突然出现很多一样的空白文档，删除之后又会出现，我已经把目录插件关闭了还是会这样，突然出现的</p>]]></description>
+<description><![CDATA[<p>qihangjihua · 链滴社区</p><article class="vditor-reset article-content" data-author="qihangjihua" data-link="https://ld246.com/article/1797490685219">
+<p><img alt="图片.png" data-src="https://b3logfile.com/file/2026/12/图片-rH9Ybza.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>打开设置了目录的文件之后就会突然出现很多一样的空白文档，删除之后又会出现，我已经把目录插件关闭了还是会这样，突然出现的</p>
+</article>]]></description>
 </item>
 <item>
 <title>文档重命名样式讨论</title>
@@ -277,7 +747,10 @@
 <guid isPermaLink="false">11d1ffab9a7d1a10dcf36bb781dd74d022f38fd9</guid>
 <pubDate>Thu, 17 Dec 2026 07:01:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797487004056">链滴社区</source>
-<description><![CDATA[<p>LiulangZ · 链滴社区</p><p>[图片] 这个样式有点丑，但又说不上哪里丑，就是感觉怪怪的</p>]]></description>
+<description><![CDATA[<p>LiulangZ · 链滴社区</p><article class="vditor-reset article-content" data-author="LiulangZ" data-link="https://ld246.com/article/1797487004056">
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-zFZXUSs.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>这个样式有点丑，但又说不上哪里丑，就是感觉怪怪的</p>
+</article>]]></description>
 </item>
 <item>
 <title>希望思源笔记增加支持手写笔记的功能</title>
@@ -285,7 +758,9 @@
 <guid isPermaLink="false">1434ba982aa4ded472de1407ec46c4122f61603c</guid>
 <pubDate>Thu, 17 Dec 2026 06:51:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797488716140">链滴社区</source>
-<description><![CDATA[<p>zxstrive · 链滴社区</p><p>尤其是手机和平板端迫切需要。</p>]]></description>
+<description><![CDATA[<p>zxstrive · 链滴社区</p><article class="vditor-reset article-content" data-author="zxstrive" data-link="https://ld246.com/article/1797488716140">
+<p>尤其是手机和平板端迫切需要。</p>
+</article>]]></description>
 </item>
 <item>
 <title>忘记加密笔记本主密码怎么办？</title>
@@ -293,7 +768,9 @@
 <guid isPermaLink="false">c4249e4af9ba42fd0207a8bab3dabe0093ba42b7</guid>
 <pubDate>Thu, 17 Dec 2026 06:45:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797487617285">链滴社区</source>
-<description><![CDATA[<p>Serenite · 链滴社区</p><p>加密笔记本主密码忘记，创建新的加密笔记本也需要主密码，怎么删除之前或者找回主密码，请问新建笔记本</p>]]></description>
+<description><![CDATA[<p>Serenite · 链滴社区</p><article class="vditor-reset article-content" data-author="Serenite" data-link="https://ld246.com/article/1797487617285">
+<p>加密笔记本主密码忘记，创建新的加密笔记本也需要主密码，怎么删除之前或者找回主密码，请问新建笔记本</p>
+</article>]]></description>
 </item>
 <item>
 <title>自动同步失败次数过多</title>
@@ -301,7 +778,10 @@
 <guid isPermaLink="false">2e38a9fd6993724b7076cb2e729ca1b2f4f9fbc3</guid>
 <pubDate>Thu, 17 Dec 2026 06:01:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797485894066">链滴社区</source>
-<description><![CDATA[<p>zchjeff · 链滴社区</p><p>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈 自动同步将在 14:12:00 重试，也可以手动同步 v3.9.0 同步失败：download path conflict between local &#x27;/plugins/sy-doc-toc/i18n\en_US.json&#x27; and cloud &#x27;/plu ..</p>]]></description>
+<description><![CDATA[<p>zchjeff · 链滴社区</p><article class="vditor-reset article-content" data-author="zchjeff" data-link="https://ld246.com/article/1797485894066">
+<p>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈 自动同步将在 14:12:00 重试，也可以手动同步 v3.9.0</p>
+<p>同步失败：download path conflict between local "/plugins/sy-doc-toc/i18n\en_US.json" and cloud "/plugins/sy-doc-toc/i18n/en_US.json" (Provider: S3) v3.9.0</p>
+</article>]]></description>
 </item>
 <item>
 <title>更新完 3.9.0 出现的问题</title>
@@ -309,7 +789,11 @@
 <guid isPermaLink="false">fa5b0a0c503614a717ca87a85f13be8c32050a29</guid>
 <pubDate>Thu, 17 Dec 2026 04:46:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797469634362">链滴社区</source>
-<description><![CDATA[<p>zengcanhuang · 链滴社区</p><p>[图片] [图片] 文件层级很奇怪，有些文件打开变成一个地址链接</p>]]></description>
+<description><![CDATA[<p>zengcanhuang · 链滴社区</p><article class="vditor-reset article-content" data-author="zengcanhuang" data-link="https://ld246.com/article/1797469634362">
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-QAMgUCw.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-Ll9KirO.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>文件层级很奇怪，有些文件打开变成一个地址链接</p>
+</article>]]></description>
 </item>
 <item>
 <title>v3.5.3 手机端 APP 提示同步失败的问题</title>
@@ -317,7 +801,10 @@
 <guid isPermaLink="false">ac4617f64b8cf6bb3cac76668abc75185a4d27bf</guid>
 <pubDate>Thu, 17 Dec 2026 03:34:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797476727495">链滴社区</source>
-<description><![CDATA[<p>jacoblin · 链滴社区</p><p>购买的功能特性，自建 S3 存储，异地 Tailscale 组网，电脑端一直正常，可以同步，手机端有时正常，有时提示仓库已被损坏，无法同步，应该怎么解决？ [图片]</p>]]></description>
+<description><![CDATA[<p>jacoblin · 链滴社区</p><article class="vditor-reset article-content" data-author="jacoblin" data-link="https://ld246.com/article/1797476727495">
+<p>购买的功能特性，自建 S3 存储，异地 Tailscale 组网，电脑端一直正常，可以同步，手机端有时正常，有时提示仓库已被损坏，无法同步，应该怎么解决？</p>
+<p><img alt="S6121710592185org.b3log.siyuan.png" data-src="https://b3logfile.com/file/2026/12/S61217-10592185_org.b3log.siyuan-AVHLFOI.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>手机版思源不能识别 markdown 表格格式</title>
@@ -325,7 +812,11 @@
 <guid isPermaLink="false">cc3f170966448609bef0340c7cc0a318a27d1984</guid>
 <pubDate>Thu, 17 Dec 2026 03:19:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797475577034">链滴社区</source>
-<description><![CDATA[<p>bj2 · 链滴社区</p><p>[图片] [图片] 复制的 markdown 表格源码粘贴到手机版思源里识别不了</p>]]></description>
+<description><![CDATA[<p>bj2 · 链滴社区</p><article class="vditor-reset article-content" data-author="bj2" data-link="https://ld246.com/article/1797475577034">
+<p><img alt="Screenshot20261217104328.jpg" data-src="https://b3logfile.com/file/2026/12/Screenshot_20261217_104328-KwcGPED.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="Screenshot20261217104351.jpg" data-src="https://b3logfile.com/file/2026/12/Screenshot_20261217_104351-NHI2OMk.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>复制的 markdown 表格源码粘贴到手机版思源里识别不了</p>
+</article>]]></description>
 </item>
 <item>
 <title>文档树文档无法排序</title>
@@ -333,7 +824,9 @@
 <guid isPermaLink="false">28b62ee856019ef00be384304565e417a5e51c2e</guid>
 <pubDate>Thu, 17 Dec 2026 02:27:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797468978527">链滴社区</source>
-<description><![CDATA[<p>LiulangZ · 链滴社区</p><p>在文档树上更改某个文档的名字后，收起后在展开这个笔记本后，文档不能按照排序规则更新排序【以前是可以的】</p>]]></description>
+<description><![CDATA[<p>LiulangZ · 链滴社区</p><article class="vditor-reset article-content" data-author="LiulangZ" data-link="https://ld246.com/article/1797468978527">
+<p>在文档树上更改某个文档的名字后，收起后在展开这个笔记本后，文档不能按照排序规则更新排序【以前是可以的】</p>
+</article>]]></description>
 </item>
 <item>
 <title>（暂时放弃）关于数据库的单选 or 多选 or 新增“标签”字段</title>
@@ -341,7 +834,24 @@
 <guid isPermaLink="false">b9e98b4fc857d094190c19d4e4a44b8f714fcdfc</guid>
 <pubDate>Thu, 17 Dec 2026 02:25:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797462400820">链滴社区</source>
-<description><![CDATA[<p>zhang3050 · 链滴社区</p><p>背景 最近写日记时候，发觉日记的内容比较零散，记的一年多日记也有几百篇了。但是几百篇日记堆一起，除非想特别回顾固定日期的内容，可能会去看看，平常看到这么多也不想去翻了。 这时候想到标签，对日记内容每次写的时候就打上标签，并且这种零散的内容很适合用标签管理分类。 因为我的日记统一放在了数据库里管理，每天都会新建条目，作为 ..</p>]]></description>
+<description><![CDATA[<p>zhang3050 · 链滴社区</p><article class="vditor-reset article-content" data-author="zhang3050" data-link="https://ld246.com/article/1797462400820">
+<h2 id="背景">背景</h2>
+<p>最近写日记时候，发觉日记的内容比较零散，记的一年多日记也有几百篇了。但是几百篇日记堆一起，除非想特别回顾固定日期的内容，可能会去看看，平常看到这么多也不想去翻了。</p>
+<p>这时候想到标签，对日记内容每次写的时候就打上标签，并且这种零散的内容很适合用标签管理分类。</p>
+<p>因为我的日记统一放在了数据库里管理，每天都会新建条目，作为当天的日记。所以我就想了想，能不能不用软件自带的标签，因为这样跟数据库聚合时候，例如查看某项占比，以及在数据库里分组，通过数据库 chart 查看图表，软件的标签就有点麻烦。</p>
+<h2 id="想法">想法</h2>
+<p>所以想到了，数据库的单选，或者多选字段，支持类似标签那样，父子关系。</p>
+<p>想要在，</p>
+<ol>
+<li>选择时候，把子选项分组在父选项下，可以折叠；</li>
+<li>统计父选项数量或者筛选时，把子选项带进去，我感觉实习这两个就够了。</li>
+</ol>
+<h2 id="最后">最后</h2>
+<p>我之前管理书籍时，对书籍进行分类管理时候，大多数是用一个单选字段，作为父标签，然后再加一个多选作为子标签，但是稍微就有点麻烦，多选字段的内容会混在一起，不好区分管理，以及给条目添加时会比较繁杂。（标签肯定会越用越多，特别是涉及日常生活，各种琐事）</p>
+<p>话说，这是不是就算实现了局部标签的功能😂</p>
+<h2 id="叠甲">叠甲</h2>
+<p>不清楚这个需求是否太小众了，主要是数据库作为聚合信息并展示的工具太好用了，所以想到这种情况时就想着直接用数据库来解决。也想直接使用新出的图表视图来展示，不用自己写 HTML 框架去读取标签数据然后聚合生成展示了😂</p>
+</article>]]></description>
 </item>
 <item>
 <title>简单通用的日志记录方式</title>
@@ -349,7 +859,31 @@
 <guid isPermaLink="false">30fd10009d2b455f72de5fd2814ff081f6c1ea5e</guid>
 <pubDate>Wed, 16 Dec 2026 17:38:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797442728614">链滴社区</source>
-<description><![CDATA[<p>ennea · 链滴社区</p><p>date: 2026-02-16 up: 纯文本笔记方案 2026-02-16 10:16:12 一种简单通用的日志记录方式，所有日志内容放在一个纯文本文件中，每一条记录用时间戳标识，时间戳采用 markdown 五级标题格式，标题下的内容都归属于这个时间戳，可以随意记录。 2026-02-16 10:18:23 如果 ..</p>]]></description>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797442728614">
+<p>date: 2026-02-16<br/>
+up: 纯文本笔记方案</p>
+<h6 id="2026-02-16-10-16-12">2026-02-16 10:16:12</h6>
+<p>一种简单通用的日志记录方式，所有日志内容放在一个纯文本文件中，每一条记录用时间戳标识，时间戳采用 markdown 五级标题格式，标题下的内容都归属于这个时间戳，可以随意记录。</p>
+<h6 id="2026-02-16-10-18-23">2026-02-16 10:18:23</h6>
+<p>如果你使用 Obsidian 来记笔记的话，这样还解决了引用的问题，因为 Obsidian 支持引用到笔记文件其中某一标题，通过［［日志#2026-02-16 10:16:12］］ 这样的链接，就可以跳转、引用到这条记录。</p>
+<h6 id="2026-02-18-11-14-23">2026-02-18 11:14:23</h6>
+<p>将光标置于时间戳标题这一行，右键可以"移动当前章节"，将这一标题块移动到任意笔记中。</p>
+<h6 id="2026-02-18-11-17-39">2026-02-18 11:17:39</h6>
+<p>代码示例</p>
+<pre><code>日志.md
+
+###### yyyy-MM-DD HH:mm:ss
+记录的内容
+
+###### yyyy-MM-DD HH:mm:ss
+每条记录之间用空行分割
+
+</code></pre>
+<h6 id="2026-03-21-21-00-22">2026-03-21 21:00:22</h6>
+<p>说实话，记录一条内容，得先放在某一天的日记文件中挺麻烦的，按道理，记录和管理的对象是每一条内容，结果这样要先面对每一天的日记文件。<br/>
+每天一个日记文件也挺麻烦的，一年下来几百个文件，一眼望去，也看不到里面有啥内容，还得一个一个去翻。<br/>
+与其这样，还不如就把所有记录的内容，按条记录在同一个笔记文件中，反倒一目了然。</p>
+</article>]]></description>
 </item>
 <item>
 <title>整个桌面及子目录的文件被未知原因批量复制到思源资源目录</title>
@@ -357,7 +891,41 @@
 <guid isPermaLink="false">326859640c1f67bd25200a15984e826870fdb693</guid>
 <pubDate>Wed, 16 Dec 2026 16:20:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797396396661">链滴社区</source>
-<description><![CDATA[<p>1ssss · 链滴社区</p><p>今天发现思源笔记的云空间占用从原来的不到 4GB 增长到了 7GB 多。由于平时比较克制地使用图片、视频等附件，因此对这次异常增长进行了排查。 一、异常现象 在「设置—资源」中发现了大量未被引用的资源文件。清理后，通过本地历史目录找回了这批文件，进一步检查发现： 这些文件来自我的 Windows 桌面，包括桌面上各个文 ..</p>]]></description>
+<description><![CDATA[<p>1ssss · 链滴社区</p><article class="vditor-reset article-content" data-author="1ssss" data-link="https://ld246.com/article/1797396396661">
+<p>今天发现思源笔记的云空间占用从原来的不到 4GB 增长到了 7GB 多。由于平时比较克制地使用图片、视频等附件，因此对这次异常增长进行了排查。</p>
+<h3 id="一-异常现象"><strong>一、异常现象</strong></h3>
+<p>在「设置—资源」中发现了大量未被引用的资源文件。清理后，通过本地历史目录找回了这批文件，进一步检查发现：</p>
+<ul>
+<li>这些文件来自我的 Windows 桌面，包括桌面上各个文件夹及其子文件夹中的文件。</li>
+<li>文件类型非常杂，包括 PDF、MOBI、ZIP、TXT  图片等。</li>
+<li>文件均经过了思源资源文件的标准重命名，带有时间戳和随机字符后缀。</li>
+<li>可见样本的生成时间高度集中在 2026 年 11 月 29 日 16:57—16:58。</li>
+<li>这些文件没有对应的笔记正文引用，却占用了大量云空间。</li>
+</ul>
+<p>从文件来源、类型及时间分布来看，应该是某次操作递归遍历了整个桌面目录，并将其中的文件批量复制到了思源的资源目录。</p>
+<p>后来我发现这个问题之后，清理了未被引用的资源，数据才恢复正常。</p>
+<p>然后在快照里面找到了被清理掉的文件。<code>history/日期-clean/assets/</code></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-BYYojTa.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="P20261216124002.png" data-src="https://b3logfile.com/file/2026/12/P2026-12-16_12-40-02-w62wGWr.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/><img alt="P20261216124059.png" data-src="https://b3logfile.com/file/2026/12/P2026-12-16_12-40-59-PHt8DUz.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h3 id="二-初步排查-及猜测"><strong>二、初步排查-及猜测</strong></h3>
+<p>了解到思源的 Markdown 文件夹导入机制可能会递归遍历目录，并将未被正文引用的非 Markdown 文件也作为资源导入，因此最初怀疑是否与 Markdown 导入功能有关。</p>
+<p>但我随后使用第二工作空间进行了对照测试。即使只导入一个普通的 Markdown 文件夹，整个导入过程也需要相当长的时间，操作感知非常明显。</p>
+<ul>
+<li class="vditor-task vditor-task--done"><input checked="" disabled="" type="checkbox"/>  结合实际使用情况，我基本排除自己通过常规界面误选整个桌面并执行导入的可能性。如此大规模的手动导入，我应该能够察觉。</li>
+<li class="vditor-task vditor-task--done"><input checked="" disabled="" type="checkbox"/>  然后我也试了一下，正常导入单个 Markdown 文件也不会出现这个问题，都是正常的。</li>
+<li class="vditor-task vditor-task--done"><input checked="" disabled="" type="checkbox"/>  我一开始还想着，会不会是一些云同步软件导致的问题。但发现这些并没有在云同步软件的同步范围内，所以不是云同步的问题。</li>
+</ul>
+<p>目前尚不清楚是否存在某些特殊的功能入口、插件、后台调用或程序异常，导致文件处理范围被意外扩大。</p>
+<h3 id="三-后续"><strong>三、后续</strong></h3>
+<ol>
+<li>除了手动导入 Markdown 文件夹以外，思源还有哪些功能或接口可能递归遍历本地目录，并批量写入资源文件？</li>
+<li>是否存在处理单个 Markdown 文件时，意外将其所在父目录整体纳入导入范围的情况？</li>
+<li>是否有其他用户遇到过类似的大规模未引用资源异常增长？</li>
+<li>是否可以通过日志或其他方式，追溯资源文件的具体写入来源及触发操作？</li>
+</ol>
+<p>目前已经清理了这些未引用资源，云空间占用也恢复正常。由于暂时没有找到明确的复现路径，无法判断究竟是软件问题、插件问题，还是某种偶发的异常操作。</p>
+<p><strong>先将这一情况反馈出来，供开发者和其他用户参考</strong>。如果有类似问题可以反馈一下，没有的话就先反馈一下，看看以后会不会复现。</p>
+</article>]]></description>
 </item>
 <item>
 <title>闪念、即刻、微博真的很适合用来实践卡片笔记和双链笔记</title>
@@ -365,7 +933,13 @@
 <guid isPermaLink="false">cce8779eb31cc525f51b2769ce9527ea8af06724</guid>
 <pubDate>Wed, 16 Dec 2026 14:53:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797432806753">链滴社区</source>
-<description><![CDATA[<p>ennea · 链滴社区</p><p>date: 2024-03-31 theme: 双链笔记 所以即刻、微博真的很适合用来实践卡片笔记和双链笔记，每一条推文就是一个卡片，闪念笔记多平台快速记录；看到好的文章分享到即刻，摘录金句，附上自己的感想；还可以对已经发布的推文进行继续讨论，这不就是双链吗，在原贴可以看到有哪些转发和评论，这不就是反链；推文直接也可以 ..</p>]]></description>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797432806753">
+<p>date: 2024-03-31<br/>
+theme: 双链笔记</p>
+<p>所以即刻、微博真的很适合用来实践卡片笔记和双链笔记，每一条推文就是一个卡片，闪念笔记多平台快速记录；看到好的文章分享到即刻，摘录金句，附上自己的感想；还可以对已经发布的推文进行继续讨论，这不就是双链吗，在原贴可以看到有哪些转发和评论，这不就是反链；推文直接也可以互相链接；圈子就是卡片笔记的标签，点进标签可以看到该标签下的所有推文。</p>
+<p>我宣布即刻就是卡片笔记网游，各位玩 flomo、Obsidian、logseq 单机版卡片笔记已经过时了。</p>
+<p>希望即刻官方早点认清形式，加强即刻内容沉淀的能力，凝练大众智慧，接过知乎公众讨论大旗。比如说多个帖子合成一个帖子，一个帖子索引其他帖子等等，不用一个一个复制粘贴。</p>
+</article>]]></description>
 </item>
 <item>
 <title>怎样把纯文本笔记分享为数字花园</title>
@@ -373,7 +947,92 @@
 <guid isPermaLink="false">a80b8bcce2abdc492312ab5d2bdb742243b2fc64</guid>
 <pubDate>Wed, 16 Dec 2026 14:40:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797432039187">链滴社区</source>
-<description><![CDATA[<p>ennea · 链滴社区</p><p>date: 2025-03-27 type: 教程, 推文 share: true 博客搭建方案 数字花园 纯文本笔记方案 怎样把纯文本笔记分享为数字花园 全程只需要在浏览器点点点 + 复制粘贴，Obsidian 中写好笔记就可以直接发布。 不需要复杂的命令行，不需要使用 Git 拉取推送，不需要用电脑本地操作。 笔记 ..</p>]]></description>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797432039187">
+<p>date: 2025-03-27<br/>
+type: 教程, 推文<br/>
+share: true</p>
+<p>博客搭建方案 数字花园 纯文本笔记方案</p>
+<ul>
+<li>怎样把纯文本笔记分享为数字花园
+<ul>
+<li>全程只需要在浏览器点点点 + 复制粘贴，Obsidian 中写好笔记就可以直接发布。
+<ul>
+<li>不需要复杂的命令行，不需要使用 Git 拉取推送，不需要用电脑本地操作。</li>
+<li>笔记书写与分享为网页无缝衔接。
+<ul>
+<li>在手机端也可以写笔记，分享笔记。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>在 Obsidian 中通过 Enveloppe 插件将笔记发布到 Github 仓库。</li>
+<li>使用 Quartz 将 Github 仓库部署在 Cloudflare ，把笔记转化为网页并发布。</li>
+</ul>
+</li>
+<li>需要的应用及服务
+<ul>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Fobsidian.md%2F" rel="nofollow ugc" target="_blank">Obsidian</a></li>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Fquartz.jzhao.xyz%2F" rel="nofollow ugc" target="_blank">Quartz</a></li>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com" rel="nofollow ugc" target="_blank">Github</a></li>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Fdash.cloudflare.com%2F" rel="nofollow ugc" target="_blank">Cloudflare</a></li>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2FEnveloppe%2Fobsidian-enveloppe" rel="nofollow ugc" target="_blank">Enveloppe 插件</a></li>
+</ul>
+</li>
+<li>参考教程
+<ul>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Flazyjack.12123123.xyz%2F%E5%85%B6%E5%AE%83%E8%B5%84%E6%BA%90%2FObsidian%2FQuartz%E4%B8%8EEnveloppe%E6%8F%92%E4%BB%B6%E7%BB%93%E5%90%88%E5%8A%A9%E5%8A%9BObsidian%E6%90%AD%E5%BB%BA%E6%95%B0%E5%AD%97%E8%8A%B1%E5%9B%AD" rel="nofollow ugc" target="_blank">Quartz 与 Enveloppe 插件结合助力 Obsidian 搭建数字花园</a>
+<ul>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Flazyjack.12123123.xyz%2F%E5%85%B6%E5%AE%83%E8%B5%84%E6%BA%90%2FObsidian%2FQuartz%E4%B8%AA%E4%BA%BA%E9%85%8D%E7%BD%AE%E4%BF%AE%E6%94%B9%E8%AE%B0%E5%BD%95" rel="nofollow ugc" target="_blank">Quartz 个人配置修改记录</a></li>
+<li>非常详细可用的教程，基本上按照原文一步一步操作即可。</li>
+</ul>
+</li>
+<li><a href="https://ld246.com/forward?goto=https%3A%2F%2Fquartz.jzhao.xyz%2F" rel="nofollow ugc" target="_blank">Quartz 官方文档</a>
+<ul>
+<li>官方文档为英文，可安装 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fimmersivetranslate.com%2Fzh-Hans%2F" rel="nofollow ugc" target="_blank">沉浸式翻译浏览器插件</a> 阅读。</li>
+<li>官方文档很详细，基本上所有操作都写的很清楚。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>搭建流程
+<ul>
+<li>创建自己的 Github 仓库。
+<ul>
+<li>在 Github 中 fork <a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fjackyzha0%2Fquartz" rel="nofollow ugc" target="_blank">原项目</a>，在自己的 Github 中创建原项目的分支。</li>
+</ul>
+</li>
+<li>通过 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fdash.cloudflare.com%2F" rel="nofollow ugc" target="_blank">Cloudflare</a> 部署仓库。
+<ul>
+<li>详见 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fquartz.jzhao.xyz%2Fhosting%23cloudflare-pages" rel="nofollow ugc" target="_blank">Hosting#Cloudflare Pages</a></li>
+</ul>
+</li>
+<li>将 Obsidian 笔记上传到 Github 仓库根目录下的 <code>content</code> 的文件夹。
+<ul>
+<li>本站采取的方式
+<ul>
+<li>通过 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2FEnveloppe%2Fobsidian-enveloppe" rel="nofollow ugc" target="_blank">Obsidian Enveloppe 插件</a> 将笔记上传到 Github 仓库指定位置。</li>
+</ul>
+</li>
+<li>Git 拉取 Github 仓库到本地，在 <code>content</code> 的文件夹中添加需要发布的笔记文件，再 Git 推送到远程仓库。</li>
+</ul>
+</li>
+<li>笔记推送后，Cloudflare 会自动更新并发布笔记，打开网址就可以看到了。</li>
+<li>进阶
+<ul>
+<li>设置自定义域名。
+<ul>
+<li>详见：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fdevelopers.cloudflare.com%2Fpages%2Fconfiguration%2Fcustom-domains%2F" rel="nofollow ugc" target="_blank">Custom domains · Cloudflare Pages docs</a></li>
+</ul>
+</li>
+<li>添加评论系统。</li>
+<li>添加网页统计功能。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>有什么疑问欢迎留言交流。</li>
+</ul>
+</article>]]></description>
 </item>
 <item>
 <title>思源 3.9.0 闪卡无法识别 HTML 块</title>
@@ -381,7 +1040,13 @@
 <guid isPermaLink="false">ef491cf32ddc6ec9544d0b731532d1f3fd6d4175</guid>
 <pubDate>Wed, 16 Dec 2026 12:13:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797354223414">链滴社区</source>
-<description><![CDATA[<p>bin38121cn · 链滴社区</p><p>正常文档阅读下，可以看到 kmind 导图的镜像块。如下图所示 [图片] 而在闪卡复习中，却无法正常显示 kmind 的镜像块 [图片] 怀疑是 Html 块在闪卡复习中无法正常显示</p>]]></description>
+<description><![CDATA[<p>bin38121cn · 链滴社区</p><article class="vditor-reset article-content" data-author="bin38121cn" data-link="https://ld246.com/article/1797354223414">
+<p>正常文档阅读下，可以看到 kmind 导图的镜像块。如下图所示</p>
+<p><img alt="PixPin20261216005059.png" data-src="https://b3logfile.com/file/2026/12/PixPin_2026-12-16_00-50-59-KjSGbYW.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>而在闪卡复习中，却无法正常显示 kmind 的镜像块</p>
+<p><img alt="PixPin20261216005203.png" data-src="https://b3logfile.com/file/2026/12/PixPin_2026-12-16_00-52-03-QFS0rnU.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>怀疑是 Html 块在闪卡复习中无法正常显示</p>
+</article>]]></description>
 </item>
 <item>
 <title>当前已禁用所有插件，该插件启用后仍无法使用</title>
@@ -389,7 +1054,9 @@
 <guid isPermaLink="false">c1df4c8039994d03b4e04d1da90e32b2f82503be</guid>
 <pubDate>Wed, 16 Dec 2026 09:38:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797409861140">链滴社区</source>
-<description><![CDATA[<p>Qiuliping · 链滴社区</p><p>软件更新之后就出现了这个问题，所有的插件都禁用了，有没有大佬可以解释一下，如何把禁用解开，插件卸载重新安装也没有用</p>]]></description>
+<description><![CDATA[<p>Qiuliping · 链滴社区</p><article class="vditor-reset article-content" data-author="Qiuliping" data-link="https://ld246.com/article/1797409861140">
+<p>软件更新之后就出现了这个问题，所有的插件都禁用了，有没有大佬可以解释一下，如何把禁用解开，插件卸载重新安装也没有用</p>
+</article>]]></description>
 </item>
 <item>
 <title>日记模板图标</title>
@@ -397,7 +1064,11 @@
 <guid isPermaLink="false">e7356ebd78ac940fc7c81433765265b35c498157</guid>
 <pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797382717148">链滴社区</source>
-<description><![CDATA[<p>Lu9693 · 链滴社区</p><p>请问各位大佬，附件的日记模板之前可以自动识别并填写对应 XX 周的图标的，最近一个月（大概时间），不会自动使用对应 XX 周的图标了，请问需要怎么修改呢，谢谢。 [图片] [链接]</p>]]></description>
+<description><![CDATA[<p>Lu9693 · 链滴社区</p><article class="vditor-reset article-content" data-author="Lu9693" data-link="https://ld246.com/article/1797382717148">
+<p>请问各位大佬，附件的日记模板之前可以自动识别并填写对应 XX 周的图标的，最近一个月（大概时间），不会自动使用对应 XX 周的图标了，请问需要怎么修改呢，谢谢。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-H3LKAT8.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><a href="https://b3logfile.com/file/2026/12/日记模板-mVpx5DI.zip">日记模板.zip</a></p>
+</article>]]></description>
 </item>
 <item>
 <title>思源笔记 3.9.0 版怎么没有保存布局那个选项了？</title>
@@ -405,7 +1076,9 @@
 <guid isPermaLink="false">f249f048de8bc94e309cf7d855a45d9c0bfd7ccf</guid>
 <pubDate>Wed, 16 Dec 2026 07:28:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797405954702">链滴社区</source>
-<description><![CDATA[<p>zh2021 · 链滴社区</p><p>非常好用的功能，可以保存多个不同的固定布局，怎么取消了？之前建立的也没有了</p>]]></description>
+<description><![CDATA[<p>zh2021 · 链滴社区</p><article class="vditor-reset article-content" data-author="zh2021" data-link="https://ld246.com/article/1797405954702">
+<p>非常好用的功能，可以保存多个不同的固定布局，怎么取消了？之前建立的也没有了</p>
+</article>]]></description>
 </item>
 <item>
 <title>Siyuan 在鸿蒙平板上布局细节问题</title>
@@ -413,7 +1086,32 @@
 <guid isPermaLink="false">c32665e7edb129ed25f8fca575fd1d847eaa8df5</guid>
 <pubDate>Wed, 16 Dec 2026 07:05:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797388571386">链滴社区</source>
-<description><![CDATA[<p>HanHaocheng · 链滴社区</p><p>环境 SiYuan 3.9.0 Kernel: go1.26.11 android/arm64 Source revision: 50865791ead04917fa871af570f3d47e470aa0fb Source time: 2026-12-10T01:26:37Z Source modified: tru ..</p>]]></description>
+<description><![CDATA[<p>HanHaocheng · 链滴社区</p><article class="vditor-reset article-content" data-author="HanHaocheng" data-link="https://ld246.com/article/1797388571386">
+<h2 id="环境">环境</h2>
+<p>SiYuan 3.9.0<br/>
+Kernel: go1.26.11 android/arm64<br/>
+Source revision: 50865791ead04917fa871af570f3d47e470aa0fb<br/>
+Source time: 2026-12-10T01:26:37Z<br/>
+Source modified: true<br/>
+Kernel OS: 7.0.0.111<br/>
+Container: harmony<br/>
+Runtime mode: prod<br/>
+Read only: false<br/>
+Database version: 202612050001<br/>
+CPU logical cores: 8<br/>
+System memory: 11840 MiB total, 3197 MiB available<br/>
+Kernel memory (RSS): 212.5 MiB<br/>
+Kernel Go heap: 38.3 MiB in use, 150.7 MiB reserved<br/>
+Workspace storage: unknown<br/>
+Frontend: 3.9.0<br/>
+User agent: SiYuan/3.9.0 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fb3log.org%2Fsiyuan" rel="nofollow ugc" target="_blank">https://b3log.org/siyuan</a> Harmony Mozilla/5.0 (Tablet; OpenHarmony 7.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36  ArkWeb/7.0.0.111</p>
+<h2 id="问题一-在垂直布局下不能自动变动">问题一 在垂直布局下不能自动变动</h2>
+<p>问题描述：当将 siyuan 挪动为小窗口时，依旧保持水平布局格式，不会自动变化</p>
+<p><img alt="d9e40f20b3471f9121aba1a589aca773.jpg" data-src="https://b3logfile.com/file/2026/12/d9e40f20b3471f9121aba1a589aca773-f448GZy.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="问题二-悬浮窗或者分屏顶部问题">问题二 悬浮窗或者分屏顶部问题</h2>
+<p>问题描述：小窗口或者分屏时顶部鸿蒙会有最大化、关闭、中间控制等图标，会直接覆盖 Siyuan 的顶部</p>
+<p><img alt="f289bac38fd20f5a342461d59703da75.jpg" data-src="https://b3logfile.com/file/2026/12/f289bac38fd20f5a342461d59703da75-FVLRpZo.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>3.9.0 手动保存时增加的加载窗口比较突兀，可以恢复上版本的逻辑吗？</title>
@@ -421,7 +1119,12 @@
 <guid isPermaLink="false">95f5d07e7eb199001679db3ae2cf76807dc25e36</guid>
 <pubDate>Wed, 16 Dec 2026 05:59:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797352852276">链滴社区</source>
-<description><![CDATA[<p>chenchen123 · 链滴社区</p><p>感觉 3.9.0 手动保存的加载窗口好奇怪，有些突兀。可以恢复到 3.8.9 版本的页面吗？直接选择手动上传本地数据，成功之后自动退出这个机制就蛮好的。 [图片] [图片] [图片]</p>]]></description>
+<description><![CDATA[<p>chenchen123 · 链滴社区</p><article class="vditor-reset article-content" data-author="chenchen123" data-link="https://ld246.com/article/1797352852276">
+<p>感觉 3.9.0 手动保存的加载窗口好奇怪，有些突兀。可以恢复到 3.8.9 版本的页面吗？直接选择手动上传本地数据，成功之后自动退出这个机制就蛮好的。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-v6JTDYI.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-dLE0V60.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-bAHatNE.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>agent 管理模板功能反馈</title>
@@ -429,7 +1132,23 @@
 <guid isPermaLink="false">f71e376165dcccdf2aafd6a3220811bb0042dc4c</guid>
 <pubDate>Wed, 16 Dec 2026 04:08:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797392903822">链滴社区</source>
-<description><![CDATA[<p>zhang3050 · 链滴社区</p><p>背景 我今天想用思源内置 agent 管理一下之前整理的一大堆模板，想让它直接把某个模板里的内容替换掉时，agent 跟我说无法修改，替换。 下面是让它给的反馈结论 AI 结论 结论： 目前 AI Agent 的模板管理能力只能完整覆盖模板根目录，不支持管理 data/templates 子目录里的模板。 具体表现：  ..</p>]]></description>
+<description><![CDATA[<p>zhang3050 · 链滴社区</p><article class="vditor-reset article-content" data-author="zhang3050" data-link="https://ld246.com/article/1797392903822">
+<h2 id="背景">背景</h2>
+<p>我今天想用思源内置 agent 管理一下之前整理的一大堆模板，想让它直接把某个模板里的内容替换掉时，agent 跟我说无法修改，替换。</p>
+<p>下面是让它给的反馈结论</p>
+<h2 id="AI结论">AI 结论</h2>
+<p><strong>结论：</strong></p>
+<p>目前 AI Agent 的模板管理能力只能完整覆盖模板根目录，<strong>不支持管理 <code>data/templates</code> 子目录里的模板</strong>。</p>
+<p>具体表现：</p>
+<ul>
+<li><code>template search / get / render</code>：可以用完整路径读取或渲染子目录模板（如 <code>日记复盘/日记.md</code>）。</li>
+<li><code>template create / save_as</code>：传入带 <code>/</code> 的模板名（如 <code>日记复盘/日记</code>）时，<code>/</code> 会被替换成 <code>_</code>，文件被平铺创建到模板库根目录（实际生成的是 <code>日记复盘_日记.md</code>），<strong>无法写入已有子目录，也不能覆盖子目录里的同名模板</strong>。</li>
+<li>此外，<code>file</code> 工具直接拒绝访问 <code>data/templates</code>（提示 sensitive workspace file），因此没有其他替代写入途径。</li>
+</ul>
+<p>结果：Agent 只能创建或覆盖根目录模板，<strong>无法直接修改模板库分组（子目录）下的已有模板</strong>，只能读取/预览，或由用户手动在模板管理界面修改。</p>
+<h2 id="版本">版本</h2>
+<p>3.9.0，安卓手机端</p>
+</article>]]></description>
 </item>
 <item>
 <title>建议优化数据库子条目的筛选逻辑，支持仅筛选父条目</title>
@@ -437,7 +1156,20 @@
 <guid isPermaLink="false">1de34693bccb39f985cfa357c1cd8dcbe849f454</guid>
 <pubDate>Wed, 16 Dec 2026 03:14:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797323075075">链滴社区</source>
-<description><![CDATA[<p>biflow · 链滴社区</p><p>目前的问题 在使用数据库进行任务管理时，通常会设置筛选条件为「状态不包含已完成」。目前思源的筛选条件会同时作用于父条目和子条目，导致子任务一旦完成，就会立即从当前视图中消失，即使其所属的父任务仍在进行中。 随着子任务陆续完成，父任务下的内容越来越少，无法直观地了解整个任务的完成进度，也不方便回顾已经完成的工作。 优化建 ..</p>]]></description>
+<description><![CDATA[<p>biflow · 链滴社区</p><article class="vditor-reset article-content" data-author="biflow" data-link="https://ld246.com/article/1797323075075">
+<p><strong>目前的问题</strong></p>
+<p>在使用数据库进行任务管理时，通常会设置筛选条件为「状态不包含已完成」。目前思源的筛选条件会同时作用于父条目和子条目，导致子任务一旦完成，就会立即从当前视图中消失，即使其所属的父任务仍在进行中。</p>
+<p>随着子任务陆续完成，父任务下的内容越来越少，无法直观地了解整个任务的完成进度，也不方便回顾已经完成的工作。</p>
+<p><strong>优化建议</strong></p>
+<p>建议参考 Notion 的默认筛选逻辑，在父子条目嵌套展示的情况下，以父条目为单位进行筛选。</p>
+<ul>
+<li>父任务未完成时，完整展示其下的所有子任务，无论子任务是否完成。</li>
+<li>子任务完成后，保留在原位置，显示已完成状态。</li>
+<li>父任务完成后，父任务及其所有子任务一起从当前视图中隐藏。</li>
+</ul>
+<p><strong>对于任务管理场景，保留已完成的子任务，有助于维持任务结构的完整性，同时也能带来更直观的进度反馈和完成感。</strong></p>
+<video controls="controls" src="https://b3logfile.com/file/2026/12/bandicam_2026-12-15_16-14-02-330-E6jaahd.mp4" width="100%">浏览器不支持该媒体的播放</video>
+</article>]]></description>
 </item>
 <item>
 <title>3.9.1 版本的默认主题有变化，大家觉得目前更好还是新版更好？</title>
@@ -453,7 +1185,12 @@
 <guid isPermaLink="false">e58f64ab433fa147f858b85baee561429c68bd75</guid>
 <pubDate>Wed, 16 Dec 2026 02:20:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797316278438">链滴社区</source>
-<description><![CDATA[<p>baobaohulu · 链滴社区</p><p>编辑当下文档，鼠标点击下方或上方某一行，页面乱动如何关闭 选择文档时，页面也会乱动，请问如何关闭，苦恼ing、 试了很多次，感觉不是编辑器的问题 [图片]</p>]]></description>
+<description><![CDATA[<p>baobaohulu · 链滴社区</p><article class="vditor-reset article-content" data-author="baobaohulu" data-link="https://ld246.com/article/1797316278438">
+<p><strong>编辑当下文档，鼠标点击下方或上方某一行，页面乱动如何关闭</strong></p>
+<p>选择文档时，页面也会乱动，请问如何关闭，苦恼ing、</p>
+<p>试了很多次，感觉不是编辑器的问题</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-67L8lH4.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>我用 workbuddy + 思源笔记 + 任务笔记管理插件「助力学习与日常管理」</title>
@@ -461,7 +1198,177 @@
 <guid isPermaLink="false">2240518c2345473a56190f6af135ba3aded43960</guid>
 <pubDate>Wed, 16 Dec 2026 01:38:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797319809009">链滴社区</source>
-<description><![CDATA[<p>accumulate · 链滴社区</p><p>workbuddy+ 思源笔记用法「助力学习与任务管理」 workbuddy 与思源笔记闪卡 workbuddy 与思源笔记与任务笔记管理插件 文中的数字截至 2026-12-14，之后还会涨。看机制就好，不用记数字。 准备工具   这套东西靠三个工具撑着：思源笔记 + 闪卡、任务笔记管理插件、workbuddy+ 思 ..</p>]]></description>
+<description><![CDATA[<p>accumulate · 链滴社区</p><article class="vditor-reset article-content" data-author="accumulate" data-link="https://ld246.com/article/1797319809009">
+<h3 id="workbuddy-思源笔记用法-助力学习与任务管理-">workbuddy+ 思源笔记用法「助力学习与任务管理」</h3>
+<ul>
+<li>workbuddy 与思源笔记闪卡</li>
+<li>workbuddy 与思源笔记与任务笔记管理插件</li>
+</ul>
+<blockquote>
+<p>文中的数字截至 2026-12-14，之后还会涨。看机制就好，不用记数字。</p>
+</blockquote>
+<h3 id="准备工具">准备工具</h3>
+<p>　　这套东西靠三个工具撑着：<strong>思源笔记 + 闪卡、任务笔记管理插件、workbuddy+ 思源笔记官方连接器</strong></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-mNT3pac.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>思源笔记实战：4194 个词、两个卡集，和一早一晚的两个定时任务</p>
+<p>　　背单词这事我折腾过好几轮。最开始做闪卡，一张一张手动建，做到一两百张就烦了。后来把该复习的东西记在笔记里，结果记完就忘，到了点根本想不起来要看什么。再后来干脆凭感觉，今天想起来翻一翻，明天就断档。</p>
+<p>　　工具其实都有，问题是我一直没把它们串起来。任务归任务，闪卡归闪卡，中间全靠我自己的记性衔接——而记性恰恰是最不靠谱的那一环。</p>
+<p>　　后来我就想，干脆让 AI 把中间那段接上：任务决定今天学什么、复习什么，闪卡决定怎么记牢，<strong>中间重复的活交给 workbuddy</strong>。这篇文章就是这套做法的记录，从制卡到日程都在里面。所有数字和操作都是我自己跑出来的，不是纸上谈兵。</p>
+<h4 id="全链路总览-两个方向">全链路总览：两个方向</h4>
+<p>　　<strong><u>第一个方向</u></strong>：用 workbuddy 的思源笔记官方连接器读我的英语单词资料库，整理出需求——做双面问答卡，看英文说中文是一张，看中文说英文是一张。需求定好，交给 workbuddy 执行，写回思源就是两个卡集。</p>
+<p>　　<u><strong>第二个方向</strong></u>：先备好三个文档——记忆体文件、任务主题手册、任务清单。把试卷一交给 workbuddy，它和任务笔记管理插件一起把题目拆成任务和待办。我按任务做完，定时任务接手读我的完成情况，把结果写回那三个文档。下一轮出题，它就知道我哪里还不会——这一圈才算闭上。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-mPSZfwG.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>　　两条线合起来看，分工很清楚：方向一管怎么记得牢，方向二管今天学什么。跑到今天，已经攒出两份卡集、两百多条任务。</p>
+<hr/>
+<h2 id="一-闪卡-重点在-想起来--不在-再看一遍-">一、闪卡：重点在"想起来"，不在"再看一遍"</h2>
+<h3 id="1-1-我为什么会用闪卡">1.1 我为什么会用闪卡</h3>
+<p>　　刚开始我以为闪卡就是把笔记换个形式重看。用了一阵才发现，真正起作用的是它逼你先把答案从脑子里捞出来，然后才给你看对不对。</p>
+<p>　　这个"先想再看"的动作，是普通重读给不了的。再加上程序按遗忘曲线，在快忘的那个点把内容送回来，比我自己凭心情翻要靠谱得多，规律性使用程序比较好，还能减轻记忆负担。</p>
+<p>　　人的记忆是会掉的。每次都等忘干净了再重学，等于从头来过；赶在忘之前复习一次，记忆强度会被拉回去，而且下一轮掉得更慢。闪卡帮我做的，就是算这个时间点。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-KjDi2hy.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h3 id="1-2-思源里的三种卡-我最后用了双向卡">1.2 思源里的三种卡，我最后用了双向卡</h3>
+<p>　　思源的闪卡基本就三种玩法：</p>
+<table>
+<thead>
+<tr>
+<th>卡型</th>
+<th>怎么起作用</th>
+<th>怎么建</th>
+<th>我用它做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>挖空卡</td>
+<td>==把段落里的关键词挖掉，复习时一个一个揭晓==</td>
+<td>选中文字点「分组挖空」，或按 <code>Option+Z</code></td>
+<td>固定搭配、完形</td>
+</tr>
+<tr>
+<td>问答卡</td>
+<td>==正面问、反面答==</td>
+<td>选中一个或多个块，点来源块旁的闪卡徽标</td>
+<td>概念、句子翻译</td>
+</tr>
+<tr>
+<td>双向卡</td>
+<td>==一个卡源出两张：正向一张、反向一张==</td>
+<td>把问答卡的选项切成"双向"</td>
+<td>背单词，我主要用这个</td>
+</tr>
+</tbody>
+</table>
+<p>　　问答卡有个开关，点来源块旁的闪卡徽标，能在正向、反向、双向之间切。切成双向以后，一个卡源自动生成两张——看英文说中文是一张，看中文说英文是另一张。后面能一次做出两套卡，靠的就是这个开关。</p>
+<p>　　三种卡的细节可以看《思源闪卡使用教程》（文末列了素材）<span>思源闪卡使用教程</span></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-X4sSDH2.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h3 id="1-3-4194-个词-怎么变成两个卡集">1.3 4194 个词，怎么变成两个卡集</h3>
+<p>　　<span>制卡这事，一两张还行，几百上千张纯靠手点太折磨了。这一段是 workbuddy 替我跑的。</span></p>
+<p>　　具体分四步：</p>
+<ol>
+<li>读词库。直接从思源里读词库文档，截至 2026-12-14 有 4194 个词（文档名还叫"4192 单词数据库"，旧名字，我没改）。</li>
+<li>挑重点。我没全做，只挑了标 ★ 的词，1905 个。挑哪些是我定的，AI 只负责执行。</li>
+<li>制双向卡。按"看英文说中文"和"看中文说英文"两个方向生成，做出 1946×2 张。</li>
+<li>拆卡集。英译中 <code>b9268405-...</code>、中译英 <code>8753fa56-...</code>，截至 2026-12-14 各 1946 张。</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>数量</th>
+<th>谁在做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>词库总量</td>
+<td>4194 词</td>
+<td>我维护数据</td>
+</tr>
+<tr>
+<td>★ 重点词</td>
+<td>1905 个</td>
+<td>我定范围，AI 筛选</td>
+</tr>
+<tr>
+<td>双向卡成品</td>
+<td>1946×2 张</td>
+<td>AI 批量生成</td>
+</tr>
+<tr>
+<td>拆好的卡集</td>
+<td>2 个 × 1946 张</td>
+<td>我复核方向</td>
+</tr>
+</tbody>
+</table>
+<p>　　<strong>中间踩过一个坑，值得记一笔</strong>。第一次拆卡集，两个卡集都显示 3892 张——我一眼就觉得不对。查下来是建卡集时误带了一个 <code>matchAll</code> 筛选条件，把全部卡都圈进来了。本来我是想将「遮住英文且显示中文释义」与「遮住中文释义其显示英文」分开了，结果搞在一起弄杂了后面让 ai 清理，两个卡集才各是干净的 1946 张，方向也没混。</p>
+<p>　　这事给我的提醒是：AI 干活快，但它不会告诉你它错了。那种 <strong>"看起来很对"</strong> 的错误，最后还得自己看一眼。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-e0zQobC.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<hr/>
+<h2 id="二-任务笔记管理插件-把任务从脑子里拿出来">二、任务笔记管理插件：把任务从脑子里拿出来</h2>
+<h3 id="2-1-任务先变成数据-才有后面的一切">2.1 任务先变成数据，才有后面的一切</h3>
+<p>　　<strong>任务笔记管理插件</strong>做的事很朴素：把"要记得复习第 3 单元"这种会忘的话，变成一个规规矩矩的数据文件。文件在这儿：</p>
+<pre><code>~/Downloads/思源笔记/data/storage/petal/siyuan-plugin-task-note-management/reminder.json
+</code></pre>
+<p>　　截至 2026-12-14，里面躺着 209 条任务。</p>
+<p>　　我看重"结构化"这点，是因为只要它是规整的数据，AI 就能读、能写、能按规则改。任务不再是我脑子里的一个念头，而是程序能接管的东西。后面所有自动化都建立在这上面。</p>
+<h3 id="2-2-我给-AI-定的三层东西">2.2 我给 AI 定的三层东西</h3>
+<p>　　这套系统里最关键的部分，是我给 AI 准备了三层东西。它们不是并列关系，是一层管一层：</p>
+<table>
+<thead>
+<tr>
+<th>层次</th>
+<th>里面装什么</th>
+<th>举个例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>记忆体文件</td>
+<td>通用的"我"：现状、正在学什么</td>
+<td>我的英语水平、当前在读什么、这段时间的目标</td>
+</tr>
+<tr>
+<td>任务主题手册</td>
+<td>按主题分开管的任务</td>
+<td>英语学习一本、阅读一本，各管各的任务和进度</td>
+</tr>
+<tr>
+<td>任务清单</td>
+<td>AI 按我的情况生成的具体文档，做完再回写手册</td>
+<td>按我的水平出一份试卷，做完把结果写回英语手册</td>
+</tr>
+</tbody>
+</table>
+<p>　　第一层是记忆体文件，放的是通用的"我"——我的现状、正在学什么、水平到哪了。它是跨主题的，英语、阅读都读同一份。AI 每次开工前先看一遍，先搞清楚"我是谁、现在什么水平"，后面推理才有依据。</p>
+<p>　　第二层是任务主题手册，按主题分着管。英语学习相关的归一本，阅读相关的归另一本，各管各的任务和进度——现在 reminder.json 里那 209 条任务，就是按这种方式归到不同主题下的。我特意不把它们堆在一起，混在一册里，AI 容易把英语的规矩用到阅读上。英语这本里还装着抽词规则（现在是 v1.4）、每天 20 个词的配额、到期的 P0 词优先这些细则。规则写成带版本号的，改一次升一版，AI 下次读到的就是新的。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-IIQVHOh.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>　　第三层是任务清单，放的是 AI 按我的情况现生成的东西。比如让它根据我的水平出一份试卷、或者整理一份资料，就写在这一层。我做完之后，把结果——哪里错了、掌握得怎么样——回写到对应的任务主题手册里。下一轮 AI 出题就能参考这次的结果，避开已经会的、盯着还不会的。</p>
+<p>　　三层连起来就是：先读记忆体知道我是谁，再翻主题手册知道该干什么，最后在清单里干活、把结果写回手册。<strong>手册越写越准</strong>，AI 用起来也就越顺。</p>
+<h3 id="2-3-一套任务怎么跑完-布置-执行-回写">2.3 一套任务怎么跑完：布置、执行、回写</h3>
+<p>　　方向二说到底就是三件事：把任务派下去，我自己做，做完把结果收回来。前两步现在已经跑通，第三步还在接。</p>
+<p>　　<strong>第一步，布置任务。</strong>  我把试卷一交给 workbuddy，它读完内容，按题型拆成 8 个任务——对话、四篇阅读、词汇与结构、翻译、写作。任务笔记管理插件把每条都建成规规矩矩的数据：哪天做、什么分类、优先级多高，绑定到卷子里对应的块。点开任务就能跳回原题，不用自己在卷子上翻。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-dmpDG1X.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>　　<strong>第二步，自己执行。</strong>  任务派下来，剩下的就是我一道道做。这一步没多少可自动化的，但有件事我一直坚持：做题时把错题和自己对这题的理解留下来，别只打个勾。为什么错、当时怎么想的、后来怎么想通的，写几句在题旁边。这些是后面评估的原料。</p>
+<p>　　<strong>第三步，定时回写。</strong>  做完之后，定时任务来收尾：读我留下的错题，也读任务笔记管理插件里的完成情况，评估我哪块会了、哪块还缺，写回三个地方——记忆体文件里更新我的整体状态，任务主题手册里英语那本更新进度和规则，任务清单里这次生成的试卷和资料也归档进去。写完，AI 对我的了解就往前挪一步，下一轮出题才知道该盯哪里。</p>
+<p>　　说实话，回写这一步目前还是设想；跑通的是前两步——试卷一那 8 个任务就是这么派下来、我正在做的。定时任务随时能暂停、能改时间，节奏完全自己定；等回写接上，这一圈才算真的闭上。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-HqNGqYD.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<hr/>
+<h2 id="三-两条线怎么接上">三、两条线怎么接上</h2>
+<p>　　把闪卡和任务放一起看，分工其实很清楚：任务管节奏——今天学什么、该复习什么；闪卡管方法——怎么记得牢。</p>
+<p>　　原本这俩是断的。任务里的词不会自己变成卡，复习的结果也不会自己回到任务里。中间这段是 workbuddy 接起来的：任务跑出来的东西由它变成卡，复习的结果由它写回任务状态。</p>
+<p>　　接上之后，系统才开始自己转——今天的复习结果影响明天的备料，备料又产出新的学习内容和卡。我对这套东西的要求其实就一条：重复的活交给它，判断和记忆留给我。</p>
+<hr/>
+<h2 id="四-动手前要知道的三件事">四、动手前要知道的三件事</h2>
+<ol>
+<li>定时任务不是黑盒。随时能暂停、能改时间，节奏完全自己定。</li>
+<li><strong>依赖第三方插件。任务笔记管理插件不是思源自带的，装之前自己评估一下。</strong></li>
+<li>闪卡功能刚重做过。思源的闪卡系统近期改版幅度不小，细节还在变，本文按截至 2026-12-14 的版本写。</li>
+</ol>
+<hr/>
+<h2 id="结语">结语</h2>
+<p>　　如果你也想搭一套，不用一次全上。我建议从最小的一步开始：先把词库整理成一个结构化文档，挑出一批重点词，做出第一组双向卡慢慢做出自己单词树。光这一步就能用起来了。剩下的部分，一段一段往上接就行。</p>
+</article>]]></description>
 </item>
 <item>
 <title>有关思源 v3.9.0 S3 的同步问题</title>
@@ -469,7 +1376,10 @@
 <guid isPermaLink="false">cc83850edb12dd5ee6f4974aae914c12552be7da</guid>
 <pubDate>Tue, 15 Dec 2026 15:39:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797249684454">链滴社区</source>
-<description><![CDATA[<p>gzkemays · 链滴社区</p><p>看了几个帖子目前已经知道 The specified key does not exist 的原因了，但是目前按照新的处理方式是在 bucket 根目录下创建 respo 文件夹，我有办法可以像我之前一样存放到自定义好的文件夹里面吗？ 我看「云端同步目录」里也没有可以选择的目录，是否可以追加 object 路径？还是说 ..</p>]]></description>
+<description><![CDATA[<p>gzkemays · 链滴社区</p><article class="vditor-reset article-content" data-author="gzkemays" data-link="https://ld246.com/article/1797249684454">
+<p>看了几个帖子目前已经知道 <code>The specified key does not exist</code> 的原因了，但是目前按照新的处理方式是在 bucket 根目录下创建 <code>respo</code> 文件夹，我有办法可以像我之前一样存放到自定义好的文件夹里面吗？</p>
+<p>我看「云端同步目录」里也没有可以选择的目录，是否可以追加 object 路径？还是说有什么地方我漏配了？</p>
+</article>]]></description>
 </item>
 <item>
 <title>闪卡体验吐槽</title>
@@ -477,7 +1387,9 @@
 <guid isPermaLink="false">fc7b62bd9d231b8602180f650ac761c48edfb667</guid>
 <pubDate>Tue, 15 Dec 2026 11:42:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797331372340">链滴社区</source>
-<description><![CDATA[<p>203279085 · 链滴社区</p><p>闪卡功能建议 用 /多行卡 创建后仍只有一个答案条目，要多要点还得重选多个段落块重新制卡；那“创建多行卡”这一步意义何在？我完全可以不建卡，直接写好几段再设置为多行卡。建议要么让 /多行卡 支持直接添加多个要点，要么明确区分多行卡与问答卡各自的价值。</p>]]></description>
+<description><![CDATA[<p>203279085 · 链滴社区</p><article class="vditor-reset article-content" data-author="203279085" data-link="https://ld246.com/article/1797331372340">
+<p>闪卡功能建议 用 /多行卡 创建后仍只有一个答案条目，要多要点还得重选多个段落块重新制卡；那“创建多行卡”这一步意义何在？我完全可以不建卡，直接写好几段再设置为多行卡。建议要么让 /多行卡 支持直接添加多个要点，要么明确区分多行卡与问答卡各自的价值。</p>
+</article>]]></description>
 </item>
 <item>
 <title>更新 3.9.0 后 S3 无法同步</title>
@@ -485,7 +1397,10 @@
 <guid isPermaLink="false">3652016ded6545fbb8cf98557bf6e15f5c49427d</guid>
 <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797332258338">链滴社区</source>
-<description><![CDATA[<p>kagamiku · 链滴社区</p><p>[图片] 更新后 Windows、安卓手机和平板都出现这样的同步错误，存储桶还在用，里面有余额</p>]]></description>
+<description><![CDATA[<p>kagamiku · 链滴社区</p><article class="vditor-reset article-content" data-author="kagamiku" data-link="https://ld246.com/article/1797332258338">
+<p><img alt="ScreenShot20261215185545878.png" data-src="https://b3logfile.com/file/2026/12/ScreenShot_2026-12-15_185545_878-WY2oJje.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>更新后 Windows、安卓手机和平板都出现这样的同步错误，存储桶还在用，里面有余额</p>
+</article>]]></description>
 </item>
 <item>
 <title>思源官网加了动画后，cpu 疯狂转，直接卡死</title>
@@ -501,7 +1416,10 @@
 <guid isPermaLink="false">f3fa7838726fd9db7a305a0ed1e1111bef7cd78f</guid>
 <pubDate>Tue, 15 Dec 2026 06:54:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797258790535">链滴社区</source>
-<description><![CDATA[<p>supperheart · 链滴社区</p><p>[图片] 之前用渐进阅读插件都是在文档下面做闪卡文档，然后用文档树复习，现在用不了了，希望能回档这个功能</p>]]></description>
+<description><![CDATA[<p>supperheart · 链滴社区</p><article class="vditor-reset article-content" data-author="supperheart" data-link="https://ld246.com/article/1797258790535">
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-G9OHI9y.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>之前用渐进阅读插件都是在文档下面做闪卡文档，然后用文档树复习，现在用不了了，希望能回档这个功能</p>
+</article>]]></description>
 </item>
 <item>
 <title>思源笔记垃圾回收站在哪？找不到哇</title>
@@ -509,7 +1427,9 @@
 <guid isPermaLink="false">60e33c4f36c15c1bfab076bccab7626efb77e1cd</guid>
 <pubDate>Tue, 15 Dec 2026 05:45:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797248419997">链滴社区</source>
-<description><![CDATA[<p>Napa5 · 链滴社区</p><p>思源笔记垃圾回收站在哪？ 找不到哇</p>]]></description>
+<description><![CDATA[<p>Napa5 · 链滴社区</p><article class="vditor-reset article-content" data-author="Napa5" data-link="https://ld246.com/article/1797248419997">
+<h2 id="思源笔记垃圾回收站在哪--找不到哇">思源笔记垃圾回收站在哪？ 找不到哇</h2>
+</article>]]></description>
 </item>
 <item>
 <title>看了油管的思源宣传视频，英文名是不是读错了</title>
@@ -517,7 +1437,11 @@
 <guid isPermaLink="false">b5c783e473535f7eef8e2d8eb2b9c0f5517e0e43</guid>
 <pubDate>Tue, 15 Dec 2026 05:39:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797313191457">链滴社区</source>
-<description><![CDATA[<p>jimmylanny · 链滴社区</p><p>从思源官网能找到思源的油管官号，看了开头。 ai 是不是读不了 siyuan 的拼音，听上去像“斯一隆”，有点生草 链接：[链接]</p>]]></description>
+<description><![CDATA[<p>jimmylanny · 链滴社区</p><article class="vditor-reset article-content" data-author="jimmylanny" data-link="https://ld246.com/article/1797313191457">
+<p>从思源官网能找到思源的油管官号，看了开头。</p>
+<p>ai 是不是读不了 siyuan 的拼音，听上去像“斯一隆”，有点生草😂 😂</p>
+<p>链接：<a href="https://www.youtube.com/watch?v=2jlqWuJoUWg">https://www.youtube.com/watch?v=2jlqWuJoUWg</a></p>
+</article>]]></description>
 </item>
 <item>
 <title>思源笔记更新 3.9.0 后同步失败</title>
@@ -525,7 +1449,10 @@
 <guid isPermaLink="false">5815fcbf7b3666482614ff491653e41e3f719e03</guid>
 <pubDate>Tue, 15 Dec 2026 04:42:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797309589401">链滴社区</source>
-<description><![CDATA[<p>kagamiku · 链滴社区</p><p>更新后 windows 和安卓手机、平板都报错，不能同步 [图片]</p>]]></description>
+<description><![CDATA[<p>kagamiku · 链滴社区</p><article class="vditor-reset article-content" data-author="kagamiku" data-link="https://ld246.com/article/1797309589401">
+<p>更新后 windows 和安卓手机、平板都报错，不能同步</p>
+<p><img alt="IMG20261215123645.jpg" data-src="https://b3logfile.com/file/2026/12/IMG_20261215_123645-3GgFDEL.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>思源笔记 3.8.6 mac 版无法同步</title>
@@ -533,7 +1460,13 @@
 <guid isPermaLink="false">c08ba947f95aa125286184ea08d85f7de83376cc</guid>
 <pubDate>Tue, 15 Dec 2026 03:14:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797298766119">链滴社区</source>
-<description><![CDATA[<p>xiyoufang1 · 链滴社区</p><p>退出软件时，突然弹出提示如下： 同步失败：数据仓库密钥不正确，无法解密云端数据。如需重新输入密钥，请先在 [设置 - 账号与同步 - 本地数据仓库 - 数据仓库密钥] 中重置数据仓库，然后导入正确的密钥 (Provider: S3) v3.8.6 重置数据仓库以后，点“通过密码生成密钥”,输入之前的密码生成了秘钥， 依 ..</p>]]></description>
+<description><![CDATA[<p>xiyoufang1 · 链滴社区</p><article class="vditor-reset article-content" data-author="xiyoufang1" data-link="https://ld246.com/article/1797298766119">
+<p>退出软件时，突然弹出提示如下：</p>
+<p><strong>同步失败：数据仓库密钥不正确，无法解密云端数据。如需重新输入密钥，请先在 [设置 - 账号与同步 - 本地数据仓库 - 数据仓库密钥] 中重置数据仓库，然后导入正确的密钥 (Provider: S3) v3.8.6</strong></p>
+<p><strong>重置数据仓库</strong>以后，点“<strong>通过密码生成密钥</strong>”,输入之前的密码生成了秘钥， 依然无法同步，依然弹出如下提示：</p>
+<p>也不知道秘钥是多少，只记录了最开始的密码，如下。 通过这个密码生成的秘钥竟然也不行。不知道该怎么弄了。</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-1MNNDqB.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
 </item>
 <item>
 <title>3.8.12 版本内置思维导图导出 pdf 无法显示</title>
@@ -549,7 +1482,12 @@
 <guid isPermaLink="false">928f5e7a84176ebe94d50bb3b4c59f36e5651309</guid>
 <pubDate>Mon, 14 Dec 2026 12:48:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797249990701">链滴社区</source>
-<description><![CDATA[<p>moonaileen · 链滴社区</p><p>使用 /资源 方式插入图片依然是正常的尺寸 但当使用拖拽的方式插入图片时，展示尺寸会变小，还需要自己手动放大 请看录屏 [视频]</p>]]></description>
+<description><![CDATA[<p>moonaileen · 链滴社区</p><article class="vditor-reset article-content" data-author="moonaileen" data-link="https://ld246.com/article/1797249990701">
+<p>使用 <code>/资源</code> 方式插入图片依然是正常的尺寸</p>
+<p>但当使用拖拽的方式插入图片时，展示尺寸会变小，还需要自己手动放大</p>
+<p>请看录屏</p>
+<video controls="controls" src="https://b3logfile.com/file/2026/12/PixPin_2026-12-14_19-59-55-aLENuf0.mp4" width="100%">浏览器不支持该媒体的播放</video>
+</article>]]></description>
 </item>
 <item>
 <title>光标在标题中异常</title>

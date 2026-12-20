@@ -36,7 +36,12 @@
         "dup": "",
         "orpro": ""
       },
-      "categories": ["gongwen", "bumenfile", "otherfile", "gongbao"],
+      "categories": [
+        "gongwen",
+        "bumenfile",
+        "otherfile",
+        "gongbao"
+      ],
       "category_labels": {
         "gongwen": "国务院文件",
         "bumenfile": "部门文件",
@@ -68,7 +73,12 @@
       "title": "参考消息-精选",
       "url": "https://www.cankaoxiaoxi.com/#/generalColumns/guandian",
       "api": "https://www.cankaoxiaoxi.com/json/channel/{alias}/list.json",
-      "channels": ["guandian", "kejiyy", "wenhualy", "cj"],
+      "channels": [
+        "guandian",
+        "kejiyy",
+        "wenhualy",
+        "cj"
+      ],
       "limit": 50,
       "refresh_desc": true,
       "keywords": []
@@ -87,7 +97,8 @@
       "title": "链滴社区",
       "url": "https://ld246.com",
       "pages": 2,
-      "keywords": []
+      "keywords": [],
+      "refresh_desc": true
     },
     {
       "id": "thepaper",
@@ -95,10 +106,22 @@
       "title": "澎湃新闻",
       "url": "https://www.thepaper.cn/",
       "channels": [
-        {"id": 25950, "name": "时事"},
-        {"id": 25951, "name": "财经"},
-        {"id": 25952, "name": "思想"},
-        {"id": 25953, "name": "生活"}
+        {
+          "id": 25950,
+          "name": "时事"
+        },
+        {
+          "id": 25951,
+          "name": "财经"
+        },
+        {
+          "id": 25952,
+          "name": "思想"
+        },
+        {
+          "id": 25953,
+          "name": "生活"
+        }
       ],
       "hours": 6,
       "pages": 5,
