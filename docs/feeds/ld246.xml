@@ -5,8 +5,38 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:16:57 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 14:25:38 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>如何显示任务处理完成或变更时间？</title>
+<link>https://ld246.com/article/1797774303958</link>
+<guid isPermaLink="false">23e542ad156d40d7d2586daf6e09621dfd7e2973</guid>
+<pubDate>Sun, 20 Dec 2026 14:17:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797774303958">链滴社区</source>
+<description><![CDATA[<p>zhyw2000 · 链滴社区</p><article class="vditor-reset article-content" data-author="zhyw2000" data-link="https://ld246.com/article/1797774303958">
+<p>大家好，有一版在对任务进行勾选完成后，会在右侧显示一个时间记录。</p>
+<p>最新的版本没有了。</p>
+<p>我感觉这个功能非常好用，想一直显示，可研究了半天也没找到办法，看看大家是否知道如何设置，感谢感谢🙏</p>
+</article>]]></description>
+</item>
+<item>
+<title>建议段落和代码块支持缩进层级（类似 Notion 的块嵌套缩进）</title>
+<link>https://ld246.com/article/1797774527982</link>
+<guid isPermaLink="false">477404e4a52285d86973fd17b69ce887586f3d27</guid>
+<pubDate>Sun, 20 Dec 2026 13:52:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797774527982">链滴社区</source>
+<description><![CDATA[<p>peng- · 链滴社区</p><article class="vditor-reset article-content" data-author="peng-" data-link="https://ld246.com/article/1797774527982">
+<p>我刚从 Notion 迁移到思源（Windows，v3.9.0），主要记 Python 学习笔记。思源的数据库和本地存储我很满意，但缩进这块遇到了几个问题，想反馈一下：</p>
+<ol>
+<li>普通段落用 Tab 缩进后，按回车新的一行又回到行首，缩进不能保持。其他编辑器（Word、语雀等）回车都会带上上一行的缩进。</li>
+<li>代码块整个框不能缩进。在 Notion 里，一行缩进之后在下面插入代码块，代码块会跟着缩进，层级很清楚。思源里段落下面插入的代码块永远顶格，只有把内容放进列表项里才能缩进。</li>
+<li>代码块内部回车不会自动保持缩进，写 Python 时每回车一次都要自己再按 Tab。</li>
+</ol>
+<p>目前的绕法是全篇用列表打底，但记学习笔记时段落 + 代码块是最自然的写法，全改成列表很别扭。</p>
+<p>想问一下：段落和代码块的缩进层级（哪怕只是显示层面的缩进，不改变块结构）有没有可能支持？或者有没有现成的插件能实现？</p>
+<p>谢谢！</p>
+</article>]]></description>
+</item>
 <item>
 <title>手机端 3.9.0 后在落后安卓设备上易杀后台</title>
 <link>https://ld246.com/article/1797767967651</link>
