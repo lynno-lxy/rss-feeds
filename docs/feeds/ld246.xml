@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 07:35:40 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:25:25 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>安卓系统用应用分身功能会有闪退问题</title>
@@ -405,11 +405,12 @@ ld246 --site liuyun article create --title "Hello" --tags "SiYuan" -F post.md
 <p>安装并配置好 CLI 后，可以在项目的 <code>AGENTS.md</code> 或 <code>CLAUDE.md</code> 中加入以下内容：</p>
 <pre><code class="language-markdown">## 链滴和流云
 
-- 使用 [ld246](https://github.com/88250/ld246-cli) 命令行工具操作社区，通过 `ld246 --help` 查看用法。
-- 优先使用完整链接，自动识别社区。没有链接时默认操作链滴，操作流云使用 `--site liuyun`。
-- 使用 `ld246 article view "&lt;URL&gt;" --all` 阅读帖子及全部讨论，添加 `--download-dir DIR` 下载附件。
-- 使用 `-F FILE` 传入 Markdown 正文，使用 `--image FILE` 插入图片，使用 `--file FILE` 添加附件。
-- 仅在获得用户授权后发表或修改内容，提交结果不明确时先检查目标，避免重复发布。
+- 访问链滴（`ld246.com`）和流云（`liuyun.io`）时，一律使用 [ld246](https://github.com/88250/ld246-cli) 命令行工具。用 `ld246 --help` 查看用法
+- 优先传入带引号的完整 HTTPS 链接，由工具识别站点。仅有数字 ID 或没有链接时，默认站点是链滴，操作流云必须加 `--site liuyun`
+- 使用 `ld246 article view "&lt;URL&gt;" --all` 阅读帖子及全部讨论。回复帖子用 `ld246 comment create`，引用回帖用 `ld246 comment reply`，楼中楼评论用 `ld246 comment2 create`
+- 正文使用 `-F FILE` 传入 UTF-8 Markdown 文件。每张图片使用 `--image FILE`，每个下载附件使用 `--file FILE`
+- 使用 `ld246 download "&lt;URL&gt;" -o FILE` 下载单个附件，阅读帖子时添加 `--download-dir DIR` 批量下载附件
+- 仅在用户授权范围内执行写操作。写入后核对目标、正文或状态。结果不明确时，先回读确认，避免重复发布
 </code></pre>
 <p>然后就可以直接让 AI Agent 帮忙处理社区相关的工作了，比如：</p>
 <ul>
