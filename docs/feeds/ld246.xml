@@ -5,8 +5,40 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 01:20:55 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 06:49:45 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>安卓系统用应用分身功能会有闪退问题</title>
+<link>https://ld246.com/article/1797740633833</link>
+<guid isPermaLink="false">63289618ffd504402b9a586ac0ee060b6f3cb9ee</guid>
+<pubDate>Sun, 20 Dec 2026 04:48:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797740633833">链滴社区</source>
+<description><![CDATA[<p>wzcerror · 链滴社区</p><p>因为个人记笔记的习惯，目前有两个工作空间，一个是做个人长期知识库，一个是短期内要通过的考试笔记。在安卓手机上做了个应用分身。但是出现的问题是不能同时打开两个应用。如果先开了其中的一个，再开后一个会导致后一个闪退，求解决方案？</p>]]></description>
+</item>
+<item>
+<title>想请教下思源在长文档编辑场景下的性能优化思路</title>
+<link>https://ld246.com/article/1797740399534</link>
+<guid isPermaLink="false">4ead9887035a12f34f95e200f5feee03dcc0b249</guid>
+<pubDate>Sun, 20 Dec 2026 04:25:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797740399534">链滴社区</source>
+<description><![CDATA[<p>203279085 · 链滴社区</p><p>作者您好！我最近使用 Edge（Chromium）作为前端运行环境，结合 Go 后端开发了一款自用的笔记软件，但目前遇到了一个长文本编辑的性能瓶颈。 当单篇文档的文字数量达到一定规模时，字符输入、删除、换行等基本编辑操作都会出现明显的延迟和卡顿，严重影响编辑体验。 作为对比，我尝试在思源笔记中加载一份十万字的长文本，发 ..</p>]]></description>
+</item>
+<item>
+<title>ContextFlow 笺流 v1.2.0：零 DOM 侵入网页原位批注，通过思源 Kernel API 持续增量同步同一篇文档</title>
+<link>https://ld246.com/article/1797740215568</link>
+<guid isPermaLink="false">c3182a343175b746a8155d34247e57c64abf7a03</guid>
+<pubDate>Sun, 20 Dec 2026 04:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797740215568">链滴社区</source>
+<description><![CDATA[<p>nianyuwusheng · 链滴社区</p><p>用思源笔记沉淀网页精读内容时，我一直卡在一个很别扭的断层上：常规剪藏插件适合一次性把整篇网页存档，但只要过两天回到原网页补两条想法、贴一张截图或追问一个概念，重新剪藏往往会多出一篇重复文档，最后还得手动去思源里拼接。 为了补齐「浏览器深度精读 → 思源笔记持续沉淀」这一环，我做了一个 MIT 开源、本地优先 的 Chr ..</p>]]></description>
+</item>
+<item>
+<title>手机版思源   会自动变成链接怎么办</title>
+<link>https://ld246.com/article/1797730908616</link>
+<guid isPermaLink="false">e4364968467953511ac1a7770b7581843a2e6018</guid>
+<pubDate>Sun, 20 Dec 2026 01:59:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797730908616">链滴社区</source>
+<description><![CDATA[<p>bj2 · 链滴社区</p><p>[图片] [图片]</p>]]></description>
+</item>
 <item>
 <title>思源笔记是否可以支持虚拟文件树功能</title>
 <link>https://ld246.com/article/1797694104705</link>
