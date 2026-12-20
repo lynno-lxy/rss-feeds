@@ -5,8 +5,24 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 13:10:19 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 01:20:55 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>思源笔记是否可以支持虚拟文件树功能</title>
+<link>https://ld246.com/article/1797694104705</link>
+<guid isPermaLink="false">11a5e8d800092990f7d247a0760c229dc1d4f873</guid>
+<pubDate>Sun, 20 Dec 2026 01:07:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797694104705">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><p>通过文件夹或文档树常被诟病不够灵活，以至于很多人要 kill folder。 The Folders Fail: A PKM Solution - Read the article here https://erfanrahmani.com/folders-fail-pkm-solution/ 在电脑文件夹里面当然没有 ..</p>]]></description>
+</item>
+<item>
+<title>v3.9.0 导出 docx 自带首行缩进 2 字符（关了该选项）</title>
+<link>https://ld246.com/article/1797694972839</link>
+<guid isPermaLink="false">46f76b38928af222f6e09c4c8134a875468db6b0</guid>
+<pubDate>Sat, 19 Dec 2026 17:25:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797694972839">链滴社区</source>
+<description><![CDATA[<p>EberhardLin · 链滴社区</p><p>[图片] [图片] 导出为 Word.docx 必带首行缩进 2 字符，即使 SiYuan 设置中该选项关闭。</p>]]></description>
+</item>
 <item>
 <title>在数据库关联字段中关联其他项目时，一旦在弹出的关联菜单中选择按某字段排序后，无法再变回默认排序</title>
 <link>https://ld246.com/article/1797685293851</link>
