@@ -2,10 +2,15 @@ name: Update RSS feeds
 
 on:
   schedule:
-    # 每 2 小时一次（UTC 奇数/偶数小时的第 23 分）。GitHub 免费仓库 cron
-    # 常延迟或跳过，提高频次以增加命中率；build_feed 按 guid 去重，重复抓取不会重复入库。
+    # 每 2 小时一次（UTC 第 23 分）。GitHub 免费仓库 cron 常延迟或跳过，
+    # 真正可靠的驱动是下方 push 事件（由 Cloudflare Worker 定时提交触发文件）。
     - cron: '23 */2 * * *'
   workflow_dispatch:
+  # Cloudflare Worker 每 2 小时更新 data/refresh-trigger.txt，触发本 workflow。
+  # 这是不依赖 GitHub cron、也不依赖本地电脑的主更新路径。
+  push:
+    paths:
+      - 'data/refresh-trigger.txt'
 
 permissions:
   contents: write
