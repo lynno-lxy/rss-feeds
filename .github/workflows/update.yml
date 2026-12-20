@@ -2,8 +2,9 @@ name: Update RSS feeds
 
 on:
   schedule:
-    # 北京时间 08:23 / 14:23 / 20:23（UTC 00:23 / 06:23 / 12:23）
-    - cron: '23 0,6,12 * * *'
+    # 每 2 小时一次（UTC 奇数/偶数小时的第 23 分）。GitHub 免费仓库 cron
+    # 常延迟或跳过，提高频次以增加命中率；build_feed 按 guid 去重，重复抓取不会重复入库。
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 
 permissions:
