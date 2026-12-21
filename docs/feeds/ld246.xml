@@ -5,8 +5,107 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 11:11:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:25:33 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>给 AGENT 思源插件开发约束规则</title>
+<link>https://ld246.com/article/1797853464329</link>
+<guid isPermaLink="false">b45db5c5f042d9ed12f151ba65ef8e219f006087</guid>
+<pubDate>Mon, 21 Dec 2026 11:44:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797853464329">链滴社区</source>
+<description><![CDATA[<p>Frostime · 链滴社区</p><article class="vditor-reset article-content" data-author="Frostime" data-link="https://ld246.com/article/1797853464329">
+<p>大部分情况下，AGENT 开发思源插件不需要补充规则，对它们来说最好的方式就是直接查看源代码然后根据需求写代码。（注：此处默认模型至少具有 deepseek-v4.1-flash-1214 的能力，不考虑更孱弱的基模）。</p>
+<p>不过还是有必要补充一些护栏规则，我这里提供一些参考。</p>
+<hr/>
+<p><strong>插件开发期间，可参考如下材料</strong></p>
+<ul>
+<li>参考本项目依赖的 node_modules/  <code>siyuan</code> 中的 interface 规范 (来源 <code>https://github.com/siyuan-note/petal</code>)</li>
+<li>合理参考思源源码，参考前请确认插件生效范围，若插件需要兼容旧版，应当同时参照旧行为
+<ul>
+<li>思源内核 API
+<ul>
+<li>公开 API，通常稳定，不会变 <code>https://github.com/siyuan-note/siyuan/blob/master/docs/API.md</code></li>
+<li>完整 API ，注意非公开列表中的 API 行为存在变动可能 <code>https://github.com/siyuan-note/siyuan/tree/master/kernel/api</code></li>
+</ul>
+</li>
+<li>思源插件生命周期 <code>https://github.com/siyuan-note/siyuan/blob/master/app/src/plugin/</code></li>
+</ul>
+</li>
+</ul>
+<p><strong>插件开发期间，建议遵循如下规范</strong></p>
+<ul>
+<li>保持 <code>package.json</code> / <code>plugin.json</code> 的 <code>version</code> 同步。</li>
+<li>插件将源代码及依赖打包为单个 CommonJS 文件 <code>index.js</code> 作为入口；常规代码使用静态 <code>import</code>，避免生成思源加载器无法定位的动态模块。</li>
+<li>主动管理插件对思源运行性能的影响。前端插件与思源 UI 共享主线程。
+<ul>
+<li>对计算量大的纯计算任务，考虑使用 Web Worker。</li>
+<li>Kernel Plugin（<code>kernel.js</code>）运行于内核进程的独立 JavaScript Runtime。对于需要独立于前端窗口运行、多个前端实例共享或对外提供服务接口的功能，考虑使用 Kernel Plugin。</li>
+<li>控制 DOM 监听器和 Observer 的监听范围、触发频率及回调开销。</li>
+<li>控制 <code>index.js</code> 的体积。对于体积较大、使用频率较低的依赖，考虑单独打包为插件资源，在运行时按需加载。</li>
+</ul>
+</li>
+<li>保证插件运行时安全。
+<ul>
+<li>禁止干扰思源本体及其他插件的正常运行，例如擅自修改其他插件的 petal 数据。</li>
+<li>如无特别理由，禁止劫持全局共有变量或 API，例如覆盖 <code>window.fetch</code>。</li>
+<li>缺失思源开发的操作原语时，优先发 issue 向开发者寻求支持，不要依赖的思源本身机制的篡改。</li>
+<li>禁止直接修改 Protyle 内部的文档内容 DOM，使用 Protyle 编辑接口或内核块操作 API。</li>
+<li>禁止使用 Node.js / Electron 文件 API 直接修改思源工作区文件，使用内核文件 API，避免破坏数据同步。</li>
+<li>将 <code>window.siyuan</code> 中的内部状态和配置视为只读数据。</li>
+<li>禁止未经授权读取或使用 API Key、Token 等敏感凭据，禁止将其输出到日志或泄露给外部服务。避免全量打印 <code>window.siyuan.config.ai</code> 等包含敏感信息的对象。永远禁止打印包含 <code>apiKey</code> 的项目。</li>
+</ul>
+</li>
+<li>管理插件生命周期。
+<ul>
+<li>在 <code>onload()</code> 中初始化状态、注册命令、事件、Tab、Dock 等功能；依赖布局完成的 UI 操作放在 <code>onLayoutReady()</code> 中。</li>
+<li>在 <code>onunload()</code> 中释放插件持有的资源（如监听器等）。清理逻辑应兼容插件仅完成部分初始化的情况。</li>
+<li>插件停用时取消尚未完成的异步任务；无法取消时，忽略插件卸载后的异步响应。</li>
+<li>插件拆卸钩子共享 5 秒执行预算，且退出思源时不保证调用 <code>onunload()</code>。耗时任务和关键数据保存应在正常运行期间完成。</li>
+<li>禁用和重载插件时，确保已保留用户数据。</li>
+</ul>
+</li>
+<li>主动兼容插件数据的多端同步。<code>loadData()</code> / <code>saveData()</code> 读写的 <code>&lt;workspace&gt;/data/storage/petal/&lt;plugin-name&gt;/</code> 目录参与数据同步，外部文件变更可能使插件内存中的数据过期。
+<ul>
+<li>插件存储发生外部变更时，思源会调用 <code>onDataChanged(reason)</code>；未重写该方法则自动重载插件（unload + load）。
+<ul>
+<li><code>sync</code>：其他设备通过同步更新了数据。</li>
+<li><code>overwrite</code>：同一内核下的其他前端实例修改了数据。</li>
+</ul>
+</li>
+<li>对于重新初始化成本低、无需保留运行时状态的插件，使用默认重载机制即可；需要保留运行时状态或避免 UI 中断时，实现 <code>onDataChanged()</code>，重新读取数据并更新相关状态和 UI。</li>
+<li><code>loadData()</code> 读取失败时可能回退到 <code>this.data[storageName]</code> 中的缓存。处理外部数据变更时，清除已失效的缓存；需要区分文件不存在与读取失败时，使用内核文件 API。</li>
+<li>在数据实际发生变化时及时保存。禁止在 <code>onunload()</code> 中无条件保存内存数据，否则可能覆盖刚刚同步到本地的新数据。</li>
+<li>避免频繁重写 <code>petal/</code> 中的大文件；按独立更新的单位拆分文件，适当合并写入，降低同步、历史快照和磁盘 I/O 开销。</li>
+<li>对于设备专属配置（如本地文件路径），可以使用 <code>window.siyuan.config.system.id</code> 区分思源内核所在设备。该 ID 不区分连接到同一内核的不同前端客户端。</li>
+<li>处理外部数据变更时，不得无条件将读取结果重新写回存储，避免产生循环通知或覆盖其他实例的数据。</li>
+<li>不得将读取失败直接视为配置不存在，并据此写入默认配置。</li>
+</ul>
+</li>
+<li>内核 API 调用规范
+<ul>
+<li>调用内核 API 时，检查 HTTP 状态及适用的业务响应码 <code>code</code>。</li>
+<li>对文件下载等不返回标准 JSON 响应的 API，按其实际协议处理。</li>
+<li>涉及文档创建、删除、移动等有副作用的操作时，不得在请求超时后未经核查直接重试，避免重复执行。</li>
+<li>不得通过 SQL API 直接修改思源数据库。</li>
+</ul>
+</li>
+<li>前端规范
+<ul>
+<li>将插件样式限制在插件自身的作用范围内，避免污染全局样式。</li>
+<li>优先使用思源提供的 CSS 变量。</li>
+<li>将用户可见文本纳入项目现有的 i18n 管理流程。</li>
+<li>使用 Svelte 等框架挂载的组件，应在对应 UI 销毁或插件卸载时释放。</li>
+<li>对依赖桌面端、移动端或特定窗口环境的功能，使用对应的环境判断及兼容处理。</li>
+</ul>
+</li>
+<li>为持久化的 JSON 配置维护 <code>schema: number</code> 版本号，在加载旧版本配置时自动执行版本迁移。迁移逻辑应幂等，并保留用户已有的有效配置。</li>
+<li>对于较大的位图资源，优先考虑使用 WebP 格式。</li>
+<li>涉及思源文档内容的 Markdown 解析与转换时，优先使用思源自带的 <code>Lute</code>。</li>
+<li><code>/</code> 命令需要清空前面输入而不插入内容时，使用 <code>protyle.insert(Lute.Carte)</code>。</li>
+<li>通过 JS 在 <code>&lt;head&gt;</code> 中插入自定义样式且需要在 PDF 导出时生效，让 <code>&lt;style&gt;</code> 标签的 <code>id</code> 以 <code>snippetCSS</code> 为开头。</li>
+</ul>
+</article>]]></description>
+</item>
 <item>
 <title>添加 ChatGPT 账户时，提示“ChatGPT HTTP 403: Country, region, or territory notsupported (unsupported_country_region_territory)v3.9.0”</title>
 <link>https://ld246.com/article/1797846879628</link>
