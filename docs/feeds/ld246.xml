@@ -5,8 +5,19 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 09:26:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 10:25:18 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>添加 ChatGPT 账户时，提示“ChatGPT HTTP 403: Country, region, or territory notsupported (unsupported_country_region_territory)v3.9.0”</title>
+<link>https://ld246.com/article/1797846879628</link>
+<guid isPermaLink="false">24219b7316fdd718f770ef4b5b9351c224831954</guid>
+<pubDate>Mon, 21 Dec 2026 09:54:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797846879628">链滴社区</source>
+<description><![CDATA[<p>741852 · 链滴社区</p><article class="vditor-reset article-content" data-author="741852" data-link="https://ld246.com/article/1797846879628">
+<p><img alt="PixPin20261221175252.png" data-src="https://b3logfile.com/file/2026/12/PixPin_2026-12-21_17-52-52-HkNWo5T.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p>如图，请问怎么解决呢？在其他软件上能够正常使用</p>
+</article>]]></description>
+</item>
 <item>
 <title>请问手机端 S3 同步报错怎么处理？同步文件夹不能选择</title>
 <link>https://ld246.com/article/1797841567845</link>
@@ -36,7 +47,21 @@
 <source url="https://ld246.com/article/1797824790797">链滴社区</source>
 <description><![CDATA[<p>itopidea · 链滴社区</p><article class="vditor-reset article-content" data-author="itopidea" data-link="https://ld246.com/article/1797824790797">
 <p>LibreMath -  覆盖小学到高中的开源数学教辅：按课标与教材组织，每页标明适用前提、正反例与易错点。 内容 CC BY 4.0 开放授权，可自由阅读、打印与二次开发。</p>
-<p><a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fitopidea%2Flibremath%2F" rel="nofollow ugc" target="_blank">https://github.com/itopidea/libremath/</a></p>
+<p></p><div aria-label="https://github.com/itopidea/libremath/" class="vditor-linkcard vditor-tooltipped vditor-tooltipped__n">
+<a class="link-card fn__flex" href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fitopidea%2Flibremath%2F" target="_blank">
+<span class="vditor-linkcard__info">
+<span class="vditor-linkcard__title">
+<img height="20px" src="https://github.com/fluidicon.png"/>
+                GitHub - itopidea/libremath: K12开源数学教辅
+            </span>
+<span class="vditor-linkcard__abstract">K12开源数学教辅. Contribute to itopidea/libremath development by creating an account on GitHub.</span>
+<span class="vditor-linkcard__site">
+            GitHub - github.com
+            </span>
+</span>
+<span class="vditor-linkcard__image" data-src="https://opengraph.githubassets.com/cdf6d4f4f2e529c383462f7b10bcc2482f864c2351c683fcfa79515f32b75bc2/itopidea/libremath"></span>
+</a>
+</div><p></p>
 <p>演示效果：  <a href="https://ld246.com/forward?goto=https%3A%2F%2Flibremath.cn%2F" rel="nofollow ugc" target="_blank">https://libremath.cn/</a></p>
 </article>]]></description>
 </item>
