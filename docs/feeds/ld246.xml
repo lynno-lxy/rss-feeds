@@ -5,8 +5,20 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:31:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:25:41 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>功能建议：数据库能否形成单独视图，而不是嵌入在页面里？</title>
+<link>https://ld246.com/article/1797862469857</link>
+<guid isPermaLink="false">f9b4c4a5c1556b31bc1b7feb48bd172574c3f4af</guid>
+<pubDate>Mon, 21 Dec 2026 14:14:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797862469857">链滴社区</source>
+<description><![CDATA[<p>Eiffo · 链滴社区</p><article class="vditor-reset article-content" data-author="Eiffo" data-link="https://ld246.com/article/1797862469857">
+<p>思源笔记现在是通过/斜杠命令召唤出数据库，数据库隶属于某一页面下。</p>
+<p>能否可以通过➕按钮，直接在左侧笔记栏添加数据库？这样可以减少一次点击，管理也更加规范</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-yEt0KWp.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
+</item>
 <item>
 <title>给 AGENT 思源插件开发约束规则</title>
 <link>https://ld246.com/article/1797853464329</link>
