@@ -5,8 +5,21 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 08:25:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:26:35 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>请问手机端 S3 同步报错怎么处理？同步文件夹不能选择</title>
+<link>https://ld246.com/article/1797841567845</link>
+<guid isPermaLink="false">db5fa47aa36346b0faf1ab5b5dc89687b77d80d8</guid>
+<pubDate>Mon, 21 Dec 2026 08:59:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797841567845">链滴社区</source>
+<description><![CDATA[<p>XINGSY1094 · 链滴社区</p><article class="vditor-reset article-content" data-author="XINGSY1094" data-link="https://ld246.com/article/1797841567845">
+<p>手机和电脑同步设置一模一样，只有同步文件夹显示不一样,并且文件夹不能选。</p>
+<p>请问使用思源笔记 S3 同步报错是怎么处理，电脑和手机端同步设置一模一样，但是电脑能同步不报错，手机同步就要报错。报错内容如下：同步失败:operation error S3:ListObjects, https response errorStatusCode: 404, RequestID:6B28D88B51A02B3431879510,HostID: 马赛克, api errorNoSuchKey: The specified key doesnot exist. (Provider: S3) v3.9.0</p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-AHJxTw6.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<p><img alt="image.png" data-src="https://b3logfile.com/file/2026/12/image-XucmnAi.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+</article>]]></description>
+</item>
 <item>
 <title>表格中无法添加自定义表情了吗？</title>
 <link>https://ld246.com/article/1797834504932</link>
