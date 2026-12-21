@@ -5,8 +5,20 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 03:13:16 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:25:35 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>LibreMath - K12 开源数学教辅 开源源码到 github</title>
+<link>https://ld246.com/article/1797824790797</link>
+<guid isPermaLink="false">091aa2b081cdcd9176efcf2401bbcf25c1bb43e4</guid>
+<pubDate>Mon, 21 Dec 2026 03:46:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797824790797">链滴社区</source>
+<description><![CDATA[<p>itopidea · 链滴社区</p><article class="vditor-reset article-content" data-author="itopidea" data-link="https://ld246.com/article/1797824790797">
+<p>LibreMath -  覆盖小学到高中的开源数学教辅：按课标与教材组织，每页标明适用前提、正反例与易错点。 内容 CC BY 4.0 开放授权，可自由阅读、打印与二次开发。</p>
+<p><a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fitopidea%2Flibremath%2F" rel="nofollow ugc" target="_blank">https://github.com/itopidea/libremath/</a></p>
+<p>演示效果：  <a href="https://ld246.com/forward?goto=https%3A%2F%2Flibremath.cn%2F" rel="nofollow ugc" target="_blank">https://libremath.cn/</a></p>
+</article>]]></description>
+</item>
 <item>
 <title>希望能提供全局和工作空间两套设置</title>
 <link>https://ld246.com/article/1797778160869</link>
