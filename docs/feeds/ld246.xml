@@ -5,8 +5,54 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:25:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:29:16 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>思源笔记 iPad 端一直没有更新最新正式版思源笔记</title>
+<link>https://ld246.com/article/1797942933212</link>
+<guid isPermaLink="false">63c34b04e76407bc42a0e6a79a0db650b38393c0</guid>
+<pubDate>Tue, 22 Dec 2026 12:39:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797942933212">链滴社区</source>
+<description><![CDATA[<p>wxcdsy · 链滴社区</p><article class="vditor-reset article-content" data-author="wxcdsy" data-link="https://ld246.com/article/1797942933212">
+<p>发现一个问题，电脑端更新最新版后，iPad 端思源笔记一直没有出现最新版的更新版本啊，导致 iPad 端一输入内容就重新建立版本，版本不一致不能使用</p>
+<p>不过可能因为我电脑端使用的是最新测试版本，导致出现这个问题。</p>
+<p>但主要疑问是为什么都 3 周过去了，iPad 端也没有更新最新正式版 3.9 版本，审核这么慢的吗</p>
+<p><img alt="dc8674e61ce71e877cf5475c4f05c0b1720.png" data-src="https://b3logfile.com/file/2026/12/dc8674e61ce71e877cf5475c4f05c0b1_720-9Nnqgbl.png?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="一-为什么-一输入就要创建索引-">一、为什么“一输入就要创建索引”</h2>
+<p>日志里的因果链是这样的：</p>
+<ol>
+<li>
+<p><strong>iPad 上的内核是 3.8.12（<code>siyuan.log</code> 启动段：<code>ver [3.8.12]</code>, iOS 18.7）</strong>，它支持的属性视图（数据库）格式上限是 <strong>spec 17</strong>。</p>
+</li>
+<li>
+<p>你的<strong>电脑端装的是 3.9.1-rc.1</strong>（我看了本机 <code>C:\Program Files\SiYuan\resources\app\package.json</code>），这个预发布版会把数据库文件写成 <strong>spec 18</strong>。</p>
+</li>
+<li>
+<p>12-20 19:45 同步时，电脑端把数据库 <code>20261126182308-znn2qn0</code> 更新下来了（<code>merge index update ... /storage/av/20261126182308-znn2qn0.json, 2026-12-20 15:26:46</code>），iPad 当场就报：<br/>
+text</p>
+<pre><code>E 2026/12/20 19:45:00 av_fix.go:91: attribute view [20261126182308-znn2qn0] spec [18] is newer than current [17]
+</code></pre>
+</li>
+<li>
+<p>这个数据库被三篇文档引用/嵌入了：<code>20261222110323-abkmbcq</code>（12-22）、<code>20261221134458-47m3l3i</code>（12-21）、<code>20261220212459-sp6ei4e</code>（12-20）。</p>
+</li>
+<li>
+<p>于是<strong>每次你在这些文档里打一个字</strong> → 事务要先加载整棵文档树 → 解析这个数据库失败：<br/>
+text</p>
+<pre><code>E 2026/12/22 20:13:25 transaction.go:3552: load tree [20261222110323-abkmbcq] failed: load attribute view .../20261126182308-znn2qn0.json failed: attribute view spec is too new
+</code></pre>
+<p>→ 内核给前端推 <code>txerr</code> → 前端弹「状态异常：发现了一个系统运行时错误，请选择需要退出还是重建索引进行修复」→ 你（或前端提示）点「重建索引」→ <code>/api/system/rebuildDataIndex</code> 触发全库重建：text</p>
+<pre><code>20:13:25~28  连续 3 次 load tree failed
+20:13:29     reinitialized database (blocktree.db / siyuan.db) + 重建全部笔记本
+20:13:46~48  又 3 次 load tree failed
+20:13:50     又一次全库重建 ...
+</code></pre>
+<p>也就是说，你看到的“创建索引”其实是<strong>输入 → 事务失败 → 手动点重建索引</strong>的循环；重建本身治不了本，每次重建完数据库还是 spec 18，再输入就再弹。<br/>
+另外 <code>operation-stall.log</code> 里 12-21 22:16 那条 <code>flush database index elapsed 6h54m</code> 也是同一件事的副作用：那次全库重建（<code>fullReindex → indexBox → sqlite insertBlocks</code>）跑到一半时 iPad 被锁屏/切后台，被 iOS 挂起了约 7 小时，回到前台才跑完；不是单独的另一个病因。</p>
+</li>
+</ol>
+</article>]]></description>
+</item>
 <item>
 <title>链接面板：查询与视图正交</title>
 <link>https://ld246.com/article/1797935122173</link>
