@@ -74,7 +74,6 @@
       "url": "https://www.cankaoxiaoxi.com/#/generalColumns/guandian",
       "api": "https://www.cankaoxiaoxi.com/json/channel/{alias}/list.json",
       "channels": [
-        "gj",
         "guandian",
         "kejiyy",
         "cj"
