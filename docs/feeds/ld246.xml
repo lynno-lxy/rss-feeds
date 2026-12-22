@@ -5,8 +5,23 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 08:25:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 09:11:16 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>远程连接服务器，或许让 Agent 在关闭客户端后继续运行</title>
+<link>https://ld246.com/article/1797928185274</link>
+<guid isPermaLink="false">3afb04f12d7aed76f8f9915c44ac2d3c08f3d6e8</guid>
+<pubDate>Tue, 22 Dec 2026 08:29:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797928185274">链滴社区</source>
+<description><![CDATA[<p>WinfredX · 链滴社区</p><article class="vditor-reset article-content" data-author="WinfredX" data-link="https://ld246.com/article/1797928185274">
+<blockquote>
+<p>目前的表现： 使用远程内核时，关闭客户端会中断侧栏 Agent 任务。</p>
+</blockquote>
+<p>真实需求上，若定位为即时查询或临时 agent 辅助的场景，这可能没有用例，不需实现。只是在手机端连接远程内核时，会有一些 agent 易断的感受。</p>
+<p>技术性上，参考了 codex 、 claude 等 ADE，采用 daemon 与 tui 分离的方式；即让 Agent 在服务端独立持续执行，不依赖客户端窗口打开或链接活跃，使得重连后即可查看结果。</p>
+<p>功能关联上，在多个  agent 会话活跃的场景（即新开一个会话，而保持原有会话窗口关闭，但 agent 继续跑），这种让 agent 绑定运行时而不需客户端连接，可能在实现上更为干净便捷。</p>
+</article>]]></description>
+</item>
 <item>
 <title>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈 自动同步将在 11:18:11 重试，也可以手动同步 v3.9.0</title>
 <link>https://ld246.com/article/1797906145570</link>
