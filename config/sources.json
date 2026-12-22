@@ -70,13 +70,13 @@
     {
       "id": "ckxx",
       "type": "ckxx",
-      "title": "参考消息-精选",
+      "title": "参考消息-国际/观点/科技应用",
       "url": "https://www.cankaoxiaoxi.com/#/generalColumns/guandian",
       "api": "https://www.cankaoxiaoxi.com/json/channel/{alias}/list.json",
       "channels": [
+        "gj",
         "guandian",
         "kejiyy",
-        "wenhualy",
         "cj"
       ],
       "limit": 50,
