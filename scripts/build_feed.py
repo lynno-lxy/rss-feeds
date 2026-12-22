@@ -317,7 +317,8 @@ def fetch_rmrb(src: dict) -> list[dict]:
 def fetch_xwlb(src: dict) -> list[dict]:
     """央视《新闻联播》：CNTV 公开接口按栏目 ID 拉整期视频列表。
 
-    每天常有 19:00 与 21:00 两条记录（首播与重播），按日期去重只留最新一期。
+    实测 19:00 首播与 21:00 重播的节目内容完全相同（仅结尾播出时间标注不同），
+    故按日期只保留 21:00 场；个别日期若缺 21:00 则回退 19:00。
     time 为北京时间，解析时补 +08:00。
     """
     resp = SESSION.get(src["api"], timeout=TIMEOUT)
@@ -334,8 +335,13 @@ def fetch_xwlb(src: dict) -> list[dict]:
             stamp += "+08:00"
         videos.append((parse_dt(stamp), link, title, clean_text(v.get("brief"))))
     by_day: dict[str, tuple] = {}
-    for published, link, title, brief in sorted(videos, key=lambda x: x[0], reverse=True):
-        by_day.setdefault(published.strftime("%Y-%m-%d"), (published, link, title, brief))
+    for published, link, title, brief in sorted(
+        videos, key=lambda x: (x[0], "21:00" in x[2]), reverse=True
+    ):
+        day = published.strftime("%Y-%m-%d")
+        cur = by_day.get(day)
+        if cur is None or (published.hour == 21 and cur[0].hour != 21):
+            by_day[day] = (published, link, title, brief)
     out = []
     for day, (published, link, title, brief) in by_day.items():
         meta = "央视《新闻联播》 %s 整期视频" % day
