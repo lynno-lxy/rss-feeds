@@ -85,25 +85,40 @@
     },
     {
       "id": "thepaper",
-      "type": "thepaper",
+      "type": "thepaper_core",
       "title": "澎湃新闻",
       "url": "https://www.thepaper.cn/",
-      "channels": [
-        {
-          "id": 25950,
-          "name": "时事"
-        },
-        {
-          "id": 25951,
-          "name": "财经"
-        },
-        {
-          "id": 25952,
-          "name": "思想"
-        }
+      "api": "https://cache.thepaper.cn/contentapi/nodeCont/getByChannelId",
+      "timeline_api": "https://cache.thepaper.cn/contentapi/node/timeline/contList",
+      "channel_id": 143064,
+      "include_yaowen": true,
+      "nodes": [
+        "中国政库",
+        "时政湃",
+        "浦江头条",
+        "人事风向",
+        "社论",
+        "澎湃评论",
+        "澎湃明查",
+        "World湃",
+        "大国外交",
+        "全球速报",
+        "外交学人",
+        "牛市点线面",
+        "10%公司",
+        "地产界",
+        "金改实验室",
+        "能见度",
+        "思想市场",
+        "文化课",
+        "艺术评论",
+        "上海书评",
+        "理论·学术",
+        "历史上的今天"
       ],
       "hours": 6,
-      "pages": 5,
+      "pages": 10,
+      "timeline_pages": 5,
       "keywords": [],
       "refresh_desc": true
     }

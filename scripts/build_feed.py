@@ -806,6 +806,155 @@ def fetch_thepaper(src: dict) -> list[dict]:
     return out
 
 
+def fetch_thepaper_core(src: dict) -> list[dict]:
+    """澎湃新闻：首页「要闻」时间线 +「精选」核心栏目白名单，按最近 hours 小时抓取。
+
+    - 要闻时间线：POST contentapi/node/timeline/contList，游标 startTime 取自移动首页
+      __NEXT_DATA__.props.pageProps.data.startTime；条目自带 content 正文 HTML。
+    - 精选核心栏目：POST contentapi/nodeCont/getByChannelId（channelId=143064），
+      按 nodeInfo.name 命中 src["nodes"] 白名单才保留。
+    - 两条流按 contId 去重，正文沿用 fetch_thepaper_body / fetch_external_body。
+    """
+    api = src.get("api") or "https://cache.thepaper.cn/contentapi/nodeCont/getByChannelId"
+    tl_api = src.get("timeline_api") or "https://cache.thepaper.cn/contentapi/node/timeline/contList"
+    headers = {"Referer": "https://www.thepaper.cn/", "Origin": "https://www.thepaper.cn"}
+    tz_cn = timezone(timedelta(hours=8))
+    cutoff = datetime.now(tz_cn) - timedelta(hours=int(src.get("hours", 6)))
+    allowed = set(src.get("nodes") or [])
+    records: list[tuple] = []
+    seen: set[str] = set()
+
+    # 1) 要闻时间线
+    if src.get("include_yaowen"):
+        cursor = None
+        try:
+            home = SESSION.get("https://m.thepaper.cn/", timeout=TIMEOUT)
+            m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', home.text, re.S)
+            if m:
+                cursor = json.loads(m.group(1))["props"]["pageProps"]["data"]["startTime"]
+        except Exception:
+            cursor = None
+        for _ in range(int(src.get("timeline_pages", 5))):
+            payload = {"pageSize": 20}
+            if cursor:
+                payload["startTime"] = cursor
+            resp = SESSION.post(tl_api, json=payload, headers=headers, timeout=TIMEOUT)
+            resp.raise_for_status()
+            d = resp.json().get("data") or {}
+            stop = False
+            for g in d.get("dateList") or []:
+                day = g.get("pubDate") or ""
+                for it in g.get("contList") or []:
+                    cid = str(it.get("contId") or "")
+                    hm = (it.get("pubTime") or "").strip()[:5]
+                    if not cid or cid in seen:
+                        continue
+                    try:
+                        pub = datetime.strptime(day + " " + hm, "%Y-%m-%d %H:%M").replace(tzinfo=tz_cn)
+                    except (ValueError, TypeError):
+                        continue
+                    if pub < cutoff:
+                        stop = True
+                        break
+                    seen.add(cid)
+                    link = "https://m.thepaper.cn/newsDetail_forward_%s" % cid
+                    meta = "要闻 · %s %s" % (day, hm)
+                    body = it.get("content") or ""
+                    records.append((cid, clean_text(it.get("name")), link, meta,
+                                    clean_text(body), pub.strftime("%Y-%m-%d %H:%M:%S") + "+08:00",
+                                    True, body))
+                if stop:
+                    break
+            if stop or not d.get("hasNext") or not d.get("startTime") or d["startTime"] == cursor:
+                break
+            cursor = d["startTime"]
+
+    # 2) 精选核心栏目
+    cursor = None
+    for _ in range(int(src.get("pages", 10))):
+        payload = {"channelId": int(src.get("channel_id", 143064)), "pageSize": 20, "pageNum": 1}
+        if cursor:
+            payload["startTime"] = cursor
+        resp = SESSION.post(api, json=payload, headers=headers, timeout=TIMEOUT)
+        resp.raise_for_status()
+        d = resp.json().get("data") or {}
+        rows = d.get("list") or []
+        cursor = d.get("startTime")
+        if not rows:
+            break
+        stop = False
+        for row in rows:
+            stamp_raw = (row.get("publishTime") or "").strip()
+            try:
+                pub = datetime.strptime(stamp_raw[:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=tz_cn)
+            except (ValueError, TypeError):
+                pub = None
+            if pub and pub < cutoff:
+                stop = True
+                break
+            cid = str(row.get("contId") or "")
+            ni = row.get("nodeInfo") if isinstance(row.get("nodeInfo"), dict) else {}
+            sub = clean_text(ni.get("name"))
+            if allowed and sub not in allowed:
+                continue
+            if not cid or cid in seen:
+                continue
+            title = clean_text(row.get("name"))
+            if len(title) < 4:
+                continue
+            seen.add(cid)
+            if row.get("link"):
+                link, internal = row["link"], False
+            else:
+                link, internal = "https://m.thepaper.cn/newsDetail_forward_%s" % cid, True
+            author = clean_text(row.get("trackAuthor"))
+            meta = " · ".join(x for x in [sub or "精选", author, stamp_raw[:16]] if x)
+            stamp = stamp_raw
+            if stamp and "+" not in stamp and stamp[-1] != "Z":
+                stamp += "+08:00"
+            records.append((cid, title, link, meta, clean_text(row.get("summary")),
+                            stamp, internal, ""))
+        if stop or not d.get("hasNext"):
+            break
+
+    bodies = [r[7] for r in records]
+    with ThreadPoolExecutor(max_workers=8) as pool_ex:
+        futs = {}
+        for i, rec in enumerate(records):
+            if bodies[i]:
+                continue
+            if rec[6]:
+                futs[pool_ex.submit(fetch_thepaper_body, rec[0])] = i
+            else:
+                futs[pool_ex.submit(fetch_external_body, rec[2])] = i
+        for fut, i in futs.items():
+            try:
+                bodies[i] = fut.result()
+            except Exception:
+                pass
+
+    out = []
+    for rec, body in zip(records, bodies):
+        _cid, title, link, meta, summary, stamp, internal, _raw = rec
+        parts = ["<p>%s</p>" % html_lib.escape(meta)]
+        if body:
+            if internal:
+                parts.append(body)
+            else:
+                for para in re.split(r"\n+|(?<=[。！？])\s{2,}", body):
+                    para = para.strip()
+                    if para:
+                        parts.append("<p>%s</p>" % html_lib.escape(para))
+        elif summary:
+            parts.append("<p>%s</p>" % html_lib.escape(summary))
+        else:
+            parts.append("<p>（原文为外部链接，正文请点“在浏览器中打开”查看）</p>")
+        out.append(build_item(src, title, link, "".join(parts), parse_dt(stamp)))
+    if not out:
+        raise RuntimeError("澎湃要闻+精选核心栏目均未抓到内容，本次跳过以保护已有条目")
+    return out
+
+
 FETCHERS = {
     "rss": fetch_rss,
     "scrape": fetch_scrape,
@@ -817,6 +966,7 @@ FETCHERS = {
     "xhwz": fetch_xhwz,
     "ld246": fetch_ld246,
     "thepaper": fetch_thepaper,
+    "thepaper_core": fetch_thepaper_core,
 }
 
 
