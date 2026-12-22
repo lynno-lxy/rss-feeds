@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 03:13:03 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 04:25:30 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>自动同步失败次数过多，请尝试手动触发同步，如果还有问题请反馈 自动同步将在 11:18:11 重试，也可以手动同步 v3.9.0</title>
