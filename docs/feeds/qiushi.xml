@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/qiushi.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 00:25:23 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:32:05 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/qiushi.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>本期导读</title>
@@ -174,30 +174,6 @@
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <source url="https://www.qstheory.cn/20261215/aecca4b6cf43475689429a3ad623964f/c.html">《求是》杂志</source>
 <description><![CDATA[<p>《求是》2026年第24期 · 2026-12-15</p>]]></description>
-</item>
-<item>
-<title>本期导读</title>
-<link>https://www.qstheory.cn/20261129/8acdc189a0724037b36837948af7f51d/c.html</link>
-<guid isPermaLink="false">a54d1fca024a4fddaedd7e7f73f25afc16d67ce2</guid>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<source url="https://www.qstheory.cn/20261129/8acdc189a0724037b36837948af7f51d/c.html">《求是》杂志</source>
-<description><![CDATA[<p>《求是》2026年第23期 · 2026-11-29</p>]]></description>
-</item>
-<item>
-<title>使互联网成为思想引领、道德培育、文化传承的重要阵地</title>
-<link>https://www.qstheory.cn/20261129/0d1d62b163854c30a83130ce6cb6bb6e/c.html</link>
-<guid isPermaLink="false">680bad0078db49cd752e2c2ffb86aad850caf7cd</guid>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<source url="https://www.qstheory.cn/20261129/0d1d62b163854c30a83130ce6cb6bb6e/c.html">《求是》杂志</source>
-<description><![CDATA[<p>《求是》2026年第23期 · 2026-11-29</p>]]></description>
-</item>
-<item>
-<title>持续营造风清气正的网络生态</title>
-<link>https://www.qstheory.cn/20261129/ee80ca920a344131bba3d703e838f33d/c.html</link>
-<guid isPermaLink="false">dd6655a9572d800eaf08e56a2f56324afce56b27</guid>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<source url="https://www.qstheory.cn/20261129/ee80ca920a344131bba3d703e838f33d/c.html">《求是》杂志</source>
-<description><![CDATA[<p>《求是》2026年第23期 · 2026-11-29</p>]]></description>
 </item>
 </channel>
 </rss>
