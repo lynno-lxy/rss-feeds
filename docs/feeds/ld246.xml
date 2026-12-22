@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 10:25:51 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:06:09 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>链接面板：查询与视图正交</title>
@@ -39,27 +39,68 @@
 <pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934575508">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934575508">
-<p>思源笔记插件：整篇文档合并到另一文档、标题/列表项拆分为新文档、文档引用并回当前文档，删除时可在原生确认框里选择把引用转为纯文本、清理独占附件——<strong>块 ID 全程不变，引用自动跟随，操作可完整撤销</strong>。</p>
+<p>拆并文档最常见的坑是「块 ID 变了，引用全断」。这个插件把合并、拆分、并回三个动作都建立在「块 ID 不变」这个前提上，并且整套操作可一键撤销。</p>
 <h2 id="设计理念">设计理念</h2>
-<p>拆并文档最常见的坑是「块 ID 变了，引用全断」。所以这里所有操作都以块 ID 为不变量：内容搬移保留 ID，指向原来的引用自动改写指向新位置，子文档跟着搬家，原文档进回收站，整套操作还能一键撤销。</p>
+<ul>
+<li><strong>块 ID 是不变量</strong>：内容搬移一律保留原 ID，于是指向它的引用、块标、闪卡、书签都不会失效</li>
+<li><strong>引用要跟着内容走</strong>：文档合并后，指向源文档的引用自动改指向目标文档；并回后，改指向承接内容的那个块</li>
+<li><strong>不做块级搬家</strong>：合并粒度是<strong>整篇文档</strong>（思源的块级移动已经够用），所以「合并」只出现在<strong>文档根块</strong>的块标菜单里，避免被误解成「合并这个块」</li>
+<li><strong>可撤销</strong>：每一步都留了撤销记录，命令面板 →「撤销上次操作」即可回滚</li>
+</ul>
 <h2 id="用法">用法</h2>
+<h3 id="合并到其他文档-">合并到其他文档…</h3>
+<p>入口：文档树右键 / 文档标题的块标菜单 / 面包屑「文档」按钮 / 命令面板。</p>
 <ul>
 <li>当前文档的顶层块按<strong>原 ID</strong> 移入目标文档，并在末尾插入源文档标题</li>
-<li><strong>子文档随迁</strong>：源文档的子文档（含孙文档）整体转为<strong>目标文档的子文档</strong>，ID 不变、引用不断</li>
+<li><strong>子文档随迁</strong>：源文档的子文档（含孙文档）整体转为目标文档的子文档，ID 不变</li>
 <li>指向源文档的引用改写为指向<strong>目标文档</strong></li>
 <li>源文档移入回收站（可恢复）</li>
-<li><strong>可一键撤销</strong>：命令面板 →「撤销上次操作」，块回到原文档、引用改回、子文档归位、原文档回到原位置</li>
-<li>标题或列表项及其内容转为新文档（作为当前文档的子文档），内核复用原块 ID 作为新文档 ID</li>
-<li>原位置留下<strong>同级别</strong>的块引用，列表项会保持原有的有序 / 任务 / 无序类型</li>
-<li>列表项里 → 整行<strong>加粗</strong>（不转标题），内容紧随其后，仍在同一个列表项里</li>
 </ul>
-<h2 id="安装">安装</h2>
+<h3 id="拆分为新文档">拆分为新文档</h3>
+<p>入口：标题 / 列表项的块标菜单。</p>
+<ul>
+<li>标题或列表项及其内容转为新文档（作为当前文档的子文档），内核复用原块 ID 作为新文档 ID</li>
+<li>原位置留下<strong>同级别</strong>的块引用；列表项会保持原有的有序 / 任务 / 无序类型</li>
+</ul>
+<h3 id="并回当前文档">并回当前文档</h3>
+<p>入口：内联<strong>文档引用</strong>的右键菜单（只在引用独占一行时出现，避免吞掉同行文字）。</p>
+<ul>
+<li>原文档顶层块按<strong>原 ID</strong> 搬回引用所在位置，落点按引用所在行决定：
+<ul>
+<li>在列表项里 → 整行加粗，内容紧随其后，仍在同一列表项中</li>
+<li>在标题里 → 保持原标题层级，内容放到该标题之后</li>
+<li>在正文行 → 这一行转成一级标题（保留块 ID），内容放到标题之后</li>
+</ul>
+</li>
+<li>原位置的引用变回纯文字；其他位置指向原文档的引用改为指向该列表项 / 标题</li>
+<li>原文档的子文档转为当前文档的子文档，原文档移入回收站（可恢复）</li>
+</ul>
+<h3 id="目标文档选择器">目标文档选择器</h3>
+<ul>
+<li>打开即列出<strong>最近文档</strong>（内核 <code>getRecentDocs</code>，自动排除源文档及其子文档）</li>
+<li>输入关键词实时搜索；支持<strong>粘贴文档 ID 或思源块链接</strong>精准定位；粘的是块 ID 会明确提示</li>
+<li>单击选中后点「确定」、<strong>双击直接合并</strong>、输入后回车合并第一个结果</li>
+<li>移动端复用思源原生底部 sheet</li>
+</ul>
+<h2 id="配置">配置</h2>
+<p><strong>无需配置项</strong>。插件按需在操作时询问目标与选项；之前的选项会记住（例如跨版本升级后自动补全新的默认值，不会覆盖你已改过的设置）。</p>
+<h2 id="已知限制">已知限制</h2>
+<ul>
+<li>合并是整篇粒度；只想要「把这一段挪过去」请用思源自带的块拖动 / <code>Alt+拖动</code></li>
+<li>撤销只保留「上一次」操作</li>
+</ul>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，现在集市里还搜不到。可以先用本帖末尾的安装包：</p>
 <ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-merge-split</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+<li>下载附件（<code>.zip</code>）；</li>
+<li>解压到工作区 <code>data/plugins/siyuan-plugin-merge-split/</code>；</li>
+<li>重启思源，插件出现在「设置 → 集市 → 插件」并自动启用。</li>
 </ol>
+</blockquote>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-merge-split" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-merge-split</a></p>
-<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p>问题与需求欢迎提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/siyuan-plugin-merge-split-C7qMhst.zip">siyuan-plugin-merge-split.zip</a></p>
 </article>]]></description>
 </item>
 <item>
@@ -97,25 +138,51 @@
 <pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934561859">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934561859">
-<p>在思源笔记的<strong>块标菜单</strong>里把块（含子块，文档块即整篇）作为一条短动态发布到<strong>微博</strong>和<strong>即刻</strong>。</p>
+<p>在思源里写完一段，想发到微博或即刻时，最大的摩擦是「再复制一遍、再手工排版一遍」。这个插件把入口放在块标菜单里：就地采集 → 排版 → 上传图片 → 发布。</p>
 <h2 id="设计理念">设计理念</h2>
-<p>在思源里写完一段，想发到社交平台时最大的摩擦是「再复制一遍、再手工排版一遍」。插件在块标菜单里就地完成采集 → 排版 → 上传图片 → 发布，并把每个平台的限制（字数、图片数、话题语法）做进渲染层，而不是让你自己数着字数裁。</p>
-<h2 id="用法">用法</h2>
 <ul>
-<li>块标菜单 →「发布动态…」，文档标题图标菜单 →「发布整篇…」</li>
-<li>标题块自动展开成整节（标题本身 + 到下一个同级/更高级标题之前的所有块）</li>
-<li>多选块自动去重，父块被选中时子块不重复计入</li>
-<li>文档渲染结果转成适合社交平台的纯文本：表格/公式/代码块/嵌入内容按平台能力降级，并给出简化统计</li>
-<li>图片自动上传（微博图床 / 即刻七牛直传）</li>
-<li>发送前可在面板里改文案、开关「双链转标签」、删图</li>
+<li><strong>平台差异进渲染层</strong>：微博单条 2000 字、最多 9 图、话题是 <code>#话题#</code>；即刻 2000 字、不能同时带图和链接、话题是 <code>#话题</code>。这些限制由渲染器处理并给你「被裁剪」的提示，而不是让你自己数字数</li>
+<li><strong>标题块即整节</strong>：分享标题块时自动展开成「这一节」——标题本身 + 到下一个同级/更高级标题之前的全部块（按内核 <code>parent_id</code>/<code>getChildBlocks</code> 判断，不依赖 DOM 兄弟节点）</li>
+<li><strong>登录态随思源同步</strong>：桌面端用独立会话分区的隐藏 webview 登录，凭据导出到插件配置；移动端、浏览器端（含 Docker）没有 Electron 会话，改用同步过来的凭据经内核转发发帖，不需要重复登录</li>
+<li><strong>发送前可见可改</strong>：所有内容先渲染进面板，改完再发</li>
 </ul>
-<h2 id="安装">安装</h2>
+<h2 id="用法">用法</h2>
 <ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-block-share</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+<li><strong>块标菜单 → 发布动态…</strong>：分享当前块及其子块（多选也行，父块选中时子块自动去重）</li>
+<li><strong>文档标题图标菜单 → 发布整篇…</strong>：分享整篇文档（文档标题作为第一行标题带出去）</li>
+<li>面板里可以：切换平台（微博 / 即刻）、改文案、开关「双链转话题标签」、删除不想发的图片</li>
+<li>点发布，图片自动上传（微博图床 / 即刻七牛直传），完成后面板给出跳转链接</li>
 </ol>
+<h2 id="配置-设置---插件---块发布-">配置（设置 → 插件 → 块发布）</h2>
+<p>插件<strong>没有复杂选项</strong>，设置页只负责登录态：</p>
+<ul>
+<li><strong>微博</strong>：登录 / 重新登录、显示当前登录状态、清除登录态</li>
+<li><strong>即刻</strong>：同上（App 扫码登录）</li>
+<li><strong>同步凭据</strong>：登录后自动导出到插件配置，随思源同步到其他设备；移动端据此直接发帖</li>
+<li>登录失效时，面板会自动弹出登录并提示重试，不需要手动去设置页折腾</li>
+</ul>
+<blockquote>
+<p>凭据只存在你自己的插件配置里（<code>data/storage/petal/siyuan-plugin-block-share/</code>），不会上传到任何第三方服务；桌面端登录用的是独立会话分区，不影响你日常浏览器里的账号。</p>
+</blockquote>
+<h2 id="已知限制">已知限制</h2>
+<ul>
+<li>微博图文合计最多 9 张图；即刻不能「图 + 链接」同时出现，当前只发纯文字或纯图文</li>
+<li>渲染是「尽量保留结构」：表格会转成文本行、公式按文本输出，复杂排版无法 1:1 还原</li>
+<li>登录、上传图片依赖各平台网页接口，平台改版时可能需要更新插件</li>
+</ul>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，现在集市里还搜不到。可以先用本帖末尾的安装包：</p>
+<ol>
+<li>下载附件（<code>.zip</code>）；</li>
+<li>解压到工作区 <code>data/plugins/siyuan-plugin-block-share/</code>；</li>
+<li>重启思源，插件出现在「设置 → 集市 → 插件」并自动启用。</li>
+</ol>
+</blockquote>
+<p>桌面端体验最完整（有 webview 登录）；移动端 / 浏览器端依靠同步过来的登录态发帖。</p>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-block-share" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-block-share</a></p>
-<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p>问题与需求欢迎提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/siyuan-plugin-block-share-UEaymYS.zip">siyuan-plugin-block-share.zip</a></p>
 </article>]]></description>
 </item>
 <item>
@@ -125,20 +192,83 @@
 <pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934555060">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934555060">
-<p>块级沉浸式翻译：译文紧跟在原文块下方，与原文同排版、仅颜色更淡。</p>
+<p>一个顶栏按钮，把当前文档（或选中块）译成目标语言，译文以独立块呈现——原文一个字不动，随时可以撤掉。</p>
 <h2 id="设计理念">设计理念</h2>
-<p>翻译应该「读到哪译到哪」，而不是把整篇内容丢给外部服务。插件调用你在思源「设置 → AI」里已经配好的引擎，原文一个字不动，译文以独立块呈现、随时可撤；免费引擎作为兜底，不需要额外申请任何第三方翻译密钥。</p>
+<ul>
+<li><strong>读到哪译到哪</strong>：不把整篇内容丢给外部服务去「生成新文档」，译文直接挂在原文块旁边，对照阅读</li>
+<li><strong>用你已有的 AI</strong>：优先调用思源「设置 → AI」里配好的引擎，不额外申请第三方密钥；免费引擎（MyMemory 等）作为兜底</li>
+<li><strong>可逆</strong>：译文是独立节点，一键「清除译文」即可恢复原状；「保存译文到正文」才把译文并入原文尾部</li>
+</ul>
 <h2 id="用法">用法</h2>
-<p><strong>顶栏按钮</strong>（移动端在「更多 → 扩展」）点击弹出菜单<br/>
-<strong>块标菜单</strong>：右键块标 → 「翻译此块」，只翻译选中的块。<br/>
-<strong>命令面板</strong>：翻译当前文档、清除译文。</p>
-<h2 id="安装">安装</h2>
-<ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-ai-translate</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
-</ol>
+<p>顶栏按钮（移动端在「更多 → 扩展」）点击弹出菜单：</p>
+<table>
+<thead>
+<tr>
+<th>菜单项</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>翻译当前文档</td>
+<td>翻译整篇（或仅选中块，取决于设置）</td>
+</tr>
+<tr>
+<td>停止翻译</td>
+<td>中止进行中的请求</td>
+</tr>
+<tr>
+<td>保存译文到正文</td>
+<td>把译文写入原文块末尾</td>
+</tr>
+<tr>
+<td>清除译文</td>
+<td>移除当前文档所有译文节点</td>
+</tr>
+<tr>
+<td>翻译引擎</td>
+<td>思源 AI / MyMemory / 微软翻译 / 百度翻译</td>
+</tr>
+<tr>
+<td>翻译模式</td>
+<td>普通（逐块）/ 专家（整篇，仅思源 AI）</td>
+</tr>
+<tr>
+<td>目标语言</td>
+<td>16 种语言</td>
+</tr>
+<tr>
+<td>设置…</td>
+<td>打开插件设置</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>普通模式</strong>：逐块翻译，进度可控、中断成本低，适合长文档</li>
+<li><strong>专家模式</strong>：整篇交给 AI 一次处理，上下文更完整（需要支持长上下文的引擎）</li>
+<li>翻译过程中可以点「停止翻译」，不会留下半截译文</li>
+</ul>
+<h2 id="配置-顶栏菜单---设置--">配置（顶栏菜单 → 设置…）</h2>
+<ul>
+<li><strong>默认翻译引擎</strong>、<strong>默认目标语言</strong>、<strong>默认模式</strong>（普通 / 专家）</li>
+<li><strong>仅翻译选中块</strong>：默认关闭（即总是翻译整篇）</li>
+<li><strong>提示词</strong>：普通模式提示词、专家模式提示词，已填好内置版本，可直接改；改坏了可一键「恢复内置提示词」
+<ul>
+<li>占位符：<code>{{to}}</code> 目标语言、<code>{{text}}</code> 原文；没写 <code>{{text}}</code> 会自动补在末尾</li>
+</ul>
+</li>
+<li><strong>百度翻译</strong>：APPID 与密钥（用百度引擎时必填）</li>
+<li><strong>并发数</strong>、<strong>普通模式超时</strong>、<strong>专家模式超时</strong>：网络差或文档特别长时调大</li>
+</ul>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，在集市里还搜不到。装本地包很简单：<strong>设置 → 集市 → 插件 → 点右上角的上传按钮（↑）</strong>，选中本帖末尾的安装包即可安装。</p>
+<p>也可以手动解压到工作区 <code>data/plugins/siyuan-ai-translate/</code> 后重启思源。</p>
+</blockquote>
+<p>用思源 AI 引擎前，请先在「设置 → AI」里配置好服务商与密钥；免费引擎不需要任何密钥。</p>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-ai-translate" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-ai-translate</a></p>
-<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p>问题与需求欢迎提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/siyuan-ai-translate-t79fJTf.zip">siyuan-ai-translate.zip</a></p>
 </article>]]></description>
 </item>
 <item>
@@ -148,27 +278,60 @@
 <pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934548317">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934548317">
-<p>在思源侧栏中阅读 RSS / Atom 订阅，并把文章一键保存为笔记文档的思源前端插件。</p>
+<p>把 RSS 当成「素材入口」，而不是第二个阅读器：订阅、读正文、翻译、稍后读都在面板里完成，一键落成思源文档才是终点。</p>
 <h2 id="设计理念">设计理念</h2>
-<p>它不打算做第二个阅读器，而是把 RSS 当成「素材入口」：订阅、正文、翻译、稍后读都在面板里完成，一键落成思源文档才是终点。存储上按订阅源拆文件、按条数分片，让多端同步的冲突粒度降到「单个源、单篇正文」，而不是整表互相覆盖。</p>
-<h2 id="用法">用法</h2>
 <ul>
-<li>左侧竖栏注册 <code>九木阅读</code> 面板，仿原生文档树样式</li>
-<li>根层是筛选（所有 / 收藏）与「文件夹 → 订阅源」两级树</li>
-<li>点击任一节点，在同一面板内切换到文章列表视图</li>
-<li>文章列表支持「全部 / 未读 / 已读」三态筛选、搜索（标题 / 来源 / 正文）与日期分组</li>
-<li>点击文章：抓取正文 → 转成 Markdown → 在指定笔记本下新建文档 → 在编辑区打开</li>
-<li>文件夹 / 订阅源的添加、重命名、删除、移动，全部在面板内完成</li>
-<li>订阅源多选：长按订阅源或从「更多」菜单进入，可批量标记已读/未读、批量收藏、批量移动、批量删除</li>
-<li>文章多选：长按文章进入，可批量标记已读/未读、批量收藏、批量删除</li>
+<li><strong>落地优先</strong>：预览只是中间态，真正的产物是「带模板的思源文档」，并自动打开、自动进目标笔记本</li>
+<li><strong>同步友好</strong>：配置按订阅源拆文件（<code>feed_&lt;id&gt;.json</code>）、文章按 100 条分片（<code>items_&lt;id&gt;_c0001.json</code>）、正文分片只保留最近两组。思源同步是文件粒度的 last-writer-wins，拆分后冲突粒度降到「单个源、单篇正文」，不再多端互相覆盖整个订阅表</li>
+<li><strong>只做该做的事</strong>：清洗 HTML 用自带的 readability 脚本，渲染交给思源，不在插件里重造编辑器</li>
 </ul>
-<h2 id="安装">安装</h2>
-<ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>rss-reader</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
-</ol>
+<h2 id="用法">用法</h2>
+<p><strong>订阅源</strong></p>
+<ul>
+<li>左侧是订阅源树：支持文件夹分组、排序（名称 / 未读数 / 最近更新）、只看有未读</li>
+<li>右键订阅源可刷新、编辑、移入文件夹、删除；内置「收藏」「稍后读」两个视图，也能把当前筛选存成自定义视图</li>
+</ul>
+<p><strong>读文章</strong></p>
+<ul>
+<li>点标题打开预览：正文已清洗（去广告、去脚本），支持视频嵌入</li>
+<li>预览页可配置「点击左右区域翻页」「键盘 ↑↓ 翻页 / ←→ 上一篇下一篇」</li>
+<li>一键收藏、标记已读、加入稍后读；未读数会同步到视图与文件夹</li>
+</ul>
+<p><strong>存成文档</strong></p>
+<ul>
+<li>点保存按模板生成文档写入目标笔记本，默认模板：</li>
+</ul>
+<pre><code class="language-text">&gt; {{ feed }}
+&gt; {{ date }}
+&gt; {{ link }}
+
+{{ content }}
+</code></pre>
+<ul>
+<li>变量支持 <code>{{ title }}</code> <code>{{ feed }}</code> <code>{{ date }}</code> <code>{{ link }}</code> <code>{{ content }}</code> 等；「保存后自动打开」可关</li>
+</ul>
+<p><strong>从滴答清单导入链接</strong>（可选，默认关闭）</p>
+<ul>
+<li>配置后菜单出现「从滴答导入链接」，把清单里的链接批量变成订阅源</li>
+</ul>
+<h2 id="配置-设置---插件---RSS-">配置（设置 → 插件 → RSS）</h2>
+<ul>
+<li><strong>目标笔记本</strong>：保存文章用的笔记本，<strong>必填</strong>，否则无法保存</li>
+<li><strong>父文档</strong>：可填文档名称或文档 ID；留空则使用默认 <code>RSS</code>，不存在时自动创建</li>
+<li><strong>保存后自动打开文档</strong>、「打开面板时自动刷新」</li>
+<li><strong>自动拉取间隔</strong>（分钟）：启动检查、后台巡检、打开面板都按它节流</li>
+<li><strong>文章头部模板</strong>：即上面的模板，支持变量与过滤器</li>
+<li><strong>第三方集成 → 滴答</strong>：填 accessToken 与「读取的清单」（名称或 ID，逗号分隔多个）；留空则在导入时弹窗选择；「启动时自动拉取」可关</li>
+</ul>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，在集市里还搜不到。装本地包很简单：<strong>设置 → 集市 → 插件 → 点右上角的上传按钮（↑）</strong>，选中本帖末尾的安装包即可安装。</p>
+<p>也可以手动解压到工作区 <code>data/plugins/rss-reader/</code> 后重启思源。</p>
+</blockquote>
+<p>审核通过后可在「集市 → 插件」直接搜 <code>rss-reader</code> 安装。</p>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Frss-reader" rel="nofollow ugc" target="_blank">https://github.com/enneaa/rss-reader</a></p>
-<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p>问题与需求欢迎提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/rss-reader-h1Q5j4d.zip">rss-reader.zip</a></p>
 </article>]]></description>
 </item>
 <item>
@@ -178,23 +341,33 @@
 <pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934541400">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934541400">
-<p>在侧栏中显示移动端「更多」页面，并提供一条打开该侧栏的命令。</p>
+<p>移动端的「更多」是一个全屏页面：进去选个文档树、再退出来，在横屏或平板上很打断思路。这个插件把「更多」的整页内容搬进右侧侧栏的一个页签里。</p>
 <h2 id="设计理念">设计理念</h2>
-<p>移动端「更多」是全屏页面，横屏、平板上频繁进出很打断。插件把这个页面原样搬进侧栏，只做容器、不复制内容：内核以后改了这个页面，插件不需要跟着改，也不会出现两份不一致的实现。</p>
+<p>只做容器、不复制内容。移动端渲染时<strong>克隆</strong>运行中的 <code>#menu .mobile-main-menu__groups</code>，点击时把事件转发给原始菜单条目，动作由思源原有逻辑执行；因此内核以后改了这个页面，插件不需要跟着改，也不会出现两份不一致的实现。桌面端则按当前布局里真实存在的停靠项动态生成「快速切换」列表。全程只读前端 DOM，不调用任何写入接口，不改笔记、笔记本、属性或配置。</p>
 <h2 id="用法">用法</h2>
 <ol>
-<li>安装并启用插件（要求思源 3.9.0 及以上）。</li>
-<li>移动端：打开右侧侧栏，点击顶部页签栏中的原子图标。</li>
-<li>桌面端：在右侧停靠栏中点击原子图标，或在命令面板中执行「更多侧栏: 打开「更多」侧栏」。</li>
-<li>Docker 部署：在浏览器打开思源的 Web 界面即可使用（前端为 browser-desktop / browser-mobile，行为与桌面浏览器一致）；在容器内安装插件后，同样在右侧停靠栏点击原子图标或执行上述命令。</li>
+<li>安装并启用（要求思源 <strong>3.9.0</strong> 及以上）</li>
+<li><strong>移动端</strong>：打开右侧侧栏 → 点页签栏里的<strong>原子图标</strong>（<code>iconAtom</code>）；面板即「更多」页面本身（导航、创建、数据管理、扩展、设置与帮助，含其他插件注册的入口）</li>
+<li><strong>桌面端</strong>：在右侧停靠栏点原子图标，或在命令面板执行「打开更多侧栏」；面板显示「快速切换」列表——文档树、搜索、大纲、书签、标签、反向链接、收集箱、关系图，按你当前布局里实际存在的停靠项生成，点即切换</li>
+<li>移动端点面板条目：文档/大纲/书签/标签/反链/收集箱在侧栏内直接切换页签，搜索、最近文档、智能体等弹出对应面板，<strong>侧栏不会提前收起</strong></li>
+<li>分组标题右侧的折叠按钮可在面板内单独展开/收起；每次打开或切回该页签都会重新同步内容</li>
 </ol>
-<h2 id="安装">安装</h2>
-<ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>mobile-more-sidebar</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
-</ol>
+<h2 id="配置">配置</h2>
+<p><strong>无需配置项</strong>。唯一可调的是快捷键：命令「打开更多侧栏」可在 <strong>设置 → 快捷键</strong> 里自行绑定。</p>
+<h2 id="限制">限制</h2>
+<ul>
+<li>移动端面板依赖 3.9.0 移动端的 <code>#menu</code> DOM 结构；若未来版本改结构，面板会提示不可用而不是崩溃</li>
+<li>桌面端列表随你布局变化，不是固定清单</li>
+</ul>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，在集市里还搜不到。装本地包很简单：<strong>设置 → 集市 → 插件 → 点右上角的上传按钮（↑）</strong>，选中本帖末尾的安装包即可安装。</p>
+<p>也可以手动解压到工作区 <code>data/plugins/mobile-more-sidebar/</code> 后重启思源。</p>
+</blockquote>
+<p>支持移动端、移动浏览器、桌面端与桌面浏览器（含 Docker 部署的 Web 界面）。</p>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fmobile-more-sidebar" rel="nofollow ugc" target="_blank">https://github.com/enneaa/mobile-more-sidebar</a></p>
-<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p>有问题欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/mobile-more-sidebar-O01ZWnw.zip">mobile-more-sidebar.zip</a></p>
 </article>]]></description>
 </item>
 <item>
@@ -204,25 +377,33 @@
 <pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934533656">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934533656">
-<p>在思源移动端恢复桌面端的一行式面包屑路径条。</p>
+<p>思源移动端为了省空间砍掉了桌面端那行面包屑，于是长文档里「我现在在哪一层」就只能靠记忆。这个插件把那一行路径条补回来，并且在交互上尽量和桌面端、和内核原生行为对齐。</p>
 <h2 id="设计理念">设计理念</h2>
-<p>移动端为了省空间砍掉了面包屑，但在长文档里「我现在在哪一层」往往比省出那一行更重要。插件不接管内核渲染，只按内核同一套规则重建一行路径，并复用原生的菜单、键盘与聚焦行为——避免出现「看着一样、用起来不一样」的割裂感。</p>
+<p>不接管内核渲染，只按内核同一套规则重建一行路径；点击、展开下级菜单、键盘操作都尽量复用原生行为，避免出现「看着一样、用起来不一样」的割裂感。性能上也克制：只在 <code>#editor</code> 的直接子节点上挂 <code>childList</code> 观察、配合 <code>selectionchange</code>（带防抖）和 1 秒轻量轮询，不用全局 <code>MutationObserver</code> 监听整棵文档树。</p>
 <h2 id="用法">用法</h2>
 <ul>
-<li>顶部一行显示当前块的路径；全局面包屑关闭时首项只显示文档图标（与桌面端一致）</li>
-<li>长路径自动逐项省略并横向滚动定位到当前项</li>
-<li>点击路径项：调用插件 API <code>openMobileFileById</code> 直接聚焦/缩放到目标块；笔记本/父文档项交给内核自身的点击处理</li>
-<li>点击箭头：展开该项的下级块/文档菜单</li>
-<li>全局面包屑的笔记本项/父文档箭头：展开子文档列表（分页 + 懒加载），父文档名称点击直接打开该文档</li>
-<li>路径条就绪后隐藏移动端原有的「面包屑」按钮与「退出聚焦」按钮</li>
+<li>顶部一行显示当前块的路径；<strong>全局面包屑关闭时，首项只显示文档图标</strong>（与桌面端一致）</li>
+<li>长路径自动逐项省略，并横向滚动定位到当前项；重建 DOM 时保留 <code>scrollLeft</code>，只有末项真的超出才按最小距离滚动</li>
+<li><strong>点击路径项</strong>：聚焦并滚动到该块（与内核 <code>zoomOut</code> 一致：只聚焦不再重新加载文档，减少闪烁）</li>
+<li><strong>点击箭头</strong>：展开该项的下级块 / 文档菜单</li>
+<li><strong>全局面包屑</strong>的笔记本项、父文档箭头：展开子文档列表（首页 64 条 +「加载更多」、子菜单懒加载、当前项高亮与内核一致），点父文档名称直接打开该文档</li>
+<li><strong>键盘</strong>：<code>←</code> / <code>→</code> 在路径项间移动（roving tabindex），<code>↓</code> / <code>Enter</code> 展开当前项的下级菜单，<code>Esc</code> 回到正文焦点</li>
+<li>路径条就绪后会隐藏移动端原有的「面包屑」按钮与「退出聚焦」按钮（点路径末项/文档根节点即可退出聚焦）</li>
 </ul>
-<h2 id="安装">安装</h2>
-<ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>mobile-breadcrumb-bar</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
-</ol>
+<h2 id="配置-设置---插件---移动端桌面风格面包屑-">配置（设置 → 插件 → 移动端桌面风格面包屑）</h2>
+<ul>
+<li><strong>显示面包屑图标</strong>：路径项是否显示文档/块图标，默认开启</li>
+<li><strong>全局面包屑</strong>：是否显示「笔记本 / 父文档」这一层。这两项都由插件设置直接控制，不再读取思源自身的设置，避免两边打架</li>
+</ul>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，在集市里还搜不到。装本地包很简单：<strong>设置 → 集市 → 插件 → 点右上角的上传按钮（↑）</strong>，选中本帖末尾的安装包即可安装。</p>
+<p>也可以手动解压到工作区 <code>data/plugins/mobile-breadcrumb-bar/</code> 后重启思源。</p>
+</blockquote>
+<p>主要面向移动端（含移动浏览器），桌面端不受影响。</p>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fmobile-breadcrumb-bar" rel="nofollow ugc" target="_blank">https://github.com/enneaa/mobile-breadcrumb-bar</a></p>
-<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p>发现问题欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/mobile-breadcrumb-bar-TXYveVA.zip">mobile-breadcrumb-bar.zip</a></p>
 </article>]]></description>
 </item>
 <item>
@@ -232,24 +413,45 @@
 <pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934526848">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934526848">
-<p>用「文档第一个块里的双链」当父级，在左侧栏生成一棵虚拟目录树。一个文档可以写多个双链，于是同时挂在多个父级下（多父级），文件本身不必移动。</p>
-<p>子文档有两种来源，<strong>同等对待</strong>：文档第一个块里的双链引用，以及文档树里的目录子文档（按 <code>hpath</code> 层级）。展开任意节点时两者合并显示、统一排序、去重；引用以双链为准，目录关系只读不写入。</p>
+<p>用「文档第一个块里的双链」当父级，在左侧栏长出一棵虚拟目录树。同一个文档可以写多个双链，于是同时挂在多个父级下（多父级），而文件本身不用移动。</p>
 <h2 id="设计理念">设计理念</h2>
-<p>思源的文档树是「按文件长出来的」，但很多人的知识其实是「按引用长出来的」——真正需要看的是「这篇文档被我置顶了吗」「它下面挂着哪些文档」。这个面板不新建任何数据结构，只读既有信息（置顶标记、每篇文档首块里的双链、以及你写的规则），把已有关系投影成一个动态视图，所以不需要维护第二份目录，也不会和文档树打架。</p>
+<p>思源的文档树是「按文件长出来的」，但很多人的知识其实是「按引用长出来的」。插件不新建任何数据结构，只读既有信息——文档第一个块里的双链、文档树里的 <code>hpath</code> 层级、以及你的设置——把已有关系投影成一个动态视图，所以不需要维护第二份目录，也不会和原生文件树打架。</p>
+<h2 id="关系约定-第一个块里的双链就是父级">关系约定：第一个块里的双链就是父级</h2>
+<pre><code>up: ((20240622000000-akfkkmm '纯文本笔记方案'))
+</code></pre>
+<ul>
+<li>只看<strong>第一个块</strong>，块内<strong>所有</strong>双链都算父级（写在 <code>type</code> / <code>theme</code> 之类地方的双链也会成为上层节点）</li>
+<li>写几行就是几个父级；父文档不需要额外声明子级</li>
+<li>子文档有两种来源、<strong>同等对待</strong>：第一个块里的双链引用 + 文档树里的目录子文档；展开时两者合并、统一排序、去重（引用以双链为准，目录关系只读不写入）</li>
+</ul>
 <h2 id="用法">用法</h2>
 <ol>
-<li>启用插件后，左侧栏底部出现「抽象目录」面板（在原生文件树下方，可拖动分隔条）。</li>
-<li>点三角展开/收起，点标题打开文档；顶部可搜索、刷新、全部折叠。</li>
-<li>右键节点：打开、在此新建子文档、复制 ID、刷新。</li>
-<li>把节点拖到另一个节点上：把它在该父级下的归属改为目标节点（会改写被拖文档第一个块里的那条双链，写前有确认）。</li>
+<li>启用后左侧栏底部出现「抽象目录」面板（在原生文件树下方，可拖动分隔条调整高度）</li>
+<li>点三角展开/收起，点标题打开文档；顶栏有搜索、排序、聚焦当前文档、刷新、新建、更多</li>
+<li><strong>右键节点</strong>：打开、在此新建子文档、复制 ID、刷新；空白处右键可新建根文档</li>
+<li><strong>拖动节点</strong>到另一个节点上：把它的归属改成目标节点——实际是改写被拖文档第一个块里的那条双链，写前有确认</li>
+<li>触控端（<code>isMobile</code>）行内 <code>⋯</code> 常显，按钮与行高按移动端放大</li>
 </ol>
-<h2 id="安装">安装</h2>
-<ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>abstract-tree</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
-</ol>
+<h2 id="配置-工具条-更多---设置--或顶栏齿轮-">配置（工具条「更多 → 设置」，或顶栏齿轮）</h2>
+<ul>
+<li><strong>排序</strong>：名称 / 创建时间 / 更新时间升降序；另有三个派生指标——<strong>热度</strong>（<code>0.8 ^ 距今天数</code>，越近越高）、<strong>沉睡</strong>（<code>距今天数 × 直接子级数</code>，用来找该清理的大结构）；排序时先分文件夹、再比指标、最后按名称</li>
+<li><strong>过滤</strong>：全部 / 只看有子级 / 只看有上级 / 只看多父级 / 只看孤立</li>
+<li><strong>分组</strong>：按顶层父级分组显示</li>
+<li><strong>显示名优先级</strong>：标题 / 别名 / 路径尾段；菜单名截断长度</li>
+<li><strong>行为</strong>：跟随当前笔记本、拖入后自动展开、搜索时带上下级、启动时打开面板</li>
+<li><strong>外观</strong>：停靠位置、顶部栏图标、工具条按钮逐个隐藏</li>
+<li><strong>新建</strong>：新建子文档的默认路径</li>
+</ul>
+<p>配置与展开状态都存在插件自己的 data 里，删插件即消失，不会写进你的笔记。</p>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，在集市里还搜不到。装本地包很简单：<strong>设置 → 集市 → 插件 → 点右上角的上传按钮（↑）</strong>，选中本帖末尾的安装包即可安装。</p>
+<p>也可以手动解压到工作区 <code>data/plugins/abstract-tree/</code> 后重启思源。</p>
+</blockquote>
+<p>要求思源 3.8.0+，支持桌面端、桌面窗口、移动端、浏览器桌面/移动端（Docker 访问也可用）。</p>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fabstract-tree" rel="nofollow ugc" target="_blank">https://github.com/enneaa/abstract-tree</a></p>
 <p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/abstract-tree-FFkuFyL.zip">abstract-tree.zip</a></p>
 </article>]]></description>
 </item>
 <item>
@@ -259,25 +461,59 @@
 <pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
 <source url="https://ld246.com/article/1797934514886">链滴社区</source>
 <description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934514886">
-<p>快速向「浮墨」文档记录。</p>
-<h2 id="设计理念">设计理念</h2>
-<p>「记录」这件事只有在足够快的时候才会被用起来。插件把「打开文档 → 翻到今天 → 建标题 → 写一条」压缩成一次输入：你在内嵌编辑器里写完就是一条记录，格式仍由思源自己负责，插件不发明新的存储格式，也不会把内容放进第三方服务。</p>
-<h2 id="用法">用法</h2>
+<p>记东西这件事，只要多一步就会不想记。这个插件把「打开文档 → 翻到今天 → 建标题 → 写一条」压成一次输入，另外还能把 flomo、滴答清单里的记录一起收进同一篇文档。</p>
+<h2 id="两个按钮">两个按钮</h2>
 <ul>
-<li>换行是软换行，不会拆成多条记录</li>
-<li>空行保留为段落分隔</li>
-<li><code>/</code> 触发 slash 命令（标题、列表、引述、代码块等）</li>
-<li><code>**加粗**</code>、<code>*斜体*</code>、<code>~~删除线~~</code>、<code>==高亮==</code> 等行内格式</li>
-<li>缩进嵌套列表</li>
-<li>工具栏：加粗/斜体/下划线/删除线/高亮/行内代码/上下标/链接/块引用/标签/表情</li>
+<li><strong>浮墨 · 今日</strong>（日历图标）：只跳转，<strong>不写入</strong>。找到「浮墨」文档里今天的 <code>### yyyy-MM-dd</code> 标题并定位光标；不存在就新建。</li>
+<li><strong>浮墨 · 记一笔</strong>（加号图标）：弹出内嵌思源原生编辑器的对话框，写完 <code>Ctrl/⌘ + Enter</code> 提交，<code>Esc</code> 取消。</li>
 </ul>
-<h2 id="安装">安装</h2>
-<ol>
-<li>思源 → 设置 → 集市 → 插件，搜索 <code>fomo</code>；</li>
-<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
-</ol>
+<p>两个按钮也都能从命令面板（桌面端 <code>Ctrl+P</code>）调用。</p>
+<h2 id="设计理念-不另存一份数据">设计理念：不另存一份数据</h2>
+<p>常见做法是「先写进临时框，再同步成笔记」。这里反过来：<strong>先在你的文档里建一个真实的空列表项作为占位块，再让 Protyle 直接绑这个块</strong>。于是输入即实时保存；点确定保留该块并定位过去；点取消删掉占位块、不留痕迹；内容为空时自动清理，不产生空记录。记录本身就是普通文档内容，搜索、反链、导出、同步、历史快照全部照常，插件不引入私有存储格式，也不碰思源内置日记。</p>
+<h2 id="用法">用法</h2>
+<p><strong>前置条件</strong>：工作区里有一篇标题为「浮墨」的文档（按标题查找，不依赖固定块 ID；也可以在设置里改成别的文档）。</p>
+<p>弹窗里就是真正的思源编辑器，所以这些能力原生可用：</p>
+<ul>
+<li>换行是软换行，不会把一条记录拆成多条；空行保留为段落分隔</li>
+<li><code>/</code> 触发 slash 命令（标题、列表、引述、代码块……）</li>
+<li><code>**加粗**</code>、<code>*斜体*</code>、<code>~~删除线~~</code>、<code>==高亮==</code> 等行内格式，可缩进成嵌套列表</li>
+<li>工具栏：加粗 / 斜体 / 下划线 / 删除线 / 高亮 / 行内代码 / 上下标 / 链接 / 块引用 / 标签 / 表情</li>
+</ul>
+<p>文档结构按日期分组，最新日期在最上，每条记录是一个无序列表项：</p>
+<pre><code class="language-text">浮墨
+├── ### 2026-11-19
+│   ├── - 上午打牌
+│   └── - 下午去公园
+├── ### 2026-11-15
+│   └── - 晚上和家人包饺子🥟。
+</code></pre>
+<p>日期标题已存在时直接复用，不会产生重复标题，也不会移动或删除文档里已有内容。</p>
+<h2 id="配置-设置---插件---浮墨-">配置（设置 → 插件 → 浮墨）</h2>
+<p><strong>记录位置</strong></p>
+<ul>
+<li><strong>目标文档</strong>：填文档 ID 或标题，默认 <code>浮墨</code>；不存在时按标题新建</li>
+<li><strong>按日期分组</strong>：默认开启，关闭后所有记录写进同一列表、不再按 <code>### yyyy-MM-dd</code> 分段</li>
+</ul>
+<p><strong>flomo 同步</strong>（可选）</p>
+<ul>
+<li>填 flomo 的<strong>手机号或邮箱 + 密码</strong>，用于从 flomo 拉取记录</li>
+<li>打开「自动同步」后按间隔自动拉取；没有新记录时只提示「没有新的 flomo 记录」</li>
+</ul>
+<p><strong>滴答清单同步</strong>（可选）</p>
+<ul>
+<li>填滴答清单的 <strong>API Token</strong> 与要读取的清单</li>
+<li>可选：同步完成后在滴答侧<strong>标记完成</strong></li>
+<li>「滴答文档同步」模式则把任务写成子文档，需要指定<strong>父文档</strong>（ID 或标题）；父文档不存在时整次同步中止，不会散落半截文档</li>
+</ul>
+<h2 id="安装-当前-等待集市审核-">安装（当前：等待集市审核）</h2>
+<blockquote>
+<p>插件已提交思源官方集市审核，<strong>暂未上架</strong>，在集市里还搜不到。装本地包很简单：<strong>设置 → 集市 → 插件 → 点右上角的上传按钮（↑）</strong>，选中本帖末尾的安装包即可安装。</p>
+<p>也可以手动解压到工作区 <code>data/plugins/fomo/</code> 后重启思源。</p>
+</blockquote>
+<p>审核通过后即可在「集市 → 插件」直接搜索 <code>fomo</code> 安装。需要思源 v3.8.10 或更高版本，支持桌面端、移动端与浏览器端（含移动版浏览器）。</p>
 <p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Ffomo" rel="nofollow ugc" target="_blank">https://github.com/enneaa/fomo</a></p>
 <p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+<p><a href="https://b3logfile.com/file/2026/12/fomo-72EvP6b.zip">fomo.zip</a></p>
 </article>]]></description>
 </item>
 <item>
