@@ -5,8 +5,793 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 09:11:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:25:51 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/ld246.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>链接面板：查询与视图正交</title>
+<link>https://ld246.com/article/1797935122173</link>
+<guid isPermaLink="false">123133892bfe678218c3c642455df0c12aee7b48</guid>
+<pubDate>Tue, 22 Dec 2026 10:25:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797935122173">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797935122173">
+<p>右下角侧栏里的<strong>查询面板</strong>：查询与视图正交——查询决定「看什么」，视图决定「怎么看」。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>大多数反链面板把「查询」和「展示」焊死在一起。这里把两者正交化：查询（反链 / 标签 / 自定义 SQL）只负责给出块 ID 集合，视图（列表 / 表格 / 看板）只负责渲染，于是任意查询都能用任意视图看，加一种新视图也不需要改查询。</p>
+<h2 id="用法">用法</h2>
+<ol>
+<li>打开右下角侧栏的「链接面板」</li>
+<li>在顶部选择查询类型与视图类型</li>
+<li>需要复杂条件时切到自定义 SQL，写完后回车执行</li>
+</ol>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-link-panel</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-link-panel" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-link-panel</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>合并拆分：块 ID 不变的文档搬家</title>
+<link>https://ld246.com/article/1797934575508</link>
+<guid isPermaLink="false">749d7b9d4f01eb7496b889661fb529887ef806b7</guid>
+<pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934575508">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934575508">
+<p>思源笔记插件：整篇文档合并到另一文档、标题/列表项拆分为新文档、文档引用并回当前文档，删除时可在原生确认框里选择把引用转为纯文本、清理独占附件——<strong>块 ID 全程不变，引用自动跟随，操作可完整撤销</strong>。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>拆并文档最常见的坑是「块 ID 变了，引用全断」。所以这里所有操作都以块 ID 为不变量：内容搬移保留 ID，指向原来的引用自动改写指向新位置，子文档跟着搬家，原文档进回收站，整套操作还能一键撤销。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>当前文档的顶层块按<strong>原 ID</strong> 移入目标文档，并在末尾插入源文档标题</li>
+<li><strong>子文档随迁</strong>：源文档的子文档（含孙文档）整体转为<strong>目标文档的子文档</strong>，ID 不变、引用不断</li>
+<li>指向源文档的引用改写为指向<strong>目标文档</strong></li>
+<li>源文档移入回收站（可恢复）</li>
+<li><strong>可一键撤销</strong>：命令面板 →「撤销上次操作」，块回到原文档、引用改回、子文档归位、原文档回到原位置</li>
+<li>标题或列表项及其内容转为新文档（作为当前文档的子文档），内核复用原块 ID 作为新文档 ID</li>
+<li>原位置留下<strong>同级别</strong>的块引用，列表项会保持原有的有序 / 任务 / 无序类型</li>
+<li>列表项里 → 整行<strong>加粗</strong>（不转标题），内容紧随其后，仍在同一个列表项里</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-merge-split</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-merge-split" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-merge-split</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>KOReader 标注同步进思源</title>
+<link>https://ld246.com/article/1797934568624</link>
+<guid isPermaLink="false">429a5ffe2400002b5a57b29ebd0e4175f30a7be7</guid>
+<pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934568624">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934568624">
+<p>把 WebDAV（例如坚果云）上 KOReader 的 <code>*.sdr/metadata.*.lua</code> 书籍标注，单向下拉同步成思源文档。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>阅读器里的高亮如果只能留在阅读器里，就永远不会被再次引用。插件只做单向、只追加的同步：读 WebDAV 上 KOReader 的 metadata，把标注写成带 custom-key 的引用块，重复同步只补新增，远端删除也不会删掉你写过的内容——同步工具不该有「删除」这种不可逆的默认行为。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>插件加载后 60 秒自动同步一次（静默，仅在有新增或失败时提示）；</li>
+<li>顶栏刷新按钮，或命令面板「同步 KOReader 标注」：立即同步一次；</li>
+<li>设置面板内「立即同步」「清空同步记录」。</li>
+<li><strong>自动同步</strong>：插件加载后 60 秒执行一次（可在设置里关闭）。</li>
+<li><strong>避让思源同步</strong>：所有同步（自动与手动）开始前都会先检查思源笔记是否正在同步；若正在同步，则延后 10 秒重试，直到思源空闲。插件通过内核推送通道（<code>/ws</code>）监听 <code>syncing</code> 事件判断状态，因此无需轮询。</li>
+<li>手动同步同样避让；思源长时间同步时，插件最多等待 10 分钟后仍会继续执行。</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-koreader-sync</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-koreader-sync" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-koreader-sync</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>块发布：把块发成微博 / 即刻动态</title>
+<link>https://ld246.com/article/1797934561859</link>
+<guid isPermaLink="false">4c4e5ca79805df654d4b178c888d962af06a58a0</guid>
+<pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934561859">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934561859">
+<p>在思源笔记的<strong>块标菜单</strong>里把块（含子块，文档块即整篇）作为一条短动态发布到<strong>微博</strong>和<strong>即刻</strong>。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>在思源里写完一段，想发到社交平台时最大的摩擦是「再复制一遍、再手工排版一遍」。插件在块标菜单里就地完成采集 → 排版 → 上传图片 → 发布，并把每个平台的限制（字数、图片数、话题语法）做进渲染层，而不是让你自己数着字数裁。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>块标菜单 →「发布动态…」，文档标题图标菜单 →「发布整篇…」</li>
+<li>标题块自动展开成整节（标题本身 + 到下一个同级/更高级标题之前的所有块）</li>
+<li>多选块自动去重，父块被选中时子块不重复计入</li>
+<li>文档渲染结果转成适合社交平台的纯文本：表格/公式/代码块/嵌入内容按平台能力降级，并给出简化统计</li>
+<li>图片自动上传（微博图床 / 即刻七牛直传）</li>
+<li>发送前可在面板里改文案、开关「双链转标签」、删图</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-block-share</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-block-share" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-block-share</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>AI 翻译：读到哪译到哪</title>
+<link>https://ld246.com/article/1797934555060</link>
+<guid isPermaLink="false">e5c0c1382e325873dc00a6b6e8a27969978fae0d</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934555060">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934555060">
+<p>块级沉浸式翻译：译文紧跟在原文块下方，与原文同排版、仅颜色更淡。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>翻译应该「读到哪译到哪」，而不是把整篇内容丢给外部服务。插件调用你在思源「设置 → AI」里已经配好的引擎，原文一个字不动，译文以独立块呈现、随时可撤；免费引擎作为兜底，不需要额外申请任何第三方翻译密钥。</p>
+<h2 id="用法">用法</h2>
+<p><strong>顶栏按钮</strong>（移动端在「更多 → 扩展」）点击弹出菜单<br/>
+<strong>块标菜单</strong>：右键块标 → 「翻译此块」，只翻译选中的块。<br/>
+<strong>命令面板</strong>：翻译当前文档、清除译文。</p>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-ai-translate</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-ai-translate" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-ai-translate</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>思源里的 RSS 阅读器</title>
+<link>https://ld246.com/article/1797934548317</link>
+<guid isPermaLink="false">a9cdb3c045bd8059b9bef00a2074d992c9c635ff</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934548317">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934548317">
+<p>在思源侧栏中阅读 RSS / Atom 订阅，并把文章一键保存为笔记文档的思源前端插件。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>它不打算做第二个阅读器，而是把 RSS 当成「素材入口」：订阅、正文、翻译、稍后读都在面板里完成，一键落成思源文档才是终点。存储上按订阅源拆文件、按条数分片，让多端同步的冲突粒度降到「单个源、单篇正文」，而不是整表互相覆盖。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>左侧竖栏注册 <code>九木阅读</code> 面板，仿原生文档树样式</li>
+<li>根层是筛选（所有 / 收藏）与「文件夹 → 订阅源」两级树</li>
+<li>点击任一节点，在同一面板内切换到文章列表视图</li>
+<li>文章列表支持「全部 / 未读 / 已读」三态筛选、搜索（标题 / 来源 / 正文）与日期分组</li>
+<li>点击文章：抓取正文 → 转成 Markdown → 在指定笔记本下新建文档 → 在编辑区打开</li>
+<li>文件夹 / 订阅源的添加、重命名、删除、移动，全部在面板内完成</li>
+<li>订阅源多选：长按订阅源或从「更多」菜单进入，可批量标记已读/未读、批量收藏、批量移动、批量删除</li>
+<li>文章多选：长按文章进入，可批量标记已读/未读、批量收藏、批量删除</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>rss-reader</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Frss-reader" rel="nofollow ugc" target="_blank">https://github.com/enneaa/rss-reader</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>把移动端「更多」页面搬进侧栏</title>
+<link>https://ld246.com/article/1797934541400</link>
+<guid isPermaLink="false">20613c075b4e5745544a31c65334444af00caaca</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934541400">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934541400">
+<p>在侧栏中显示移动端「更多」页面，并提供一条打开该侧栏的命令。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>移动端「更多」是全屏页面，横屏、平板上频繁进出很打断。插件把这个页面原样搬进侧栏，只做容器、不复制内容：内核以后改了这个页面，插件不需要跟着改，也不会出现两份不一致的实现。</p>
+<h2 id="用法">用法</h2>
+<ol>
+<li>安装并启用插件（要求思源 3.9.0 及以上）。</li>
+<li>移动端：打开右侧侧栏，点击顶部页签栏中的原子图标。</li>
+<li>桌面端：在右侧停靠栏中点击原子图标，或在命令面板中执行「更多侧栏: 打开「更多」侧栏」。</li>
+<li>Docker 部署：在浏览器打开思源的 Web 界面即可使用（前端为 browser-desktop / browser-mobile，行为与桌面浏览器一致）；在容器内安装插件后，同样在右侧停靠栏点击原子图标或执行上述命令。</li>
+</ol>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>mobile-more-sidebar</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fmobile-more-sidebar" rel="nofollow ugc" target="_blank">https://github.com/enneaa/mobile-more-sidebar</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>移动端桌面风格面包屑</title>
+<link>https://ld246.com/article/1797934533656</link>
+<guid isPermaLink="false">a52764217c9e7c1f3154fc93d47342de4a791e80</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934533656">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934533656">
+<p>在思源移动端恢复桌面端的一行式面包屑路径条。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>移动端为了省空间砍掉了面包屑，但在长文档里「我现在在哪一层」往往比省出那一行更重要。插件不接管内核渲染，只按内核同一套规则重建一行路径，并复用原生的菜单、键盘与聚焦行为——避免出现「看着一样、用起来不一样」的割裂感。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>顶部一行显示当前块的路径；全局面包屑关闭时首项只显示文档图标（与桌面端一致）</li>
+<li>长路径自动逐项省略并横向滚动定位到当前项</li>
+<li>点击路径项：调用插件 API <code>openMobileFileById</code> 直接聚焦/缩放到目标块；笔记本/父文档项交给内核自身的点击处理</li>
+<li>点击箭头：展开该项的下级块/文档菜单</li>
+<li>全局面包屑的笔记本项/父文档箭头：展开子文档列表（分页 + 懒加载），父文档名称点击直接打开该文档</li>
+<li>路径条就绪后隐藏移动端原有的「面包屑」按钮与「退出聚焦」按钮</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>mobile-breadcrumb-bar</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fmobile-breadcrumb-bar" rel="nofollow ugc" target="_blank">https://github.com/enneaa/mobile-breadcrumb-bar</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>动态面板：置顶 + 首块双链长出的目录树 + 规则桶</title>
+<link>https://ld246.com/article/1797934526848</link>
+<guid isPermaLink="false">28e6e8c9903f6871e61161252b68cc954f51edfd</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934526848">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934526848">
+<p>用「文档第一个块里的双链」当父级，在左侧栏生成一棵虚拟目录树。一个文档可以写多个双链，于是同时挂在多个父级下（多父级），文件本身不必移动。</p>
+<p>子文档有两种来源，<strong>同等对待</strong>：文档第一个块里的双链引用，以及文档树里的目录子文档（按 <code>hpath</code> 层级）。展开任意节点时两者合并显示、统一排序、去重；引用以双链为准，目录关系只读不写入。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>思源的文档树是「按文件长出来的」，但很多人的知识其实是「按引用长出来的」——真正需要看的是「这篇文档被我置顶了吗」「它下面挂着哪些文档」。这个面板不新建任何数据结构，只读既有信息（置顶标记、每篇文档首块里的双链、以及你写的规则），把已有关系投影成一个动态视图，所以不需要维护第二份目录，也不会和文档树打架。</p>
+<h2 id="用法">用法</h2>
+<ol>
+<li>启用插件后，左侧栏底部出现「抽象目录」面板（在原生文件树下方，可拖动分隔条）。</li>
+<li>点三角展开/收起，点标题打开文档；顶部可搜索、刷新、全部折叠。</li>
+<li>右键节点：打开、在此新建子文档、复制 ID、刷新。</li>
+<li>把节点拖到另一个节点上：把它在该父级下的归属改为目标节点（会改写被拖文档第一个块里的那条双链，写前有确认）。</li>
+</ol>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>abstract-tree</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fabstract-tree" rel="nofollow ugc" target="_blank">https://github.com/enneaa/abstract-tree</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>浮墨快记：一句话记进当天的浮动笔记</title>
+<link>https://ld246.com/article/1797934514886</link>
+<guid isPermaLink="false">ecf35fe8be9f0f380f1326c39da7cea64d33b205</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934514886">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934514886">
+<p>快速向「浮墨」文档记录。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>「记录」这件事只有在足够快的时候才会被用起来。插件把「打开文档 → 翻到今天 → 建标题 → 写一条」压缩成一次输入：你在内嵌编辑器里写完就是一条记录，格式仍由思源自己负责，插件不发明新的存储格式，也不会把内容放进第三方服务。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>换行是软换行，不会拆成多条记录</li>
+<li>空行保留为段落分隔</li>
+<li><code>/</code> 触发 slash 命令（标题、列表、引述、代码块等）</li>
+<li><code>**加粗**</code>、<code>*斜体*</code>、<code>~~删除线~~</code>、<code>==高亮==</code> 等行内格式</li>
+<li>缩进嵌套列表</li>
+<li>工具栏：加粗/斜体/下划线/删除线/高亮/行内代码/上下标/链接/块引用/标签/表情</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>fomo</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Ffomo" rel="nofollow ugc" target="_blank">https://github.com/enneaa/fomo</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>浮窗切换到新标签页打开时无自动聚焦</title>
+<link>https://ld246.com/article/1797931579300</link>
+<guid isPermaLink="false">62c25a525023d50dd3853e9da93ff52624e8c388</guid>
+<pubDate>Tue, 22 Dec 2026 09:42:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797931579300">链滴社区</source>
+<description><![CDATA[<p>CSMsamuel · 链滴社区</p><article class="vditor-reset article-content" data-author="CSMsamuel" data-link="https://ld246.com/article/1797931579300">
+<video controls="controls" src="https://b3logfile.com/file/2026/12/20261222_172016-uAcXZTJ.mp4" width="100%">浏览器不支持该媒体的播放</video>
+<p>当使用新窗口打开时，会保持聚焦；但如果切换到新标签页打开时则没有聚焦。</p>
+<p>感觉应该是都保持聚焦才是合理的？</p>
+<p>不知道是否可以在设置中进行调整，还是说是本身设计如此。</p>
+</article>]]></description>
+</item>
+<item>
+<title>[js] 把思源的任务图标换成 Logseq 那种方形（附状态选择器）</title>
+<link>https://ld246.com/article/1797932028876</link>
+<guid isPermaLink="false">aba67b21d7d44cd1e9b55f9228f081ae5eba563f</guid>
+<pubDate>Tue, 22 Dec 2026 09:35:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797932028876">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797932028876">
+<p>思源自带的任务标记是个小圆圈打勾，符号一多我就分不清哪个是哪个。后来照 Logseq 的样子改成方形纯色底加白色图标，顺手让点击图标直接弹出状态菜单，用了一阵挺顺手的，放出来。</p>
+<p>现在有这几个状态：待办、进行中、已完成、已取消、疑问、重要、星标、搁置。样式上待办是虚线空框，进行中左半边填充，已完成绿底白勾，取消是描边红叉，剩下的看代码里的图标。</p>
+<p><img alt="mmexport1797932870605.jpg" data-src="https://b3logfile.com/file/2026/12/mmexport1797932870605-BITGqwR.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="安装">安装</h2>
+<p>设置 → 外观 → 代码片段 → JS，新建一个，把下面整段粘进去保存，然后刷新界面（Ctrl+R 或者重开窗口）生效。</p>
+<pre><code class="language-js">(function () {
+
+  var TASK_CSS = "/* ===== 任务状态图标（Logseq 方形化风格，适配思源） =====\r\n   状态：待办 进行中 已完成 已取消 疑问 重要 星标 搁置\r\n   风格：纯色方底 + 白色图标；待办虚线空框 · 进行中半填充 · 取消描边X\r\n   前置：思源 设置 → 编辑器 → 自定义任务标记\r\n         添加符号：/  -  ?  !  *  \u003e   （x 内置）\r\n*/\r\n\r\n/* ── 隐藏思源 ::before 字符 ── */\r\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task::before,\r\n.b3-typography .li[data-task] \u003e .protyle-action--task::before {\r\n  display: none !important;\r\n  content: none !important;\r\n}\r\n\r\n/* ── 隐藏 svg 内部原始图形 ── */\r\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task \u003e svg \u003e *,\r\n.b3-typography .li[data-task] \u003e .protyle-action--task \u003e svg \u003e * {\r\n  display: none !important;\r\n}\r\n\r\n/* ── 去掉删除线 ── */\r\n.protyle-wysiwyg .li[data-task] \u003e div[data-node-id].p,\r\n.protyle-wysiwyg .li[data-task] \u003e [contenteditable],\r\n.protyle-wysiwyg .li[data-task] .p,\r\n.b3-typography .li[data-task] \u003e p,\r\n.b3-typography .li[data-task] .p,\r\n.mindmap-view__node.protyle-task--done \u003e .mindmap-view__content \u003e .p {\r\n  text-decoration: none !important;\r\n}\r\n\r\n/* ── 任务图标尺寸（放大） ── */\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task \u003e svg,\n.b3-typography .li[data-task] \u003e .protyle-action--task \u003e svg {\n  width: 1.1em !important;\n  height: 1.1em !important;\n}\n/* ── 兜底：未识别状态统一用待办图标 ── */\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task \u003e svg,\n.b3-typography .li[data-task] \u003e .protyle-action--task \u003e svg {\n  background-color: transparent !important;\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhMGE2IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iMyAyLjQiLz48L3N2Zz4=\") !important;\n  background-size: contain !important;\n  background-position: center !important;\n  background-repeat: no-repeat !important;\n  -webkit-mask: none !important;\n  mask: none !important;\n  color: transparent !important;\n}\n/* ── 状态图标 ── */\r\n/* 待办 */\r\n.protyle-wysiwyg .li[data-task=\u0027 \u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027 \u0027],\r\n.b3-typography .li[data-task=\u0027 \u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027 \u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027 \u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027 \u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027 \u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027 \u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhMGE2IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iMyAyLjQiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* / · 进行中 */\r\n.protyle-wysiwyg .li[data-task=\u0027/\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027/\u0027],\r\n.b3-typography .li[data-task=\u0027/\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027/\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027/\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027/\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027/\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027/\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTggM0g4YTUgNSAwIDAgMC01IDV2OGE1IDUgMCAwIDAgNSA1aDRWM0g4eiIgZmlsbD0iI2U1YjU2NyIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U1YjU2NyIgc3Ryb2tlLXdpZHRoPSIxLjciLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* x · 已完成 */\r\n.protyle-wysiwyg .li[data-task=\u0027x\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027x\u0027],\r\n.b3-typography .li[data-task=\u0027x\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027x\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027x\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027x\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027x\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027x\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzBjYjU0ZiIvPjxwYXRoIGQ9Ik03LjYgMTIuNGwzLjEgMy4xIDUuOS02LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* X · 已完成 */\r\n.protyle-wysiwyg .li[data-task=\u0027X\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027X\u0027],\r\n.b3-typography .li[data-task=\u0027X\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027X\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027X\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027X\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027X\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027X\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzBjYjU0ZiIvPjxwYXRoIGQ9Ik03LjYgMTIuNGwzLjEgMy4xIDUuOS02LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* - · 已取消 */\r\n.protyle-wysiwyg .li[data-task=\u0027-\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027-\u0027],\r\n.b3-typography .li[data-task=\u0027-\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027-\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027-\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027-\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027-\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027-\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTQzNzRiIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik04LjggOC44bDYuNCA2LjRNMTUuMiA4LjhsLTYuNCA2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U0Mzc0YiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* ? · 疑问 */\r\n.protyle-wysiwyg .li[data-task=\u0027?\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027?\u0027],\r\n.b3-typography .li[data-task=\u0027?\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027?\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027?\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027?\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027?\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027?\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2U4YjUzYSIvPjxwYXRoIGQ9Ik05LjIgOS4zYTIuOCAyLjggMCAxIDEgMy43IDIuN2MtLjkuMzUtMS40IDEtMS40IDEuOXYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTEuNSIgY3k9IjE3LjMiIHI9IjEuMTUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* ! · 重要 */\r\n.protyle-wysiwyg .li[data-task=\u0027!\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027!\u0027],\r\n.b3-typography .li[data-task=\u0027!\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027!\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027!\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027!\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027!\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027!\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2UwN2IzOSIvPjxwYXRoIGQ9Ik0xMiA2LjR2Ny4yIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE3LjQiIHI9IjEuMjUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* * · 星标 */\r\n.protyle-wysiwyg .li[data-task=\u0027*\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027*\u0027],\r\n.b3-typography .li[data-task=\u0027*\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027*\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027*\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027*\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027*\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027*\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2M5YTIyNyIvPjxwYXRoIGQ9Ik0xMiA2bDEuNzUgMy42NSA0IC41NS0yLjkgMi43OC43MiAzLjk3TDEyIDE1LjA4IDguNDMgMTdsLjcyLTMuOTctMi45LTIuNzggNC0uNTV6IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* \u003e · 搁置 */\r\n.protyle-wysiwyg .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027\u003e\u0027],\r\n.b3-typography .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027\u003e\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027\u003e\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027\u003e\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzdhODc5NCIvPjxwYXRoIGQ9Ik03IDEyaDguNU0xMi44IDguNkwxNi4yIDEybC0zLjQgMy40IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* ── 已完成：文字淡化（无删除线） ── */\r\n.protyle-wysiwyg .li[data-task=\"x\"] \u003e div[data-node-id].p,\r\n.protyle-wysiwyg .li[data-task=\"X\"] \u003e div[data-node-id].p,\r\n.b3-typography .li[data-task=\"x\"] \u003e p,\r\n.b3-typography .li[data-task=\"X\"] \u003e p {\r\n  color: var(--b3-theme-on-surface-light) !important;\r\n  text-decoration: none !important;\r\n}";
+
+  if (!document.getElementById('siyuan-task-style')) {
+
+    var st0 = document.createElement('style');
+
+    st0.id = 'siyuan-task-style';
+
+    st0.textContent = TASK_CSS;
+
+    document.head.appendChild(st0);
+
+  }
+
+  if (window.__siyuanTaskPicker) return;
+
+  window.__siyuanTaskPicker = true;
+
+  var STATES = [{"v":" ","name":"待办","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhMGE2IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iMyAyLjQiLz48L3N2Zz4="},{"v":"/","name":"进行中","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTggM0g4YTUgNSAwIDAgMC01IDV2OGE1IDUgMCAwIDAgNSA1aDRWM0g4eiIgZmlsbD0iI2U1YjU2NyIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U1YjU2NyIgc3Ryb2tlLXdpZHRoPSIxLjciLz48L3N2Zz4="},{"v":"x","name":"已完成","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzBjYjU0ZiIvPjxwYXRoIGQ9Ik03LjYgMTIuNGwzLjEgMy4xIDUuOS02LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg=="},{"v":"-","name":"已取消","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTQzNzRiIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik04LjggOC44bDYuNCA2LjRNMTUuMiA4LjhsLTYuNCA2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U0Mzc0YiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4="},{"v":"?","name":"疑问","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2U4YjUzYSIvPjxwYXRoIGQ9Ik05LjIgOS4zYTIuOCAyLjggMCAxIDEgMy43IDIuN2MtLjkuMzUtMS40IDEtMS40IDEuOXYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTEuNSIgY3k9IjE3LjMiIHI9IjEuMTUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4="},{"v":"!","name":"重要","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2UwN2IzOSIvPjxwYXRoIGQ9Ik0xMiA2LjR2Ny4yIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE3LjQiIHI9IjEuMjUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4="},{"v":"*","name":"星标","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2M5YTIyNyIvPjxwYXRoIGQ9Ik0xMiA2bDEuNzUgMy42NSA0IC41NS0yLjkgMi43OC43MiAzLjk3TDEyIDE1LjA4IDguNDMgMTdsLjcyLTMuOTctMi45LTIuNzggNC0uNTV6IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+"},{"v":"\u003e","name":"搁置","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzdhODc5NCIvPjxwYXRoIGQ9Ik03IDEyaDguNU0xMi44IDguNkwxNi4yIDEybC0zLjQgMy40IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4="}];
+
+function makeIconHTML(icon) {
+    return '&lt;img alt="" src="' + icon + '" style="width:18px;height:18px;flex:0 0 18px;margin-right:8px;vertical-align:middle;align-self:center;display:inline-block;object-fit:contain;"&gt;';
+  }
+
+  function openMenu(x, y, li) {
+    var menus = window.siyuan &amp;&amp; window.siyuan.menus;
+    var menu = menus &amp;&amp; menus.menu;
+    if (!menu || !menu.addItem) return false;
+    var current = li.getAttribute('data-task');
+    menu.remove();
+    STATES.forEach(function (s) {
+      menu.addItem({
+        iconHTML: makeIconHTML(s.icon),
+        label: s.name,
+        checked: s.v === current,
+        click: function () {
+          menu.remove();
+          setTask(li, s.v);
+        }
+      });
+    });
+    menu.popup({ x: x, y: y });
+    return true;
+  }
+
+  function getToken() {
+    try { return (window.siyuan &amp;&amp; window.siyuan.config &amp;&amp; window.siyuan.config.api &amp;&amp; window.siyuan.config.api.token) || ''; } catch (e) { return ''; }
+  }
+
+  function apiPost(url, payload, onData) {
+    try {
+      fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Token ' + getToken() },
+        body: JSON.stringify(payload)
+      }).then(function (res) { return res.json(); }).then(function (json) {
+        if (json &amp;&amp; json.code === 0) { onData &amp;&amp; onData(json.data); }
+        else { console.warn('[task-picker] api failed', url, json &amp;&amp; json.code, json &amp;&amp; json.msg); }
+      }).catch(function (err) { console.warn('[task-picker] api error', url, err); });
+    } catch (e) { console.warn('[task-picker] api exception', e); }
+  }
+
+  // 任务状态是列表项的节点字段，思源自己的保存方式是事务接口的 update 操作。
+  // 这里不自己拼 HTML：取内核渲染出的规范 DOM，只改 data-task 一处，再原样提交。
+  function setTask(li, value) {
+    var id = li.getAttribute('data-node-id');
+    if (!id) return;
+    li.setAttribute('data-task', value);
+    li.classList.toggle('protyle-task--done', value !== ' ');
+    apiPost('/api/block/getBlockDOM', { id: id }, function (data) {
+      var oldHTML = data &amp;&amp; data.dom;
+      if (!oldHTML || oldHTML.indexOf('data-task=') === -1) return;
+      var newHTML = oldHTML.replace(/data-task="[^"]*"/, 'data-task="' + value + '"');
+      if (newHTML === oldHTML) return;
+      apiPost('/api/transactions', {
+        app: 'siyuan',
+        session: '',
+        reqId: Date.now(),
+        transactions: [{
+          doOperations: [{ action: 'update', id: id, data: newHTML }],
+          undoOperations: [{ action: 'update', id: id, data: oldHTML }]
+        }]
+      });
+    });
+  }
+
+  // Capture-phase click on the task icon.
+  // 1) stop the native "cycle marker" handler (it runs on click and would overwrite our state)
+  // 2) stop the propagation to window, where the mobile bundle closes any open menu
+  document.addEventListener('click', function (e) {
+    var action = e.target.closest ? e.target.closest('.protyle-action--task') : null;
+    if (!action) return;
+    var li = action.closest('.li[data-task]');
+    if (!li) return;
+    var wys = li.closest('.protyle-wysiwyg');
+    if (!wys || wys.getAttribute('data-readonly') === 'true') return;
+    if (window.siyuan &amp;&amp; window.siyuan.config &amp;&amp; window.siyuan.config.readonly) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+    openMenu(e.clientX, e.clientY, li);
+  }, true);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' &amp;&amp; window.siyuan &amp;&amp; window.siyuan.menus &amp;&amp; window.siyuan.menus.menu) {
+      window.siyuan.menus.menu.remove();
+    }
+  }, true);
+})();
+</code></pre>
+<h2 id="两点说明">两点说明</h2>
+<p>一，任务状态是列表项的 data-task 字段，思源自己并不靠改 DOM 来存这个值。所以点完菜单我不是自己拼一段 HTML 提交，而是先用 /api/block/getBlockDOM 拿内核渲染出来的那份 DOM，只把 data-task 改掉，再走 /api/transactions 的 update 提交。这样撤销、同步都还是按思源的规矩走，不容易把块写坏。</p>
+<p>二，图标我整个换成了 SVG 底图，所以原生 ::before 的字符和 svg 里的原始图形都被隐藏了。哪天思源改了 .protyle-action--task 这些类名，样式会失效，删掉片段就行，数据不受影响。</p>
+</article>]]></description>
+</item>
+<item>
+<title>[js] 固定布局下隐藏停靠栏，让鼠标贴边也能浮出图标条</title>
+<link>https://ld246.com/article/1797932020892</link>
+<guid isPermaLink="false">f57a2f1ff818e8dd8f865b1807c38a43a86b9f64</guid>
+<pubDate>Tue, 22 Dec 2026 09:33:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797932020892">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797932020892">
+<p>思源的「悬浮布局」下停靠栏能自己浮出来，可切到「固定布局」并把停靠栏隐藏掉之后，鼠标贴到窗口边缘一点反应都没有，只能去点顶栏或者记快捷键。</p>
+<p>翻了下原生实现，showDockByHover() 在 isFloating() 返回 false 的时候就直接 return 了，所以固定布局天生没有这段逻辑，不是设置的问题。</p>
+<p>这段 JS 补的就是这个：固定布局加隐藏停靠栏的情况下，鼠标靠近左右边缘 8px，或者停在已经浮出来的图标条上，就借用原生浮动停靠栏的样式和动效把图标条显示出来；移开 150ms 收回。动效 200ms、缓动曲线用的都是原生那套值，所以看不出是插件还是原生。</p>
+<p>它不碰配置，也不改写原生方法，只操作 DOM。删掉片段或者刷新界面就完全恢复原样。</p>
+<p><img alt="mmexport1797932910092.jpg" data-src="https://b3logfile.com/file/2026/12/mmexport1797932910092-ZbB2RDx.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<pre><code class="language-js">/* ===============================================================
+ * 交互·固定布局停靠栏悬停显示
+ * ---------------------------------------------------------------
+ * 背景：思源「悬浮布局」下，隐藏停靠栏后靠近窗口边缘会自动浮出
+ *       图标条；「固定布局」(pin=true) 下没有该逻辑，因为
+ *       showDockByHover() 会因 isFloating() === false 直接返回。
+ * 作用：固定布局 + 隐藏停靠栏时，鼠标靠近左右边缘（或停在浮出的
+ *       图标条上）即复用原生浮动停靠栏的样式与动效显示图标条，
+ *       移开后 150ms 收回。
+ * 说明：只操作 DOM，不修改配置、不改写原生方法；删掉本片段或
+ *       刷新界面即完全恢复。
+ * =============================================================== */
+(function () {
+    "use strict";
+
+    if (window.__siyuanFixedDockPeek) {
+        return;
+    }
+    window.__siyuanFixedDockPeek = true;
+
+    var HOT_ZONE = 8;          // 边缘热区宽度（px），与原生一致
+    var HIDE_DELAY = 150;      // 收回延迟，与原生 TIMEOUT_DOCK_TOGGLE 一致
+    var ANIM_DURATION = 200;   // 与原生动效时长一致
+    var EASING = "cubic-bezier(0, 0, .2, 1)";
+
+    var state = { left: null, right: null };
+
+    function getDock(side) {
+        var layout = window.siyuan &amp;&amp; window.siyuan.layout;
+        if (!layout) {
+            return null;
+        }
+        return side === "left" ? layout.leftDock : layout.rightDock;
+    }
+
+    function getBar(side) {
+        return document.getElementById(side === "left" ? "dockLeft" : "dockRight");
+    }
+
+    function stopAnimations(element) {
+        if (!element) {
+            return;
+        }
+        element.getAnimations().forEach(function (animation) {
+            animation.cancel();
+        });
+    }
+
+    function cleanup(side) {
+        var st = state[side];
+        if (!st) {
+            return;
+        }
+        st.phase = "hidden";
+        window.clearTimeout(st.timer);
+        if (st.observer) {
+            st.observer.disconnect();
+            st.observer = null;
+        }
+        stopAnimations(st.bar);
+        if (st.backdrop) {
+            st.backdrop.remove();
+            st.backdrop = null;
+        }
+        st.bar.classList.remove("dock--float");
+        st.bar.style.top = "";
+        st.bar.style.bottom = "";
+        st.bar.style.zIndex = "";
+        if (window.siyuan &amp;&amp; window.siyuan.config.uiLayout.hideDock) {
+            st.bar.classList.add("fn__none");
+        }
+        state[side] = null;
+    }
+
+    function ensureBackdrop(st, side, bar, top, bottom) {
+        if (!st.backdrop || !st.backdrop.isConnected) {
+            var backdrop = document.createElement("div");
+            backdrop.className = "dock__backdrop" + (side === "right" ? " dock__backdrop--right" : "");
+            backdrop.setAttribute("aria-hidden", "true");
+            bar.before(backdrop);
+            st.backdrop = backdrop;
+        }
+        st.backdrop.style.top = top + "px";
+        st.backdrop.style.bottom = bottom + "px";
+        st.backdrop.style.setProperty("--b3-dock-background-y", -top + "px");
+    }
+
+    // 把图标条切换成原生浮动停靠栏的外观（不参与布局流）
+    function applyOverlay(side, st) {
+        var bar = st.bar;
+        var parentRect = bar.parentElement.getBoundingClientRect();
+        var top = parentRect.top;
+        if (document.body.classList.contains("body--toolbar-hide")) {
+            var tabContainer = document.querySelector(side === "left" ?
+                ".layout__wnd--left .layout-tab-container" :
+                ".layout__wnd--right .layout-tab-container");
+            if (tabContainer &amp;&amp; tabContainer.clientHeight) {
+                top = tabContainer.getBoundingClientRect().top;
+            }
+        }
+        var bottom = window.innerHeight - parentRect.bottom;
+
+        // 先写好浮层样式与类，再取消 fn__none：同一帧内完成，不会挤动布局
+        bar.style.top = parentRect.top + "px";
+        bar.style.bottom = bottom + "px";
+        bar.style.zIndex = String((window.siyuan.zIndex || 100) + 1);
+        bar.classList.add("dock--float");
+        bar.classList.remove("fn__none");
+        ensureBackdrop(st, side, bar, top, bottom);
+    }
+
+    // 点击图标切换面板后，原生会重新计算停靠栏（去掉 dock--float、
+    // 补回 fn__none）。这里监听属性变化，在浮层显示期间立即补回。
+    function ensureObserver(side, st) {
+        if (st.observer) {
+            return;
+        }
+        st.observer = new MutationObserver(function () {
+            if (state[side] !== st || st.phase !== "in") {
+                return;
+            }
+            var bar = st.bar;
+            if (!bar.isConnected) {
+                return;
+            }
+            if (bar.classList.contains("fn__none") || !bar.classList.contains("dock--float")) {
+                stopAnimations(bar);
+                applyOverlay(side, st);
+            }
+        });
+        st.observer.observe(st.bar, {
+            attributes: true,
+            attributeFilter: ["class", "style"]
+        });
+    }
+
+    function show(side) {
+        var dock = getDock(side);
+        var bar = getBar(side);
+        if (!dock || !bar || dock.isFloating()) {
+            return;
+        }
+
+        var st = state[side];
+        if (st) {
+            window.clearTimeout(st.timer);
+            st.timer = 0;
+            if (st.phase === "in" &amp;&amp; bar.classList.contains("dock--float") &amp;&amp;
+                !bar.classList.contains("fn__none")) {
+                return;
+            }
+            stopAnimations(bar);
+            if (st.phase === "in") {
+                applyOverlay(side, st);
+                return;
+            }
+        } else {
+            st = state[side] = {
+                bar: bar,
+                backdrop: null,
+                timer: 0,
+                phase: "hidden",
+                width: 0,
+                observer: null
+            };
+            ensureObserver(side, st);
+        }
+
+        applyOverlay(side, st);
+
+        if (st.phase === "in") {
+            return;
+        }
+        st.phase = "in";
+        st.width = bar.clientWidth;
+
+        var offset = side === "left" ? -st.width : st.width;
+        bar.animate([
+            { transform: "translateX(" + offset + "px)", opacity: 0 },
+            { transform: "translateX(0px)", opacity: 1 }
+        ], { duration: ANIM_DURATION, easing: EASING });
+        if (st.backdrop) {
+            st.backdrop.animate([
+                { opacity: 0 },
+                { opacity: 1 }
+            ], { duration: ANIM_DURATION, easing: EASING });
+        }
+    }
+
+    function hide(side, immediate) {
+        var st = state[side];
+        if (!st) {
+            return;
+        }
+        if (immediate) {
+            cleanup(side);
+            return;
+        }
+        window.clearTimeout(st.timer);
+        st.timer = window.setTimeout(function () {
+            st.timer = 0;
+            if (state[side] !== st) {
+                return;
+            }
+            st.phase = "out";
+            stopAnimations(st.bar);
+            var offset = side === "left" ? -st.width : st.width;
+            var animations = [st.bar.animate([
+                { transform: "translateX(0px)", opacity: 1 },
+                { transform: "translateX(" + offset + "px)", opacity: 0 }
+            ], { duration: ANIM_DURATION, easing: EASING, fill: "both" })];
+            if (st.backdrop) {
+                animations.push(st.backdrop.animate([
+                    { opacity: 1 },
+                    { opacity: 0 }
+                ], { duration: ANIM_DURATION, easing: EASING, fill: "both" }));
+            }
+            Promise.all(animations.map(function (animation) {
+                return animation.finished.catch(function () {
+                    return undefined;
+                });
+            })).then(function () {
+                if (state[side] === st) {
+                    cleanup(side);
+                }
+            });
+        }, HIDE_DELAY);
+    }
+
+    function isBlocked() {
+        return !!document.querySelector(".b3-dialog, .block__popover, #commonMenu:not(.fn__none)");
+    }
+
+    function checkSide(side, event, nearEdge, target) {
+        var dock = getDock(side);
+        var bar = getBar(side);
+        if (!dock || !bar || dock.isFloating()) {
+            hide(side, true);
+            return;
+        }
+        var st = state[side];
+        var overBar = false;
+        if (st &amp;&amp; st.phase &amp;&amp; st.phase !== "hidden") {
+            var width = st.width || bar.clientWidth || 0;
+            overBar = (side === "left" ?
+                event.clientX &lt;= width :
+                event.clientX &gt;= window.innerWidth - width) ||
+                !!(target &amp;&amp; bar.contains(target));
+        }
+        if (nearEdge || overBar) {
+            show(side);
+        } else {
+            hide(side);
+        }
+    }
+
+    function onMouseMove(event) {
+        var siyuan = window.siyuan;
+        if (!siyuan || !siyuan.layout || !siyuan.config) {
+            return;
+        }
+        if (document.body.classList.contains("body--mobile")) {
+            return;
+        }
+        var target = event.target;
+        if (target &amp;&amp; target.nodeType === 3) {
+            target = target.parentElement;
+        }
+        // 图标 tooltip 浮层出现时保持现状，避免在边缘来回抖动
+        if (target &amp;&amp; target.closest &amp;&amp; target.closest(".tooltip")) {
+            return;
+        }
+        if (isBlocked() || event.buttons !== 0) {
+            hide("left", true);
+            hide("right", true);
+            return;
+        }
+        if (!siyuan.config.uiLayout.hideDock) {
+            hide("left", true);
+            hide("right", true);
+            return;
+        }
+
+        var toolbar = document.getElementById("toolbar");
+        var status = document.getElementById("status");
+        var toolbarHeight = toolbar ? toolbar.clientHeight : 0;
+        var statusHeight = siyuan.config.appearance.hideStatusBar || !status ? 0 : status.clientHeight;
+        var inVerticalRange = event.clientY &gt; toolbarHeight &amp;&amp;
+            event.clientY &lt; window.innerHeight - statusHeight;
+
+        checkSide("left", event, inVerticalRange &amp;&amp; event.clientX &lt;= HOT_ZONE, target);
+        checkSide("right", event, inVerticalRange &amp;&amp; event.clientX &gt;= window.innerWidth - HOT_ZONE, target);
+    }
+
+    window.addEventListener("mousemove", onMouseMove, { passive: true });
+    window.addEventListener("blur", function () {
+        hide("left", true);
+        hide("right", true);
+    });
+    window.addEventListener("resize", function () {
+        hide("left", true);
+        hide("right", true);
+    });
+    document.addEventListener("mouseleave", function () {
+        hide("left", true);
+        hide("right", true);
+    });
+})();
+</code></pre>
+<p>几个细节：移动端（body--mobile）不生效；弹出对话框、块悬浮窗、右键菜单，或者按住鼠标拖拽的时候会立刻收回，不挡视线；图标 tooltip 出现时不做边缘判断，避免反复抖动。</p>
+</article>]]></description>
+</item>
+<item>
+<title>[js] 反链面板里单击直接打开文档</title>
+<link>https://ld246.com/article/1797932009572</link>
+<guid isPermaLink="false">4e4eb2eeaf03ddc0c097f692c35f15023b7e4a66</guid>
+<pubDate>Tue, 22 Dec 2026 09:33:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797932009572">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797932009572">
+<p>反链面板里的条目，点一下不是打开目标文档，得点它右边那个小图标，或者按住 Ctrl 再点。我把文件树的习惯带过来，回回点错。</p>
+<p>这段 JS 只改反链面板里的单击：单击直接打开文档，展开/收起那个箭头照旧原生，带 Ctrl、Shift、Alt、Cmd 的点击也全部走原生不动。</p>
+<p>做法是拦下 click 之后，把 window.siyuan.ctrlIsPressed 临时设成 true，再给那个 li 重发一个 click，让树组件自己走「Ctrl 点击打开文档」的分支，dispatch 完立刻复位。所以打开方式、页签行为都是思源自己的逻辑，没有我自己拼的跳转。</p>
+<pre><code class="language-js">(() =&gt; {
+  if (window.__backlinkDirectOpen) return;
+  window.__backlinkDirectOpen = true;
+
+  const PANEL_LI = '.sy__backlink li.b3-list-item[data-node-id]';
+
+  document.addEventListener('click', (e) =&gt; {
+    if (e.__backlinkFake) return;                         // 自己重发的事件，放行
+    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return; // 一切带辅助键的保持原生
+    if (e.button !== 0) return;
+
+    const li = e.target.closest(PANEL_LI);
+    if (!li) return;
+
+    // 展开箭头保持原生展开/收起
+    if (e.target.closest('.b3-list-item__toggle')) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    const siyuan = window.siyuan;
+    if (!siyuan) return;
+
+    // 伪装 Ctrl 已按下，让 Tree 的 ctrlClick 打开文档
+    siyuan.ctrlIsPressed = true;
+    const fake = new MouseEvent('click', {
+      bubbles: true, cancelable: true, view: window, button: 0,
+    });
+    fake.__backlinkFake = true;                           // 防止递归进入本逻辑
+    li.dispatchEvent(fake);
+    siyuan.ctrlIsPressed = false;                         // dispatch 同步执行完再复位
+  }, true);
+})();
+</code></pre>
+<p>有个 __backlinkFake 标记，防止重发的事件又绕回这段逻辑里递归。</p>
+</article>]]></description>
+</item>
 <item>
 <title>远程连接服务器，或许让 Agent 在关闭客户端后继续运行</title>
 <link>https://ld246.com/article/1797928185274</link>

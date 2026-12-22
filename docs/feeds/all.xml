@@ -5,15 +5,904 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/all.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 09:11:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:25:51 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/all.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>链接面板：查询与视图正交</title>
+<link>https://ld246.com/article/1797935122173</link>
+<guid isPermaLink="false">123133892bfe678218c3c642455df0c12aee7b48</guid>
+<pubDate>Tue, 22 Dec 2026 10:25:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797935122173">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797935122173">
+<p>右下角侧栏里的<strong>查询面板</strong>：查询与视图正交——查询决定「看什么」，视图决定「怎么看」。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>大多数反链面板把「查询」和「展示」焊死在一起。这里把两者正交化：查询（反链 / 标签 / 自定义 SQL）只负责给出块 ID 集合，视图（列表 / 表格 / 看板）只负责渲染，于是任意查询都能用任意视图看，加一种新视图也不需要改查询。</p>
+<h2 id="用法">用法</h2>
+<ol>
+<li>打开右下角侧栏的「链接面板」</li>
+<li>在顶部选择查询类型与视图类型</li>
+<li>需要复杂条件时切到自定义 SQL，写完后回车执行</li>
+</ol>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-link-panel</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-link-panel" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-link-panel</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>合并拆分：块 ID 不变的文档搬家</title>
+<link>https://ld246.com/article/1797934575508</link>
+<guid isPermaLink="false">749d7b9d4f01eb7496b889661fb529887ef806b7</guid>
+<pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934575508">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934575508">
+<p>思源笔记插件：整篇文档合并到另一文档、标题/列表项拆分为新文档、文档引用并回当前文档，删除时可在原生确认框里选择把引用转为纯文本、清理独占附件——<strong>块 ID 全程不变，引用自动跟随，操作可完整撤销</strong>。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>拆并文档最常见的坑是「块 ID 变了，引用全断」。所以这里所有操作都以块 ID 为不变量：内容搬移保留 ID，指向原来的引用自动改写指向新位置，子文档跟着搬家，原文档进回收站，整套操作还能一键撤销。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>当前文档的顶层块按<strong>原 ID</strong> 移入目标文档，并在末尾插入源文档标题</li>
+<li><strong>子文档随迁</strong>：源文档的子文档（含孙文档）整体转为<strong>目标文档的子文档</strong>，ID 不变、引用不断</li>
+<li>指向源文档的引用改写为指向<strong>目标文档</strong></li>
+<li>源文档移入回收站（可恢复）</li>
+<li><strong>可一键撤销</strong>：命令面板 →「撤销上次操作」，块回到原文档、引用改回、子文档归位、原文档回到原位置</li>
+<li>标题或列表项及其内容转为新文档（作为当前文档的子文档），内核复用原块 ID 作为新文档 ID</li>
+<li>原位置留下<strong>同级别</strong>的块引用，列表项会保持原有的有序 / 任务 / 无序类型</li>
+<li>列表项里 → 整行<strong>加粗</strong>（不转标题），内容紧随其后，仍在同一个列表项里</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-merge-split</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-merge-split" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-merge-split</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>KOReader 标注同步进思源</title>
+<link>https://ld246.com/article/1797934568624</link>
+<guid isPermaLink="false">429a5ffe2400002b5a57b29ebd0e4175f30a7be7</guid>
+<pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934568624">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934568624">
+<p>把 WebDAV（例如坚果云）上 KOReader 的 <code>*.sdr/metadata.*.lua</code> 书籍标注，单向下拉同步成思源文档。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>阅读器里的高亮如果只能留在阅读器里，就永远不会被再次引用。插件只做单向、只追加的同步：读 WebDAV 上 KOReader 的 metadata，把标注写成带 custom-key 的引用块，重复同步只补新增，远端删除也不会删掉你写过的内容——同步工具不该有「删除」这种不可逆的默认行为。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>插件加载后 60 秒自动同步一次（静默，仅在有新增或失败时提示）；</li>
+<li>顶栏刷新按钮，或命令面板「同步 KOReader 标注」：立即同步一次；</li>
+<li>设置面板内「立即同步」「清空同步记录」。</li>
+<li><strong>自动同步</strong>：插件加载后 60 秒执行一次（可在设置里关闭）。</li>
+<li><strong>避让思源同步</strong>：所有同步（自动与手动）开始前都会先检查思源笔记是否正在同步；若正在同步，则延后 10 秒重试，直到思源空闲。插件通过内核推送通道（<code>/ws</code>）监听 <code>syncing</code> 事件判断状态，因此无需轮询。</li>
+<li>手动同步同样避让；思源长时间同步时，插件最多等待 10 分钟后仍会继续执行。</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-koreader-sync</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-koreader-sync" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-koreader-sync</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>块发布：把块发成微博 / 即刻动态</title>
+<link>https://ld246.com/article/1797934561859</link>
+<guid isPermaLink="false">4c4e5ca79805df654d4b178c888d962af06a58a0</guid>
+<pubDate>Tue, 22 Dec 2026 10:16:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934561859">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934561859">
+<p>在思源笔记的<strong>块标菜单</strong>里把块（含子块，文档块即整篇）作为一条短动态发布到<strong>微博</strong>和<strong>即刻</strong>。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>在思源里写完一段，想发到社交平台时最大的摩擦是「再复制一遍、再手工排版一遍」。插件在块标菜单里就地完成采集 → 排版 → 上传图片 → 发布，并把每个平台的限制（字数、图片数、话题语法）做进渲染层，而不是让你自己数着字数裁。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>块标菜单 →「发布动态…」，文档标题图标菜单 →「发布整篇…」</li>
+<li>标题块自动展开成整节（标题本身 + 到下一个同级/更高级标题之前的所有块）</li>
+<li>多选块自动去重，父块被选中时子块不重复计入</li>
+<li>文档渲染结果转成适合社交平台的纯文本：表格/公式/代码块/嵌入内容按平台能力降级，并给出简化统计</li>
+<li>图片自动上传（微博图床 / 即刻七牛直传）</li>
+<li>发送前可在面板里改文案、开关「双链转标签」、删图</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-plugin-block-share</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-plugin-block-share" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-plugin-block-share</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>AI 翻译：读到哪译到哪</title>
+<link>https://ld246.com/article/1797934555060</link>
+<guid isPermaLink="false">e5c0c1382e325873dc00a6b6e8a27969978fae0d</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934555060">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934555060">
+<p>块级沉浸式翻译：译文紧跟在原文块下方，与原文同排版、仅颜色更淡。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>翻译应该「读到哪译到哪」，而不是把整篇内容丢给外部服务。插件调用你在思源「设置 → AI」里已经配好的引擎，原文一个字不动，译文以独立块呈现、随时可撤；免费引擎作为兜底，不需要额外申请任何第三方翻译密钥。</p>
+<h2 id="用法">用法</h2>
+<p><strong>顶栏按钮</strong>（移动端在「更多 → 扩展」）点击弹出菜单<br/>
+<strong>块标菜单</strong>：右键块标 → 「翻译此块」，只翻译选中的块。<br/>
+<strong>命令面板</strong>：翻译当前文档、清除译文。</p>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>siyuan-ai-translate</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fsiyuan-ai-translate" rel="nofollow ugc" target="_blank">https://github.com/enneaa/siyuan-ai-translate</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>思源里的 RSS 阅读器</title>
+<link>https://ld246.com/article/1797934548317</link>
+<guid isPermaLink="false">a9cdb3c045bd8059b9bef00a2074d992c9c635ff</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934548317">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934548317">
+<p>在思源侧栏中阅读 RSS / Atom 订阅，并把文章一键保存为笔记文档的思源前端插件。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>它不打算做第二个阅读器，而是把 RSS 当成「素材入口」：订阅、正文、翻译、稍后读都在面板里完成，一键落成思源文档才是终点。存储上按订阅源拆文件、按条数分片，让多端同步的冲突粒度降到「单个源、单篇正文」，而不是整表互相覆盖。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>左侧竖栏注册 <code>九木阅读</code> 面板，仿原生文档树样式</li>
+<li>根层是筛选（所有 / 收藏）与「文件夹 → 订阅源」两级树</li>
+<li>点击任一节点，在同一面板内切换到文章列表视图</li>
+<li>文章列表支持「全部 / 未读 / 已读」三态筛选、搜索（标题 / 来源 / 正文）与日期分组</li>
+<li>点击文章：抓取正文 → 转成 Markdown → 在指定笔记本下新建文档 → 在编辑区打开</li>
+<li>文件夹 / 订阅源的添加、重命名、删除、移动，全部在面板内完成</li>
+<li>订阅源多选：长按订阅源或从「更多」菜单进入，可批量标记已读/未读、批量收藏、批量移动、批量删除</li>
+<li>文章多选：长按文章进入，可批量标记已读/未读、批量收藏、批量删除</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>rss-reader</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Frss-reader" rel="nofollow ugc" target="_blank">https://github.com/enneaa/rss-reader</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>把移动端「更多」页面搬进侧栏</title>
+<link>https://ld246.com/article/1797934541400</link>
+<guid isPermaLink="false">20613c075b4e5745544a31c65334444af00caaca</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934541400">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934541400">
+<p>在侧栏中显示移动端「更多」页面，并提供一条打开该侧栏的命令。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>移动端「更多」是全屏页面，横屏、平板上频繁进出很打断。插件把这个页面原样搬进侧栏，只做容器、不复制内容：内核以后改了这个页面，插件不需要跟着改，也不会出现两份不一致的实现。</p>
+<h2 id="用法">用法</h2>
+<ol>
+<li>安装并启用插件（要求思源 3.9.0 及以上）。</li>
+<li>移动端：打开右侧侧栏，点击顶部页签栏中的原子图标。</li>
+<li>桌面端：在右侧停靠栏中点击原子图标，或在命令面板中执行「更多侧栏: 打开「更多」侧栏」。</li>
+<li>Docker 部署：在浏览器打开思源的 Web 界面即可使用（前端为 browser-desktop / browser-mobile，行为与桌面浏览器一致）；在容器内安装插件后，同样在右侧停靠栏点击原子图标或执行上述命令。</li>
+</ol>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>mobile-more-sidebar</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fmobile-more-sidebar" rel="nofollow ugc" target="_blank">https://github.com/enneaa/mobile-more-sidebar</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>移动端桌面风格面包屑</title>
+<link>https://ld246.com/article/1797934533656</link>
+<guid isPermaLink="false">a52764217c9e7c1f3154fc93d47342de4a791e80</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934533656">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934533656">
+<p>在思源移动端恢复桌面端的一行式面包屑路径条。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>移动端为了省空间砍掉了面包屑，但在长文档里「我现在在哪一层」往往比省出那一行更重要。插件不接管内核渲染，只按内核同一套规则重建一行路径，并复用原生的菜单、键盘与聚焦行为——避免出现「看着一样、用起来不一样」的割裂感。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>顶部一行显示当前块的路径；全局面包屑关闭时首项只显示文档图标（与桌面端一致）</li>
+<li>长路径自动逐项省略并横向滚动定位到当前项</li>
+<li>点击路径项：调用插件 API <code>openMobileFileById</code> 直接聚焦/缩放到目标块；笔记本/父文档项交给内核自身的点击处理</li>
+<li>点击箭头：展开该项的下级块/文档菜单</li>
+<li>全局面包屑的笔记本项/父文档箭头：展开子文档列表（分页 + 懒加载），父文档名称点击直接打开该文档</li>
+<li>路径条就绪后隐藏移动端原有的「面包屑」按钮与「退出聚焦」按钮</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>mobile-breadcrumb-bar</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fmobile-breadcrumb-bar" rel="nofollow ugc" target="_blank">https://github.com/enneaa/mobile-breadcrumb-bar</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>动态面板：置顶 + 首块双链长出的目录树 + 规则桶</title>
+<link>https://ld246.com/article/1797934526848</link>
+<guid isPermaLink="false">28e6e8c9903f6871e61161252b68cc954f51edfd</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934526848">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934526848">
+<p>用「文档第一个块里的双链」当父级，在左侧栏生成一棵虚拟目录树。一个文档可以写多个双链，于是同时挂在多个父级下（多父级），文件本身不必移动。</p>
+<p>子文档有两种来源，<strong>同等对待</strong>：文档第一个块里的双链引用，以及文档树里的目录子文档（按 <code>hpath</code> 层级）。展开任意节点时两者合并显示、统一排序、去重；引用以双链为准，目录关系只读不写入。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>思源的文档树是「按文件长出来的」，但很多人的知识其实是「按引用长出来的」——真正需要看的是「这篇文档被我置顶了吗」「它下面挂着哪些文档」。这个面板不新建任何数据结构，只读既有信息（置顶标记、每篇文档首块里的双链、以及你写的规则），把已有关系投影成一个动态视图，所以不需要维护第二份目录，也不会和文档树打架。</p>
+<h2 id="用法">用法</h2>
+<ol>
+<li>启用插件后，左侧栏底部出现「抽象目录」面板（在原生文件树下方，可拖动分隔条）。</li>
+<li>点三角展开/收起，点标题打开文档；顶部可搜索、刷新、全部折叠。</li>
+<li>右键节点：打开、在此新建子文档、复制 ID、刷新。</li>
+<li>把节点拖到另一个节点上：把它在该父级下的归属改为目标节点（会改写被拖文档第一个块里的那条双链，写前有确认）。</li>
+</ol>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>abstract-tree</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Fabstract-tree" rel="nofollow ugc" target="_blank">https://github.com/enneaa/abstract-tree</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>浮墨快记：一句话记进当天的浮动笔记</title>
+<link>https://ld246.com/article/1797934514886</link>
+<guid isPermaLink="false">ecf35fe8be9f0f380f1326c39da7cea64d33b205</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797934514886">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797934514886">
+<p>快速向「浮墨」文档记录。</p>
+<h2 id="设计理念">设计理念</h2>
+<p>「记录」这件事只有在足够快的时候才会被用起来。插件把「打开文档 → 翻到今天 → 建标题 → 写一条」压缩成一次输入：你在内嵌编辑器里写完就是一条记录，格式仍由思源自己负责，插件不发明新的存储格式，也不会把内容放进第三方服务。</p>
+<h2 id="用法">用法</h2>
+<ul>
+<li>换行是软换行，不会拆成多条记录</li>
+<li>空行保留为段落分隔</li>
+<li><code>/</code> 触发 slash 命令（标题、列表、引述、代码块等）</li>
+<li><code>**加粗**</code>、<code>*斜体*</code>、<code>~~删除线~~</code>、<code>==高亮==</code> 等行内格式</li>
+<li>缩进嵌套列表</li>
+<li>工具栏：加粗/斜体/下划线/删除线/高亮/行内代码/上下标/链接/块引用/标签/表情</li>
+</ul>
+<h2 id="安装">安装</h2>
+<ol>
+<li>思源 → 设置 → 集市 → 插件，搜索 <code>fomo</code>；</li>
+<li>或从 GitHub Release 下载 <code>package.zip</code> 手动安装。</li>
+</ol>
+<p>仓库：<a href="https://ld246.com/forward?goto=https%3A%2F%2Fgithub.com%2Fenneaa%2Ffomo" rel="nofollow ugc" target="_blank">https://github.com/enneaa/fomo</a></p>
+<p>有问题或想要新功能，欢迎在仓库提 issue，顺手点个 Star 更好。</p>
+</article>]]></description>
+</item>
+<item>
+<title>创新驱动必须主动为之</title>
+<link>https://h.xinhuaxmt.com/vh512/share/13430310?docid=13430310&amp;newstype=1001&amp;d=1352965</link>
+<guid isPermaLink="false">c31bb9f63fd7c3235575412f18dfd0fbab0df00a</guid>
+<pubDate>Tue, 22 Dec 2026 09:49:15 +0000</pubDate>
+<source url="https://h.xinhuaxmt.com/vh512/share/13430310?docid=13430310&amp;newstype=1001&amp;d=1352965">澎湃新闻</source>
+<description><![CDATA[<p>中国政库 · 新华社 · 2026-12-22 17:49</p><p>（原文为外部链接，正文请点“在浏览器中打开”查看）</p>]]></description>
+</item>
+<item>
+<title>应对雨雪冰冻天气 各地多举措保“菜篮子”供给</title>
+<link>https://news.cctv.com/2026/12/21/ARTIs5vm7GGhn5pzE4HkhJdG261221.shtml</link>
+<guid isPermaLink="false">2a08246c7d5aa4776b88a925d6a3e328d9e95963</guid>
+<pubDate>Tue, 22 Dec 2026 09:48:49 +0000</pubDate>
+<source url="https://news.cctv.com/2026/12/21/ARTIs5vm7GGhn5pzE4HkhJdG261221.shtml">澎湃新闻</source>
+<description><![CDATA[<p>中国政库 · 央视网 · 2026-12-22 17:48</p><p>446559f5225d447daa7322f15aaf6a7f,0,1,16:9,newPlayer 央视网消息 （新闻联播）：从蔬菜生产基地到各大农贸市场、商超，各地各部门全力应对雨雪冰冻天气带来的不利影响，多举措保障百姓“菜篮子”供给丰富、量足价稳。 寒潮冰雪天气，蔬菜生产基地面临考验。各地提前部署，做好蔬菜防冻，稳住生产供给。 安徽是长三角地区重要的蔬菜输出地之一，当地利用农用无人机对蔬菜大棚进行吹雪清扫，确保设施安全；庐江县对8300多亩不同蔬菜品种分类施策，采用地膜覆盖、拱棚增温等方式防寒管护。 在南京江宁区的蔬菜保供基地，1200亩的蔬菜大棚加紧控温保鲜。 从南方到北方，各大农贸市场采取措施，保证货源稳定和物流畅通。 湖北荆州的两湖市场是华中地区农产品集散枢纽，承担着北菜南运、南果北运的功能。连日来，当地在协调疏通配送通道的同时，储备的蔬菜量比平时超出两倍以上，以保证快速向周边商超、农贸市场调拨补给。 东北地区冬季绿叶菜减少，南菜北运是鲜菜供应的重要渠道。黑龙江、辽宁等地采取多种方式储存鲜菜，保障鲜菜流通和市场供应。在气温已是零下30摄氏度的黑龙江黑河，蔬菜恒温储备库里，电锅炉持续供热，恒温保鲜设备精准运行，确保果蔬持续保鲜。辽宁的东北新发地农产品批发市场，提前对接云南、山东等蔬菜产区，加大了耐储存菜的调运和储备。目前，蔬菜储备稳定在6000吨左右，可满足周边城市一周左右的应急供应。 &#x27; 编辑：谢博韬 责任编辑：刘亮</p>]]></description>
+</item>
+<item>
+<title>新闻1+1丨涨养老金 稳房地产 明年经济的确定性！</title>
+<link>https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=6051058894417923454&amp;t=1797876006160&amp;toc_style_id=feeds_default&amp;share_to=copy_url&amp;track_id=51b20141-73f0-4127-a6a0-a3624dba1a13</link>
+<guid isPermaLink="false">f52dabb6ae8f5a681bc87f53bd75f99bbff8dcf2</guid>
+<pubDate>Tue, 22 Dec 2026 09:48:34 +0000</pubDate>
+<source url="https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=6051058894417923454&amp;t=1797876006160&amp;toc_style_id=feeds_default&amp;share_to=copy_url&amp;track_id=51b20141-73f0-4127-a6a0-a3624dba1a13">澎湃新闻</source>
+<description><![CDATA[<p>中国政库 · 央视新闻 · 2026-12-22 17:48</p><p>（原文为外部链接，正文请点“在浏览器中打开”查看）</p>]]></description>
+</item>
+<item>
+<title>北戴河：候鸟的天然栖息地</title>
+<link>https://ckxxapp.ckxx.net/pages/2026/12/22/b3ebdfe30e3a484389d0ec4a469eb365.html</link>
+<guid isPermaLink="false">bc03bfa068872cb6243e34f701c55090ea6f6c51</guid>
+<pubDate>Tue, 22 Dec 2026 09:48:27 +0000</pubDate>
+<source url="https://ckxxapp.ckxx.net/pages/2026/12/22/b3ebdfe30e3a484389d0ec4a469eb365.html">参考消息-精选</source>
+<description><![CDATA[<p>产经 · 2026-12-22 17:48</p><p style="text-indent: 2em; text-align: left;">每年秋季，秦皇岛的湿地都会成为一道天然风景线，数以千计的候鸟在此觅食、休憩，随后继续飞往澳大利亚和新西兰。</p><p style="text-indent: 2em; text-align: left;">鸟鸣声、海浪声与广阔的滩涂植被交织在一起，使中国河北省秦皇岛市的北戴河湿地成为秋季一道引人注目的自然景观。这里成为数千只候鸟的临时栖息地，它们在此寻找食物、休养生息，为跨越多个大陆的漫长迁徙旅程积蓄力量。</p><p style="text-indent: 2em; text-align: left;">这条迁徙路线被认为是全球主要的候鸟迁徙通道之一。凭借优越的地理位置，北戴河湿地成为众多候鸟南迁途中的重要驿站，来自北方的候鸟在此停歇，随后继续飞往澳大利亚、新西兰等地。</p><p style="text-indent: 2em; text-align: left;">每年9月初至11月中旬，大量候鸟飞越山脉与海洋，陆续抵达这里。蔚蓝的大海、广阔的滩涂与成群的候鸟交相辉映，展现出中国这一地区丰富的生物多样性。</p><p style="text-indent: 2em; text-align: left;">其中，鸽子窝潮滩湿地尤为引人注目，每逢春秋两季，这里都会上演“万鸟临海”的壮观景象。</p><p style="text-indent: 2em; text-align: left;">然而，生态保护并不局限于守护自然栖息地。在一处获救鸟类康复适应区，灰兀鹫、东方白鹳、苍鹭和斑头雁等鸟类在这里接受照料与训练，为重返自然栖息地做好准备。该区域拥有近4万平方米的半封闭式自然环境。</p><p style="text-indent: 2em; text-align: left;">与过去救助后立即放归的方式不同，如今，康复后的鸟类需要经过4至5个月的适应性训练。在此期间，它们练习飞行、恢复野外生存本能，从而提高重返自然后的生存几率。</p><p style="text-indent: 2em; text-align: left;">这些举措展现了秦皇岛如何将生物多样性保护与生态旅游发展相结合，使湿地成为吸引世界各地游客和专家前来探访的自然瑰宝。（推广）</p>]]></description>
+</item>
+<item>
+<title>中铁山桥：以悠久经验推动中国铁路创新</title>
+<link>https://ckxxapp.ckxx.net/pages/2026/12/22/05bb90c851b54fa58835850be1b30c9a.html</link>
+<guid isPermaLink="false">722f4878e19943738775f766434d591f1d8a6e90</guid>
+<pubDate>Tue, 22 Dec 2026 09:48:27 +0000</pubDate>
+<source url="https://ckxxapp.ckxx.net/pages/2026/12/22/05bb90c851b54fa58835850be1b30c9a.html">参考消息-精选</source>
+<description><![CDATA[<p>产经 · 2026-12-22 17:48</p><p style="text-align: center;"><img src="https://ckxxapp.ckxx.net/upload/news/image/2026/12/22/3e19ebbd28e74191ba22bd59e1a8574c.jpg" class="uedito-cusimg paste-img"></p><p style="text-indent: 2em; text-align: left;"><strong>中铁山桥推动中国铁路创新</strong></p><p style="text-indent: 2em; text-align: left;">中铁山桥集团（中国铁路山海关桥梁集团有限公司，China Railway Shanhaiguan Bridge Group Co., Ltd.）因参与港珠澳大桥等超级工程、并为高速列车制造部件而闻名，它把工业经验、技术创新与国际化扩张结合在一起——而当下，中国工程技术在世界大型基础设施项目中的存在感正不断提升。</p><p style="text-indent: 2em; text-align: left;"><strong>1.一个多世纪的历史</strong></p><p style="text-indent: 2em; text-align: left;">在中国工业化进程中，一些企业始终与国家基础设施的转型紧密相伴。中铁山桥集团有限公司前身成立于1894年，现为中国中铁高新工业股份有限公司的核心成员企业。一个多世纪以来，公司参与了连接国内各地区的桥梁、铁路和交通系统的建设。</p><p style="text-indent: 2em; text-align: left;">这家企业在中国被称为“钢桥的摇篮”和“道岔的故乡”，这一称号概括了它的两大专长领域：桥梁钢结构，以及使列车能够从一条轨道驶入另一条轨道的道岔装置。据公司提供的数据，中铁山桥已建造3200多座桥梁。其业绩包括中国基础设施领域的标志性工程，如武汉长江大桥、南京长江大桥、苏通大桥、大胜关大桥、沪苏通大桥和平潭海峡公铁两用大桥。公司还参与了两项当代重大工程：港珠澳大桥和深中通道，它们属于中国改善城市与战略性经济区域之间连通性努力的一部分。</p><p style="text-indent: 2em; text-align: left;"><strong>2.大型结构</strong></p><p style="text-indent: 2em; text-align: left;">中铁山桥的发展并不限于桥梁。自制造出中国第一组铁路道岔以来，公司不断扩大生产，以满足日益延伸、日益多样化的铁路网需求。</p><p style="text-indent: 2em; text-align: left;">道岔是铁路基础设施的关键部件：它使列车能够从一条线路转入另一条线路，对线路的运行、安全和运能具有决定性影响。其设计与制造需要工业精度、机械强度和严格的质量控制，在高速铁路通道上尤其如此。公司生产用于常规铁路、重载货运线路、高速铁路网、地铁、轻轨和有轨电车的道岔。其产品应用于中国重要铁路通道，包括京沪线、京广线、哈大线、沪昆线和兰新线。据公司介绍，中铁山桥开发了适用于时速160至350公里线路的部件。其产品中较为突出的是被标为62型的道岔，设计适用于时速350公里及以下的线路。</p><p style="text-align: center;"><img src="https://ckxxapp.ckxx.net/upload/news/image/2026/12/22/7c8da78b1a4d46759b69fcaf9ca99731.jpg" class="uedito-cusimg paste-img" style="text-align: center; white-space: normal;"></p><p style="text-indent: 2em; text-align: left;"><strong>中铁山桥集团正把目光投向拉美市场</strong></p><p style="text-indent: 2em; text-align: left;"><strong>3.在国际市场上的持续影响力</strong></p><p style="text-indent: 2em; text-align: left;">海外扩张是中铁山桥业务的另一条主线，其产品以CRSBG品牌出口到五大洲30多个国家和地区。公司拥有与钢结构和铁路部件制造相关的多项国际认证，包括美国铁路协会（AAR）、美国钢结构协会（AISC）、加拿大焊接局（CWB）的认证，以及适用于铁路产品和金属结构的欧洲标准。</p><p style="text-indent: 2em; text-align: left;"><strong>4.智能制造</strong></p><p style="text-indent: 2em; text-align: left;">尽管历史悠久，中铁山桥仍希望通过在生产过程中引入新技术来保持自身地位。中铁山桥的道岔垫板智能生产线集成了激光切割设备、自动化物流小车、打标系统、数控加工和自动化焊接。该生产线能够协调不同生产环节，并记录制造过程的信息。</p><p style="text-indent: 2em; text-align: left;">自动化在铁路部件制造中尤为重要，因为尺寸上的微小偏差就可能影响装配、运行和零件寿命。数字化设备的集成可以统一作业标准、减少对特定手工技能的依赖，并加强对质量的控制。</p><p style="text-indent: 2em; text-align: left;">公司的技术发展还依托专门的研究机构。公司设有道岔设计研究院、钢结构技术研究院和博士后科研工作站，以及一个国家认定的企业技术中心。研发、制造与自动化的结合，是中国工业更大趋势的一部分：从大规模生产迈向技术含量更高、创新能力更强的模式。对于一家专事复杂基础设施的企业而言，这一进程可能对保持国内和国际市场的竞争力具有决定意义。</p><p style="text-indent: 2em; text-align: left;"><strong>5.工业遗产与新能力</strong></p><p style="text-indent: 2em; text-align: left;">公司的历史也可以通过其工业遗产来了解。在厂区内，公司保存并展出各类设备，从中可以看到中国金属结构制造演进的各个阶段。其国际化历程为分析中国企业参与拉美基础设施建设所带来的机遇与挑战提供了素材。（推广）</p>]]></description>
+</item>
+<item>
+<title>在长城、海风与人心的脉动之间：一次深入秦皇岛的灵魂旅程</title>
+<link>https://ckxxapp.ckxx.net/pages/2026/12/22/ddd6e2086c8f4586a7ebac2790bfe3a9.html</link>
+<guid isPermaLink="false">3ad435fd4e15dcbe80111fc1964f221e20139aab</guid>
+<pubDate>Tue, 22 Dec 2026 09:48:26 +0000</pubDate>
+<source url="https://ckxxapp.ckxx.net/pages/2026/12/22/ddd6e2086c8f4586a7ebac2790bfe3a9.html">参考消息-精选</source>
+<description><![CDATA[<p>产经 · 2026-12-22 17:48</p><p style="text-indent: 2em; text-align: left;">河北秦皇岛是一片迷人的土地：山与海仿佛在此相拥，为数千年的历史、鲜活的文化和环境治理的前沿实践提供依托。</p><p style="text-indent: 2em; text-align: left;">这座城市位于河北省东北部，北倚燕山，南临渤海，下辖海港区、山海关区、北戴河区、抚宁区以及昌黎县、卢龙县、青龙县，拥有丰厚独特的人文底蕴。走在它的街头、与它的市民交谈、亲身见证它的日常，是一次独一无二的发现之旅。</p><p style="text-indent: 2em; text-align: left;"><strong>1.传统的脉搏：触摸与感受非物质文化遗产</strong></p><p style="text-indent: 2em; text-align: left;">在秦皇岛一个汇聚全市非物质文化遗产资源的空间里，整合了10个主要类别和18个代表性项目，涵盖从传统技艺到民间造型艺术。</p><p style="text-indent: 2em; text-align: left;">这座城市不只让人观看展览，还打造了一种互动式、教学式的模式：参观者可以观看、触摸、感受并亲手实践这些技艺。这是一个融科普与手工实践于一体的活态空间。</p><p style="text-indent: 2em; text-align: left;"><strong>2.山海关：“天下第一关”的雄伟</strong></p><p style="text-indent: 2em; text-align: left;">山海关在历史上被称为“天下第一关”。这处防御工事是明代长城东端的核心节点，也是中国最具标志性的关隘之一。凝望其雄伟的建筑，便与千年的边塞军事文化和古城记忆相连，也能体会到长城在中华民族认同中所承担的战略与精神作用。</p><p style="text-indent: 2em; text-align: left;"><strong>3.如是海：旅游、海滩与康养的前沿</strong></p><p style="text-indent: 2em; text-align: left;">与城墙的古韵形成鲜明对照的，是秦皇岛如是海旅游度假区的现代风貌，该度假区是中国北方高品质滨海休闲的核心区域，拥有诗意滨海风光，配套休闲康养服务，是文旅与康养产业融合发展的示范样本。</p><p style="text-indent: 2em; text-align: left;"><strong>4.绿色发展的交响：鸽子窝湿地</strong></p><p style="text-indent: 2em; text-align: left;">走进鸽子窝海滩潮间带湿地，秦皇岛的生态保护理念由此清晰展现。这里是中国最大的城市湿地之一，也是世界四大候鸟观赏站之一。春秋两季在自然栖息地观赏“万鸟临海”的壮观景象，是对自然之美的一次动人诠释。这片环境不仅守护着生态系统，也是这座城市践行绿色发展模式与生态保护最有力的见证。（推广）</p>]]></description>
+</item>
+<item>
+<title>中信戴卡：中国汽车零部件领军企业及其拉美视野</title>
+<link>https://ckxxapp.ckxx.net/pages/2026/12/22/5e5657ff6ecd47d391a3b58f38bfdae1.html</link>
+<guid isPermaLink="false">9f56111670b4bad98f6fd9926e5606a383fc96be</guid>
+<pubDate>Tue, 22 Dec 2026 09:48:25 +0000</pubDate>
+<source url="https://ckxxapp.ckxx.net/pages/2026/12/22/5e5657ff6ecd47d391a3b58f38bfdae1.html">参考消息-精选</source>
+<description><![CDATA[<p>产经 · 2026-12-22 17:48</p><p style="text-align: center;"><img src="https://ckxxapp.ckxx.net/upload/news/image/2026/12/22/2f504821ac1e4b89809b72eaf44cb62b.jpg" class="uedito-cusimg paste-img"></p><p style="text-indent: 2em; text-align: left;"><strong>中国汽车零部件巨头</strong></p><p style="text-indent: 2em; text-align: left;">中信戴卡是中国汽车零部件工业走向国际市场的代表性成果之一。公司在多个大洲布局生产网络，其中包括墨西哥的一家工厂，因而成为观察汽车业转型给拉美带来何种机遇与挑战的一个典型样本。</p><p style="text-indent: 2em; text-align: left;">中信戴卡于1988年由中信集团投资创立，是中国大陆第一家铝合金车轮制造企业。此后，公司通过扩大产能、开展产业联盟以及在海外设厂，确立了其全球供应商的地位。</p><p style="text-indent: 2em; text-align: left;">据公司公开数据，其铝合金车轮的产量和销量已连续18年位居全球第一。在全球汽车零部件百强企业中排名第36位。其生产规模体现为一个由30多个产业基地组成的网络，以及为200多家整车企业供货。</p><p style="text-align: center;"><img src="https://ckxxapp.ckxx.net/upload/news/image/2026/12/22/3df3e8881baf49d6806125f5e2d49964.jpg" class="uedito-cusimg paste-img" style="text-align: center; white-space: normal;"></p><p style="text-indent: 2em; text-align: left;"><strong>国际化战略</strong></p><p style="text-indent: 2em; text-align: left;">中信戴卡的扩张遵循的是一种将制造、研发与贴近不同地区客户结合起来的战略。其工厂分布在中国、美国、德国、墨西哥、摩洛哥和捷克等国，研发网络则包括设在中国、欧洲、美国、日本和非洲等地区的十个研发中心。</p><p style="text-indent: 2em; text-align: left;">公司拥有1700多名研发人员，每年开发1000多款车轮和200多个铸造件项目。研发网络的架构使其能够按照整车企业的要求调整产品，并在不同时区协调设计与生产活动。</p><p style="text-indent: 2em; text-align: left;">墨西哥在这一网络中占据重要位置。在墨西哥布局，意味着在其他市场建立工业能力，并使生产贴合客户需求。在由国际供应链组织起来的产业中，供应商与整车企业的地理接近，对协调交付、应对需求变化和保持竞争力可能具有决定性作用。对拉美而言，这一模式提供了一个参照，即大型国际供应商正在如何重组其业务。</p><p style="text-indent: 2em; text-align: left;">中信戴卡主要的技术贡献之一与汽车轻量化有关。公司生产的铝制车轮和部件用于减轻汽车各部件的重量，这一特性有助于提升能效，并有利于增加电动汽车的续航里程。其产品线包括底盘部件、控制臂、副车架、驱动系统零件、电池箱体和驱动电机壳体。制造中采用低压铸造、高压铸造、挤压和锻造等工艺，从而生产出适应不同技术要求的零件。公司还开发了镁合金车轮，镁的密度约为铝的三分之二。根据公司提供的数据，通过专门的制造工艺和表面防护处理，这类产品可实现超过15%的减重。</p><p style="text-align: center;"><img src="https://ckxxapp.ckxx.net/upload/news/image/2026/12/22/8339f991125743249d515fac41d8defd.jpg" class="uedito-cusimg paste-img" style="text-align: center; white-space: normal;"></p><p style="text-indent: 2em; text-align: left;"><strong>公司于1988年由中信集团投资创立</strong></p><p style="text-indent: 2em; text-align: left;"><strong>创新与技术</strong></p><p style="text-indent: 2em; text-align: left;">中信戴卡的竞争力并不只依靠产量。公司建立了自己的研发、制造和知识产权能力，使其能够为不同地区的整车企业提供解决方案。据公司资料，公司累计获得8100多项授权专利，其中约700项在境外注册。其研发成果覆盖新材料、制造工艺、智能冶金、数字化和工业装备。此外，其生产线70%以上的主要设备为自主开发，反映出公司为减少对进口设备依赖所做的努力。</p><p style="text-indent: 2em; text-align: left;">公司在创新上的投入还包括可采集行驶中压力、温度、应力和变形信息的智能车轮。其他研发成果还包括降噪系统，以及用于生成行驶中车轮三维图像的数字技术。</p><p style="text-indent: 2em; text-align: left;">对拉美市场而言，这些技术的发展具有现实意义，因为整车企业、经销商和消费者都在适应能效与性能要求更高的汽车。</p><p style="text-indent: 2em; text-align: left;"><strong>可持续生产</strong></p><p style="text-indent: 2em; text-align: left;">降低环境影响是中信戴卡的另一条发展主线。公司在生产全流程中推进节能和减排方案，其技术之一是被称作PVD的物理气相沉积，这是一种镀膜工艺，无需使用传统液体涂料即可获得表面效果。公司还在开发干式涂装工艺，目标是消除制造过程中的挥发性有机物排放。</p><p style="text-indent: 2em; text-align: left;">在一个面临日益严格环保要求的行业中，这些举措具有重要意义。仅靠向电动汽车转型，并不能消除零部件制造带来的影响，因此材料、工业流程和能源消耗同样属于可持续性讨论的组成部分。</p><p style="text-indent: 2em; text-align: left;"><strong>供应链</strong></p><p style="text-indent: 2em; text-align: left;">中信戴卡的发展历程折射出中国工业更广泛的变化，即从主要面向国内市场的生产，转向集制造与技术研发于一体的国际化模式。其在多个大洲的存在，以及为大型整车企业供应部件的能力，反映出中国在全球汽车价值链中的重要性。</p><p style="text-indent: 2em; text-align: left;">对拉美地区来说，真正的课题在于如何善用与国际供应商的贸易和技术关系，培育本土产业能力，并应对交通电动化带来的种种变化。</p><p style="text-indent: 2em; text-align: left;">在这一格局下，衡量该公司对本地区的意义，不应只看其销售的产品数量，还应看其开发的技术能力，以及它所代表的产业变革。整车减重、电动系统部件制造、数字化和生产工艺改进，都是影响整条汽车产业链的趋势。中信戴卡希望借助企业合作、创新和强化生产网络，巩固其国际供应商的地位。（推广）</p>]]></description>
+</item>
+<item>
+<title>华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处：公安机关对37名涉案人员立案侦查，纪检监察机关严肃问责73名公职人员</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34761621</link>
+<guid isPermaLink="false">4c5c9cdfa85ed68644f5dc80b761c2ea0bc892c1</guid>
+<pubDate>Tue, 22 Dec 2026 09:42:09 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34761621">澎湃新闻</source>
+<description><![CDATA[<p>中国政库 · 新华社 · 2026-12-22 17:42</p><p>记者从有关部门获悉，湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大生产安全责任事故发生后，党中央、国务院高度重视，第一时间对抢险救援、善后处置、事故调查等作出部署。经查，该事故是一起发生在群众身边的特别重大生产安全责任事故。长沙、浏阳等地方党委和政府及其有关部门对华盛公司长期存在的违法违规行为放任失管，有关监管执法人员失职渎职，对事故发生均负有责任。湖南省公安机关对涉嫌违法犯罪的37名涉案人员立案侦查。湖南省纪检监察机关、海关纪检监察机构按照干部管理权限，依规依纪依法对事故中涉嫌违纪违法的73名公职人员进行严肃追责问责。</p><p>浏阳市华盛烟花制造燃放有限公司实际控制人胡淼、DING&nbsp;BEI（丁蓓，外籍华人），法定代表人胡正平，股东李定才等37人涉嫌组织他人违章冒险作业罪等犯罪，被公安机关立案侦查并依法采取刑事强制措施。</p><p>湖南省应急管理厅原党委书记、厅长李大剑，浏阳市委原常委、市人民政府原党组成员、副市长李翔，湖南省应急管理厅烟花爆竹安全监督管理处原处长姜洲，湖南省安全生产应急救援指挥中心原副主任雷敏，长沙市应急管理局一级调研员钟才发，浏阳市应急管理局原党委副书记、局长杨海，浏阳市官渡镇平安法治与应急管理办公室原副主任刘永祺等7名公职人员因涉嫌严重违纪违法和职务犯罪，接受纪律审查和监察调查，其中李翔、姜洲、雷敏、钟才发、杨海、刘永祺已移送检察机关依法审查起诉。</p><p>同时，对事故中存在失职失责问题的长沙市、浏阳市、官渡镇党委政府，湖南省应急管理厅，长沙市和浏阳市应急管理、市场监督、自然资源、林业以及星沙海关等部门66名公职人员进行了严肃处理。其中，给予湖南省应急管理厅党委书记、厅长杨昆撤销党内职务、政务撤职处分；给予长沙市委原常委、浏阳市委原书记肖正波撤销党内职务、政务撤职处分；给予湖南省应急管理厅烟花爆竹安全监督管理处副处长欧阳锋撤销党内职务、政务撤职处分；给予湖南省应急管理厅烟花爆竹安全监督管理处副处长石俊党内严重警告（影响期二年）、政务撤职处分；给予湖南省应急管理厅烟花爆竹安全监督管理处四级调研员张春华留党察看一年、政务撤职处分；给予浏阳市文化旅游广电体育局一级主任科员（浏阳市应急管理局原党委委员、副局长）徐志强留党察看一年、政务撤职处分；给予浏阳市关口街道党工委副书记（浏阳市应急管理局原党委委员、应急管理综合行政执法大队原大队长）肖斌留党察看一年、政务撤职处分；给予浏阳市应急管理综合行政执法大队烟花爆竹南区执法中队队员（浏阳市应急管理局行政审批服务科原科长）李旭党内严重警告（影响期二年）、政务撤职处分；给予浏阳市交通运输局一级主任科员（浏阳市官渡镇党委原书记）陈慧娜留党察看二年、政务撤职处分；给予浏阳市委政法委分管日常工作的副书记（浏阳市官渡镇党委原书记）张文初留党察看一年、政务撤职处分。对其他相关责任人，分别给予党纪政务处分。</p><p>事故发生后，湖南省委、省政府高度重视，认真贯彻落实习近平总书记重要指示批示精神和中央领导同志批示要求，积极稳妥做好事故救援和善后处置工作，组织开展严厉打击烟花爆竹非法生产“雷霆”行动，切实保障人民群众生命财产安全。党中央、国务院对事故作出处理决定后，湖南迅速召开省委常委会会议贯彻落实，深入检查反思，深刻汲取教训，严格依规依纪依法做好问责处理工作，深化安全隐患排查整治，压紧压实安全生产责任，抓实抓细安全生产各项工作，坚决防范遏制重特大事故发生，切实维护人民群众生命财产安全和社会大局稳定。</p>]]></description>
+</item>
+<item>
+<title>浮窗切换到新标签页打开时无自动聚焦</title>
+<link>https://ld246.com/article/1797931579300</link>
+<guid isPermaLink="false">62c25a525023d50dd3853e9da93ff52624e8c388</guid>
+<pubDate>Tue, 22 Dec 2026 09:42:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797931579300">链滴社区</source>
+<description><![CDATA[<p>CSMsamuel · 链滴社区</p><article class="vditor-reset article-content" data-author="CSMsamuel" data-link="https://ld246.com/article/1797931579300">
+<video controls="controls" src="https://b3logfile.com/file/2026/12/20261222_172016-uAcXZTJ.mp4" width="100%">浏览器不支持该媒体的播放</video>
+<p>当使用新窗口打开时，会保持聚焦；但如果切换到新标签页打开时则没有聚焦。</p>
+<p>感觉应该是都保持聚焦才是合理的？</p>
+<p>不知道是否可以在设置中进行调整，还是说是本身设计如此。</p>
+</article>]]></description>
+</item>
+<item>
+<title>[js] 把思源的任务图标换成 Logseq 那种方形（附状态选择器）</title>
+<link>https://ld246.com/article/1797932028876</link>
+<guid isPermaLink="false">aba67b21d7d44cd1e9b55f9228f081ae5eba563f</guid>
+<pubDate>Tue, 22 Dec 2026 09:35:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797932028876">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797932028876">
+<p>思源自带的任务标记是个小圆圈打勾，符号一多我就分不清哪个是哪个。后来照 Logseq 的样子改成方形纯色底加白色图标，顺手让点击图标直接弹出状态菜单，用了一阵挺顺手的，放出来。</p>
+<p>现在有这几个状态：待办、进行中、已完成、已取消、疑问、重要、星标、搁置。样式上待办是虚线空框，进行中左半边填充，已完成绿底白勾，取消是描边红叉，剩下的看代码里的图标。</p>
+<p><img alt="mmexport1797932870605.jpg" data-src="https://b3logfile.com/file/2026/12/mmexport1797932870605-BITGqwR.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<h2 id="安装">安装</h2>
+<p>设置 → 外观 → 代码片段 → JS，新建一个，把下面整段粘进去保存，然后刷新界面（Ctrl+R 或者重开窗口）生效。</p>
+<pre><code class="language-js">(function () {
+
+  var TASK_CSS = "/* ===== 任务状态图标（Logseq 方形化风格，适配思源） =====\r\n   状态：待办 进行中 已完成 已取消 疑问 重要 星标 搁置\r\n   风格：纯色方底 + 白色图标；待办虚线空框 · 进行中半填充 · 取消描边X\r\n   前置：思源 设置 → 编辑器 → 自定义任务标记\r\n         添加符号：/  -  ?  !  *  \u003e   （x 内置）\r\n*/\r\n\r\n/* ── 隐藏思源 ::before 字符 ── */\r\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task::before,\r\n.b3-typography .li[data-task] \u003e .protyle-action--task::before {\r\n  display: none !important;\r\n  content: none !important;\r\n}\r\n\r\n/* ── 隐藏 svg 内部原始图形 ── */\r\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task \u003e svg \u003e *,\r\n.b3-typography .li[data-task] \u003e .protyle-action--task \u003e svg \u003e * {\r\n  display: none !important;\r\n}\r\n\r\n/* ── 去掉删除线 ── */\r\n.protyle-wysiwyg .li[data-task] \u003e div[data-node-id].p,\r\n.protyle-wysiwyg .li[data-task] \u003e [contenteditable],\r\n.protyle-wysiwyg .li[data-task] .p,\r\n.b3-typography .li[data-task] \u003e p,\r\n.b3-typography .li[data-task] .p,\r\n.mindmap-view__node.protyle-task--done \u003e .mindmap-view__content \u003e .p {\r\n  text-decoration: none !important;\r\n}\r\n\r\n/* ── 任务图标尺寸（放大） ── */\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task \u003e svg,\n.b3-typography .li[data-task] \u003e .protyle-action--task \u003e svg {\n  width: 1.1em !important;\n  height: 1.1em !important;\n}\n/* ── 兜底：未识别状态统一用待办图标 ── */\n.protyle-wysiwyg .li[data-task] \u003e .protyle-action--task \u003e svg,\n.b3-typography .li[data-task] \u003e .protyle-action--task \u003e svg {\n  background-color: transparent !important;\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhMGE2IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iMyAyLjQiLz48L3N2Zz4=\") !important;\n  background-size: contain !important;\n  background-position: center !important;\n  background-repeat: no-repeat !important;\n  -webkit-mask: none !important;\n  mask: none !important;\n  color: transparent !important;\n}\n/* ── 状态图标 ── */\r\n/* 待办 */\r\n.protyle-wysiwyg .li[data-task=\u0027 \u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027 \u0027],\r\n.b3-typography .li[data-task=\u0027 \u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027 \u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027 \u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027 \u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027 \u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027 \u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhMGE2IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iMyAyLjQiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* / · 进行中 */\r\n.protyle-wysiwyg .li[data-task=\u0027/\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027/\u0027],\r\n.b3-typography .li[data-task=\u0027/\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027/\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027/\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027/\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027/\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027/\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTggM0g4YTUgNSAwIDAgMC01IDV2OGE1IDUgMCAwIDAgNSA1aDRWM0g4eiIgZmlsbD0iI2U1YjU2NyIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U1YjU2NyIgc3Ryb2tlLXdpZHRoPSIxLjciLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* x · 已完成 */\r\n.protyle-wysiwyg .li[data-task=\u0027x\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027x\u0027],\r\n.b3-typography .li[data-task=\u0027x\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027x\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027x\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027x\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027x\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027x\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzBjYjU0ZiIvPjxwYXRoIGQ9Ik03LjYgMTIuNGwzLjEgMy4xIDUuOS02LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* X · 已完成 */\r\n.protyle-wysiwyg .li[data-task=\u0027X\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027X\u0027],\r\n.b3-typography .li[data-task=\u0027X\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027X\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027X\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027X\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027X\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027X\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzBjYjU0ZiIvPjxwYXRoIGQ9Ik03LjYgMTIuNGwzLjEgMy4xIDUuOS02LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* - · 已取消 */\r\n.protyle-wysiwyg .li[data-task=\u0027-\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027-\u0027],\r\n.b3-typography .li[data-task=\u0027-\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027-\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027-\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027-\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027-\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027-\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTQzNzRiIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik04LjggOC44bDYuNCA2LjRNMTUuMiA4LjhsLTYuNCA2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U0Mzc0YiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* ? · 疑问 */\r\n.protyle-wysiwyg .li[data-task=\u0027?\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027?\u0027],\r\n.b3-typography .li[data-task=\u0027?\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027?\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027?\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027?\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027?\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027?\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2U4YjUzYSIvPjxwYXRoIGQ9Ik05LjIgOS4zYTIuOCAyLjggMCAxIDEgMy43IDIuN2MtLjkuMzUtMS40IDEtMS40IDEuOXYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTEuNSIgY3k9IjE3LjMiIHI9IjEuMTUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* ! · 重要 */\r\n.protyle-wysiwyg .li[data-task=\u0027!\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027!\u0027],\r\n.b3-typography .li[data-task=\u0027!\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027!\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027!\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027!\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027!\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027!\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2UwN2IzOSIvPjxwYXRoIGQ9Ik0xMiA2LjR2Ny4yIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE3LjQiIHI9IjEuMjUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* * · 星标 */\r\n.protyle-wysiwyg .li[data-task=\u0027*\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027*\u0027],\r\n.b3-typography .li[data-task=\u0027*\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027*\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027*\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027*\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027*\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027*\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2M5YTIyNyIvPjxwYXRoIGQ9Ik0xMiA2bDEuNzUgMy42NSA0IC41NS0yLjkgMi43OC43MiAzLjk3TDEyIDE1LjA4IDguNDMgMTdsLjcyLTMuOTctMi45LTIuNzggNC0uNTV6IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* \u003e · 搁置 */\r\n.protyle-wysiwyg .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027\u003e\u0027],\r\n.b3-typography .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task,\r\n.b3-typography .protyle-action--task[data-task=\u0027\u003e\u0027] { color: transparent !important; }\r\n.protyle-wysiwyg .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task \u003e svg,\r\n.protyle-wysiwyg .protyle-action--task[data-task=\u0027\u003e\u0027] \u003e svg,\r\n.b3-typography .li[data-task=\u0027\u003e\u0027] \u003e .protyle-action--task \u003e svg,\r\n.b3-typography .protyle-action--task[data-task=\u0027\u003e\u0027] \u003e svg {\r\n  background-color: transparent !important;\r\n  background-image: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzdhODc5NCIvPjxwYXRoIGQ9Ik03IDEyaDguNU0xMi44IDguNkwxNi4yIDEybC0zLjQgMy40IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=\") !important;\r\n  background-size: contain !important; background-position: center !important; background-repeat: no-repeat !important;\r\n  -webkit-mask: none !important; mask: none !important; color: transparent !important;\r\n}\r\n\r\n/* ── 已完成：文字淡化（无删除线） ── */\r\n.protyle-wysiwyg .li[data-task=\"x\"] \u003e div[data-node-id].p,\r\n.protyle-wysiwyg .li[data-task=\"X\"] \u003e div[data-node-id].p,\r\n.b3-typography .li[data-task=\"x\"] \u003e p,\r\n.b3-typography .li[data-task=\"X\"] \u003e p {\r\n  color: var(--b3-theme-on-surface-light) !important;\r\n  text-decoration: none !important;\r\n}";
+
+  if (!document.getElementById('siyuan-task-style')) {
+
+    var st0 = document.createElement('style');
+
+    st0.id = 'siyuan-task-style';
+
+    st0.textContent = TASK_CSS;
+
+    document.head.appendChild(st0);
+
+  }
+
+  if (window.__siyuanTaskPicker) return;
+
+  window.__siyuanTaskPicker = true;
+
+  var STATES = [{"v":" ","name":"待办","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhMGE2IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iMyAyLjQiLz48L3N2Zz4="},{"v":"/","name":"进行中","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTggM0g4YTUgNSAwIDAgMC01IDV2OGE1IDUgMCAwIDAgNSA1aDRWM0g4eiIgZmlsbD0iI2U1YjU2NyIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U1YjU2NyIgc3Ryb2tlLXdpZHRoPSIxLjciLz48L3N2Zz4="},{"v":"x","name":"已完成","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzBjYjU0ZiIvPjxwYXRoIGQ9Ik03LjYgMTIuNGwzLjEgMy4xIDUuOS02LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg=="},{"v":"-","name":"已取消","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTQzNzRiIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik04LjggOC44bDYuNCA2LjRNMTUuMiA4LjhsLTYuNCA2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U0Mzc0YiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4="},{"v":"?","name":"疑问","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2U4YjUzYSIvPjxwYXRoIGQ9Ik05LjIgOS4zYTIuOCAyLjggMCAxIDEgMy43IDIuN2MtLjkuMzUtMS40IDEtMS40IDEuOXYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTEuNSIgY3k9IjE3LjMiIHI9IjEuMTUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4="},{"v":"!","name":"重要","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2UwN2IzOSIvPjxwYXRoIGQ9Ik0xMiA2LjR2Ny4yIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE3LjQiIHI9IjEuMjUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4="},{"v":"*","name":"星标","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iI2M5YTIyNyIvPjxwYXRoIGQ9Ik0xMiA2bDEuNzUgMy42NSA0IC41NS0yLjkgMi43OC43MiAzLjk3TDEyIDE1LjA4IDguNDMgMTdsLjcyLTMuOTctMi45LTIuNzggNC0uNTV6IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+"},{"v":"\u003e","name":"搁置","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0iIzdhODc5NCIvPjxwYXRoIGQ9Ik03IDEyaDguNU0xMi44IDguNkwxNi4yIDEybC0zLjQgMy40IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4="}];
+
+function makeIconHTML(icon) {
+    return '&lt;img alt="" src="' + icon + '" style="width:18px;height:18px;flex:0 0 18px;margin-right:8px;vertical-align:middle;align-self:center;display:inline-block;object-fit:contain;"&gt;';
+  }
+
+  function openMenu(x, y, li) {
+    var menus = window.siyuan &amp;&amp; window.siyuan.menus;
+    var menu = menus &amp;&amp; menus.menu;
+    if (!menu || !menu.addItem) return false;
+    var current = li.getAttribute('data-task');
+    menu.remove();
+    STATES.forEach(function (s) {
+      menu.addItem({
+        iconHTML: makeIconHTML(s.icon),
+        label: s.name,
+        checked: s.v === current,
+        click: function () {
+          menu.remove();
+          setTask(li, s.v);
+        }
+      });
+    });
+    menu.popup({ x: x, y: y });
+    return true;
+  }
+
+  function getToken() {
+    try { return (window.siyuan &amp;&amp; window.siyuan.config &amp;&amp; window.siyuan.config.api &amp;&amp; window.siyuan.config.api.token) || ''; } catch (e) { return ''; }
+  }
+
+  function apiPost(url, payload, onData) {
+    try {
+      fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Token ' + getToken() },
+        body: JSON.stringify(payload)
+      }).then(function (res) { return res.json(); }).then(function (json) {
+        if (json &amp;&amp; json.code === 0) { onData &amp;&amp; onData(json.data); }
+        else { console.warn('[task-picker] api failed', url, json &amp;&amp; json.code, json &amp;&amp; json.msg); }
+      }).catch(function (err) { console.warn('[task-picker] api error', url, err); });
+    } catch (e) { console.warn('[task-picker] api exception', e); }
+  }
+
+  // 任务状态是列表项的节点字段，思源自己的保存方式是事务接口的 update 操作。
+  // 这里不自己拼 HTML：取内核渲染出的规范 DOM，只改 data-task 一处，再原样提交。
+  function setTask(li, value) {
+    var id = li.getAttribute('data-node-id');
+    if (!id) return;
+    li.setAttribute('data-task', value);
+    li.classList.toggle('protyle-task--done', value !== ' ');
+    apiPost('/api/block/getBlockDOM', { id: id }, function (data) {
+      var oldHTML = data &amp;&amp; data.dom;
+      if (!oldHTML || oldHTML.indexOf('data-task=') === -1) return;
+      var newHTML = oldHTML.replace(/data-task="[^"]*"/, 'data-task="' + value + '"');
+      if (newHTML === oldHTML) return;
+      apiPost('/api/transactions', {
+        app: 'siyuan',
+        session: '',
+        reqId: Date.now(),
+        transactions: [{
+          doOperations: [{ action: 'update', id: id, data: newHTML }],
+          undoOperations: [{ action: 'update', id: id, data: oldHTML }]
+        }]
+      });
+    });
+  }
+
+  // Capture-phase click on the task icon.
+  // 1) stop the native "cycle marker" handler (it runs on click and would overwrite our state)
+  // 2) stop the propagation to window, where the mobile bundle closes any open menu
+  document.addEventListener('click', function (e) {
+    var action = e.target.closest ? e.target.closest('.protyle-action--task') : null;
+    if (!action) return;
+    var li = action.closest('.li[data-task]');
+    if (!li) return;
+    var wys = li.closest('.protyle-wysiwyg');
+    if (!wys || wys.getAttribute('data-readonly') === 'true') return;
+    if (window.siyuan &amp;&amp; window.siyuan.config &amp;&amp; window.siyuan.config.readonly) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+    openMenu(e.clientX, e.clientY, li);
+  }, true);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' &amp;&amp; window.siyuan &amp;&amp; window.siyuan.menus &amp;&amp; window.siyuan.menus.menu) {
+      window.siyuan.menus.menu.remove();
+    }
+  }, true);
+})();
+</code></pre>
+<h2 id="两点说明">两点说明</h2>
+<p>一，任务状态是列表项的 data-task 字段，思源自己并不靠改 DOM 来存这个值。所以点完菜单我不是自己拼一段 HTML 提交，而是先用 /api/block/getBlockDOM 拿内核渲染出来的那份 DOM，只把 data-task 改掉，再走 /api/transactions 的 update 提交。这样撤销、同步都还是按思源的规矩走，不容易把块写坏。</p>
+<p>二，图标我整个换成了 SVG 底图，所以原生 ::before 的字符和 svg 里的原始图形都被隐藏了。哪天思源改了 .protyle-action--task 这些类名，样式会失效，删掉片段就行，数据不受影响。</p>
+</article>]]></description>
+</item>
+<item>
+<title>[js] 固定布局下隐藏停靠栏，让鼠标贴边也能浮出图标条</title>
+<link>https://ld246.com/article/1797932020892</link>
+<guid isPermaLink="false">f57a2f1ff818e8dd8f865b1807c38a43a86b9f64</guid>
+<pubDate>Tue, 22 Dec 2026 09:33:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797932020892">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797932020892">
+<p>思源的「悬浮布局」下停靠栏能自己浮出来，可切到「固定布局」并把停靠栏隐藏掉之后，鼠标贴到窗口边缘一点反应都没有，只能去点顶栏或者记快捷键。</p>
+<p>翻了下原生实现，showDockByHover() 在 isFloating() 返回 false 的时候就直接 return 了，所以固定布局天生没有这段逻辑，不是设置的问题。</p>
+<p>这段 JS 补的就是这个：固定布局加隐藏停靠栏的情况下，鼠标靠近左右边缘 8px，或者停在已经浮出来的图标条上，就借用原生浮动停靠栏的样式和动效把图标条显示出来；移开 150ms 收回。动效 200ms、缓动曲线用的都是原生那套值，所以看不出是插件还是原生。</p>
+<p>它不碰配置，也不改写原生方法，只操作 DOM。删掉片段或者刷新界面就完全恢复原样。</p>
+<p><img alt="mmexport1797932910092.jpg" data-src="https://b3logfile.com/file/2026/12/mmexport1797932910092-ZbB2RDx.jpg?imageView2/2/interlace/1/format/webp" src="https://ld246.com/images/img-loading.svg"/></p>
+<pre><code class="language-js">/* ===============================================================
+ * 交互·固定布局停靠栏悬停显示
+ * ---------------------------------------------------------------
+ * 背景：思源「悬浮布局」下，隐藏停靠栏后靠近窗口边缘会自动浮出
+ *       图标条；「固定布局」(pin=true) 下没有该逻辑，因为
+ *       showDockByHover() 会因 isFloating() === false 直接返回。
+ * 作用：固定布局 + 隐藏停靠栏时，鼠标靠近左右边缘（或停在浮出的
+ *       图标条上）即复用原生浮动停靠栏的样式与动效显示图标条，
+ *       移开后 150ms 收回。
+ * 说明：只操作 DOM，不修改配置、不改写原生方法；删掉本片段或
+ *       刷新界面即完全恢复。
+ * =============================================================== */
+(function () {
+    "use strict";
+
+    if (window.__siyuanFixedDockPeek) {
+        return;
+    }
+    window.__siyuanFixedDockPeek = true;
+
+    var HOT_ZONE = 8;          // 边缘热区宽度（px），与原生一致
+    var HIDE_DELAY = 150;      // 收回延迟，与原生 TIMEOUT_DOCK_TOGGLE 一致
+    var ANIM_DURATION = 200;   // 与原生动效时长一致
+    var EASING = "cubic-bezier(0, 0, .2, 1)";
+
+    var state = { left: null, right: null };
+
+    function getDock(side) {
+        var layout = window.siyuan &amp;&amp; window.siyuan.layout;
+        if (!layout) {
+            return null;
+        }
+        return side === "left" ? layout.leftDock : layout.rightDock;
+    }
+
+    function getBar(side) {
+        return document.getElementById(side === "left" ? "dockLeft" : "dockRight");
+    }
+
+    function stopAnimations(element) {
+        if (!element) {
+            return;
+        }
+        element.getAnimations().forEach(function (animation) {
+            animation.cancel();
+        });
+    }
+
+    function cleanup(side) {
+        var st = state[side];
+        if (!st) {
+            return;
+        }
+        st.phase = "hidden";
+        window.clearTimeout(st.timer);
+        if (st.observer) {
+            st.observer.disconnect();
+            st.observer = null;
+        }
+        stopAnimations(st.bar);
+        if (st.backdrop) {
+            st.backdrop.remove();
+            st.backdrop = null;
+        }
+        st.bar.classList.remove("dock--float");
+        st.bar.style.top = "";
+        st.bar.style.bottom = "";
+        st.bar.style.zIndex = "";
+        if (window.siyuan &amp;&amp; window.siyuan.config.uiLayout.hideDock) {
+            st.bar.classList.add("fn__none");
+        }
+        state[side] = null;
+    }
+
+    function ensureBackdrop(st, side, bar, top, bottom) {
+        if (!st.backdrop || !st.backdrop.isConnected) {
+            var backdrop = document.createElement("div");
+            backdrop.className = "dock__backdrop" + (side === "right" ? " dock__backdrop--right" : "");
+            backdrop.setAttribute("aria-hidden", "true");
+            bar.before(backdrop);
+            st.backdrop = backdrop;
+        }
+        st.backdrop.style.top = top + "px";
+        st.backdrop.style.bottom = bottom + "px";
+        st.backdrop.style.setProperty("--b3-dock-background-y", -top + "px");
+    }
+
+    // 把图标条切换成原生浮动停靠栏的外观（不参与布局流）
+    function applyOverlay(side, st) {
+        var bar = st.bar;
+        var parentRect = bar.parentElement.getBoundingClientRect();
+        var top = parentRect.top;
+        if (document.body.classList.contains("body--toolbar-hide")) {
+            var tabContainer = document.querySelector(side === "left" ?
+                ".layout__wnd--left .layout-tab-container" :
+                ".layout__wnd--right .layout-tab-container");
+            if (tabContainer &amp;&amp; tabContainer.clientHeight) {
+                top = tabContainer.getBoundingClientRect().top;
+            }
+        }
+        var bottom = window.innerHeight - parentRect.bottom;
+
+        // 先写好浮层样式与类，再取消 fn__none：同一帧内完成，不会挤动布局
+        bar.style.top = parentRect.top + "px";
+        bar.style.bottom = bottom + "px";
+        bar.style.zIndex = String((window.siyuan.zIndex || 100) + 1);
+        bar.classList.add("dock--float");
+        bar.classList.remove("fn__none");
+        ensureBackdrop(st, side, bar, top, bottom);
+    }
+
+    // 点击图标切换面板后，原生会重新计算停靠栏（去掉 dock--float、
+    // 补回 fn__none）。这里监听属性变化，在浮层显示期间立即补回。
+    function ensureObserver(side, st) {
+        if (st.observer) {
+            return;
+        }
+        st.observer = new MutationObserver(function () {
+            if (state[side] !== st || st.phase !== "in") {
+                return;
+            }
+            var bar = st.bar;
+            if (!bar.isConnected) {
+                return;
+            }
+            if (bar.classList.contains("fn__none") || !bar.classList.contains("dock--float")) {
+                stopAnimations(bar);
+                applyOverlay(side, st);
+            }
+        });
+        st.observer.observe(st.bar, {
+            attributes: true,
+            attributeFilter: ["class", "style"]
+        });
+    }
+
+    function show(side) {
+        var dock = getDock(side);
+        var bar = getBar(side);
+        if (!dock || !bar || dock.isFloating()) {
+            return;
+        }
+
+        var st = state[side];
+        if (st) {
+            window.clearTimeout(st.timer);
+            st.timer = 0;
+            if (st.phase === "in" &amp;&amp; bar.classList.contains("dock--float") &amp;&amp;
+                !bar.classList.contains("fn__none")) {
+                return;
+            }
+            stopAnimations(bar);
+            if (st.phase === "in") {
+                applyOverlay(side, st);
+                return;
+            }
+        } else {
+            st = state[side] = {
+                bar: bar,
+                backdrop: null,
+                timer: 0,
+                phase: "hidden",
+                width: 0,
+                observer: null
+            };
+            ensureObserver(side, st);
+        }
+
+        applyOverlay(side, st);
+
+        if (st.phase === "in") {
+            return;
+        }
+        st.phase = "in";
+        st.width = bar.clientWidth;
+
+        var offset = side === "left" ? -st.width : st.width;
+        bar.animate([
+            { transform: "translateX(" + offset + "px)", opacity: 0 },
+            { transform: "translateX(0px)", opacity: 1 }
+        ], { duration: ANIM_DURATION, easing: EASING });
+        if (st.backdrop) {
+            st.backdrop.animate([
+                { opacity: 0 },
+                { opacity: 1 }
+            ], { duration: ANIM_DURATION, easing: EASING });
+        }
+    }
+
+    function hide(side, immediate) {
+        var st = state[side];
+        if (!st) {
+            return;
+        }
+        if (immediate) {
+            cleanup(side);
+            return;
+        }
+        window.clearTimeout(st.timer);
+        st.timer = window.setTimeout(function () {
+            st.timer = 0;
+            if (state[side] !== st) {
+                return;
+            }
+            st.phase = "out";
+            stopAnimations(st.bar);
+            var offset = side === "left" ? -st.width : st.width;
+            var animations = [st.bar.animate([
+                { transform: "translateX(0px)", opacity: 1 },
+                { transform: "translateX(" + offset + "px)", opacity: 0 }
+            ], { duration: ANIM_DURATION, easing: EASING, fill: "both" })];
+            if (st.backdrop) {
+                animations.push(st.backdrop.animate([
+                    { opacity: 1 },
+                    { opacity: 0 }
+                ], { duration: ANIM_DURATION, easing: EASING, fill: "both" }));
+            }
+            Promise.all(animations.map(function (animation) {
+                return animation.finished.catch(function () {
+                    return undefined;
+                });
+            })).then(function () {
+                if (state[side] === st) {
+                    cleanup(side);
+                }
+            });
+        }, HIDE_DELAY);
+    }
+
+    function isBlocked() {
+        return !!document.querySelector(".b3-dialog, .block__popover, #commonMenu:not(.fn__none)");
+    }
+
+    function checkSide(side, event, nearEdge, target) {
+        var dock = getDock(side);
+        var bar = getBar(side);
+        if (!dock || !bar || dock.isFloating()) {
+            hide(side, true);
+            return;
+        }
+        var st = state[side];
+        var overBar = false;
+        if (st &amp;&amp; st.phase &amp;&amp; st.phase !== "hidden") {
+            var width = st.width || bar.clientWidth || 0;
+            overBar = (side === "left" ?
+                event.clientX &lt;= width :
+                event.clientX &gt;= window.innerWidth - width) ||
+                !!(target &amp;&amp; bar.contains(target));
+        }
+        if (nearEdge || overBar) {
+            show(side);
+        } else {
+            hide(side);
+        }
+    }
+
+    function onMouseMove(event) {
+        var siyuan = window.siyuan;
+        if (!siyuan || !siyuan.layout || !siyuan.config) {
+            return;
+        }
+        if (document.body.classList.contains("body--mobile")) {
+            return;
+        }
+        var target = event.target;
+        if (target &amp;&amp; target.nodeType === 3) {
+            target = target.parentElement;
+        }
+        // 图标 tooltip 浮层出现时保持现状，避免在边缘来回抖动
+        if (target &amp;&amp; target.closest &amp;&amp; target.closest(".tooltip")) {
+            return;
+        }
+        if (isBlocked() || event.buttons !== 0) {
+            hide("left", true);
+            hide("right", true);
+            return;
+        }
+        if (!siyuan.config.uiLayout.hideDock) {
+            hide("left", true);
+            hide("right", true);
+            return;
+        }
+
+        var toolbar = document.getElementById("toolbar");
+        var status = document.getElementById("status");
+        var toolbarHeight = toolbar ? toolbar.clientHeight : 0;
+        var statusHeight = siyuan.config.appearance.hideStatusBar || !status ? 0 : status.clientHeight;
+        var inVerticalRange = event.clientY &gt; toolbarHeight &amp;&amp;
+            event.clientY &lt; window.innerHeight - statusHeight;
+
+        checkSide("left", event, inVerticalRange &amp;&amp; event.clientX &lt;= HOT_ZONE, target);
+        checkSide("right", event, inVerticalRange &amp;&amp; event.clientX &gt;= window.innerWidth - HOT_ZONE, target);
+    }
+
+    window.addEventListener("mousemove", onMouseMove, { passive: true });
+    window.addEventListener("blur", function () {
+        hide("left", true);
+        hide("right", true);
+    });
+    window.addEventListener("resize", function () {
+        hide("left", true);
+        hide("right", true);
+    });
+    document.addEventListener("mouseleave", function () {
+        hide("left", true);
+        hide("right", true);
+    });
+})();
+</code></pre>
+<p>几个细节：移动端（body--mobile）不生效；弹出对话框、块悬浮窗、右键菜单，或者按住鼠标拖拽的时候会立刻收回，不挡视线；图标 tooltip 出现时不做边缘判断，避免反复抖动。</p>
+</article>]]></description>
+</item>
+<item>
+<title>[js] 反链面板里单击直接打开文档</title>
+<link>https://ld246.com/article/1797932009572</link>
+<guid isPermaLink="false">4e4eb2eeaf03ddc0c097f692c35f15023b7e4a66</guid>
+<pubDate>Tue, 22 Dec 2026 09:33:00 +0000</pubDate>
+<source url="https://ld246.com/article/1797932009572">链滴社区</source>
+<description><![CDATA[<p>ennea · 链滴社区</p><article class="vditor-reset article-content" data-author="ennea" data-link="https://ld246.com/article/1797932009572">
+<p>反链面板里的条目，点一下不是打开目标文档，得点它右边那个小图标，或者按住 Ctrl 再点。我把文件树的习惯带过来，回回点错。</p>
+<p>这段 JS 只改反链面板里的单击：单击直接打开文档，展开/收起那个箭头照旧原生，带 Ctrl、Shift、Alt、Cmd 的点击也全部走原生不动。</p>
+<p>做法是拦下 click 之后，把 window.siyuan.ctrlIsPressed 临时设成 true，再给那个 li 重发一个 click，让树组件自己走「Ctrl 点击打开文档」的分支，dispatch 完立刻复位。所以打开方式、页签行为都是思源自己的逻辑，没有我自己拼的跳转。</p>
+<pre><code class="language-js">(() =&gt; {
+  if (window.__backlinkDirectOpen) return;
+  window.__backlinkDirectOpen = true;
+
+  const PANEL_LI = '.sy__backlink li.b3-list-item[data-node-id]';
+
+  document.addEventListener('click', (e) =&gt; {
+    if (e.__backlinkFake) return;                         // 自己重发的事件，放行
+    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return; // 一切带辅助键的保持原生
+    if (e.button !== 0) return;
+
+    const li = e.target.closest(PANEL_LI);
+    if (!li) return;
+
+    // 展开箭头保持原生展开/收起
+    if (e.target.closest('.b3-list-item__toggle')) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    const siyuan = window.siyuan;
+    if (!siyuan) return;
+
+    // 伪装 Ctrl 已按下，让 Tree 的 ctrlClick 打开文档
+    siyuan.ctrlIsPressed = true;
+    const fake = new MouseEvent('click', {
+      bubbles: true, cancelable: true, view: window, button: 0,
+    });
+    fake.__backlinkFake = true;                           // 防止递归进入本逻辑
+    li.dispatchEvent(fake);
+    siyuan.ctrlIsPressed = false;                         // dispatch 同步执行完再复位
+  }, true);
+})();
+</code></pre>
+<p>有个 __backlinkFake 标记，防止重发的事件又绕回这段逻辑里递归。</p>
+</article>]]></description>
+</item>
+<item>
+<title>走出上博，上海香港三联书店也有个八大山人特展</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34761169</link>
+<guid isPermaLink="false">43987df17d668064fd342b4d64b1998e7a8cdc36</guid>
+<pubDate>Tue, 22 Dec 2026 09:31:47 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34761169">澎湃新闻</source>
+<description><![CDATA[<p>追光灯 · 澎湃新闻记者 李思洁 · 2026-12-22 17:31</p><video class="cont_video" data-videoid="872846" src="https://cloudvideo.thepaper.cn/video/86a975d734bc4ec896c21d6e77185d31/hd/1797931613850_KkGkS1_1797931621378.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1797928046835_mCXMDh_1797928046974.png" data-duration="01:56" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>北京市场监管局：已指导京东、抖音、快手3家平台率先推进产品赋码核验试点工作</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34761531</link>
+<guid isPermaLink="false">6b337b4a43be0ba7876d4cbd2efdf3990a2c5c14</guid>
+<pubDate>Tue, 22 Dec 2026 09:30:12 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34761531">澎湃新闻</source>
+<description><![CDATA[<p>澎湃质量观 · 澎湃新闻记者 段彦超 实习生 朱梦雅 · 2026-12-22 17:30</p><p>12月22日上午，市场监管总局召开重点工业产品质量安全监管工作新进展专题新闻发布会。</p><p>会上，针对网售产品质量安全监管等工作，北京市市场监管局副局长许泽楠表示，北京市市场监管局坚决贯彻落实总局工作部署，聚焦北京国际消费中心城市建设，充分发挥电商平台集聚优势，针对网售产品以次充好，以假充真，低价诱客等问题，积极采取“四个强化”措施，提升网售产品质量安全监管穿透力，维护消费者合法权益。</p><p>一是强化赋码核验，实现一码追溯。以涉及公共安全、群众关切的网售产品为重点，北京市市场监管局指导京东、抖音、快手3家总部在京平台率先推进赋码核验试点工作，完成核验规则嵌入及系统升级，做到产品验码上架、亮码经营、扫码溯源。今年已实现充电宝等试点产品亮码经营1.3万余款。</p><p>二是强化监督抽查，筑牢风险防线。立足北京市网上零售额占比较高的消费实际，聚焦儿童学生用品、电子产品、家用电器等重点消费品，加大网售产品抽查力度。今年，已对88类网售产品开展抽检工作，网售抽查品类同比增长91%，抽查批次同比增长118%，对发现的不合格产品和相关生产销售单位，依法依规严肃处置，提升线上线下监管一致性。</p><p>三是强化内卷治理，打击低价劣质。为破除网售产品质量领域“内卷式”竞争，北京市市场监管局结合在线监测情况、历史监管数据、群众消费诉求等，对21类异常低价、高风险的网售产品开展专项抽查。根据抽查结果，部署开展打击劣质低价专项行动，加强重点产品消费提示，引导市场从“卷价格”向“拼质量”转变。</p><p>四是强化科技赋能，推动责任落实。组织开展《网络销售重点工业产品质量安全监督管理规定》专题培训，指导电商平台切实提升网售合规经营水平。“十五五”期间，北京市市场监管局将高标准建设全国直播电商监测平台（北京），完善重点工业产品追溯链条，运用人工智能等技术手段构建风险预警防控机制，到2030年实现年监测15万场、30万小时。</p><p>许泽楠强调，下一步，北京市市场监管局将继续严格落实总局工作部署，持续深化网售产品质量监管，压实各方主体责任，提升网售产品质量安全水平，为广大市民营造安全放心的消费环境。</p>]]></description>
+</item>
+<item>
+<title>3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34761533</link>
+<guid isPermaLink="false">208ecbc55376771bfd7a2c367d549176ab5859ad</guid>
+<pubDate>Tue, 22 Dec 2026 09:22:05 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34761533">澎湃新闻</source>
+<description><![CDATA[<p>中国政库 · 新华社 · 2026-12-22 17:22</p><p>日前，经中共中央批准，中央纪委对湖南省人大常委会党组书记、副主任吴桂英（曾任湖南省委常委、长沙市委书记），新疆维吾尔自治区党委副书记，自治区政府党组副书记、副主席张迎春（曾任湖南省委常委，省政府党组副书记、副省长），湖南省委常委，省政府党组副书记、副省长王道席在湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大生产安全责任事故中的失职失责问题进行了立案审查。</p><p>经查，该事故是一起发生在群众身边的特别重大生产安全责任事故。该事故的发生是问题长期发展积累的结果，湖南省和相关地方党委、政府及有关职能部门贯彻落实习近平总书记关于安全生产的重要论述和重要指示批示精神不到位，对近年来发生的典型事故教训汲取不深刻，对事故发生均负有责任。</p><p>吴桂英同志作为时任长沙市委主要负责同志，系长沙市安全生产第一责任人，未严格落实地方党政领导干部安全生产责任制规定，部署落实长沙市年度安全生产重点任务严重滞后，督促浏阳市落实压减烟花爆竹生产企业数量任务不力，整治烟花爆竹行业突出问题不到位，对烟花爆竹生产企业建筑工程建设监管缺位、浏阳市党委和政府及长沙市有关部门履职不到位等问题失察，对事故发生负有重要领导责任，应予严肃问责。</p><p>张迎春同志作为事故发生前长期负责安全生产工作和分管应急管理部门的湖南省委、省政府领导，推动烟花爆竹行业安全专项整治行动不力，未有效治理烟花爆竹行业长期存在的重大事故隐患，对2025年度中央安全生产考核巡查指出的“三超一改”等问题负有责任，对湖南省应急管理厅履职不到位、地方党委政府及应急管理部门有关整治行动流于形式等问题失管失察，对事故发生负有重要领导责任，应予严肃问责。</p><p>王道席同志作为负责安全生产工作和分管应急管理部门的湖南省委、省政府领导，对2025年度中央安全生产考核巡查反馈的“三超一改”等问题推动整改不力，部署有关专项行动不力，排查整治烟花爆竹行业存在的重大事故隐患不力，对湖南省应急管理厅监管烟花爆竹行业履职不到位等问题失管失察，对事故发生负有重要领导责任，应予严肃问责。</p><p>依据《中国共产党问责条例》《中国共产党纪律处分条例》等有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予吴桂英同志党内严重警告处分，给予张迎春同志、王道席同志党内警告处分。</p>]]></description>
+</item>
+<item>
+<title>深一度｜终身合同遭解约，只因杜兰特动了青少年篮球这杯羹</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34761426</link>
+<guid isPermaLink="false">37f5b7bb3e9fb1fa00cffc56fa56a89f0198aeb8</guid>
+<pubDate>Tue, 22 Dec 2026 09:21:13 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34761426">澎湃新闻</source>
+<description><![CDATA[<p>运动家 · 澎湃新闻记者 胡杰 · 2026-12-22 17:21</p><img alt="" style="max-width:600px; height: auto; display: block;margin: 0 auto;" class="img_default" data-id="484908890" data-ai="" media-id="4517671" data-image-source="%7B%22sourceType%22%3A%22local%22%2C%22sourceName%22%3A%22%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%22%2C%22originalName%22%3A%22VCG31N2310605993.jpg%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1797917583285_7jYFxY_1797929736907.jpg?x-oss-process=image/resize,w_1024" src="https://imgpai.thepaper.cn/newpai/image/media/1797917583285_7jYFxY_1797929736907.jpg?x-oss-process=image/resize,w_1024" width="2048" height="1365" data-width="2048" data-height="1365" loading="lazy" data-imageid="484908890"><p>12月22日，耐克宣布即刻终止与NBA球星凯文·杜兰特的合作关系。自2007年以新秀身份签约，到2023年签下业内罕见的终身合同，这段延续近20年的商业绑定，在毫无预兆的情况下仓促落幕。</p><p>杜兰特是继迈克尔·乔丹、勒布朗·詹姆斯之后，第三位拿到耐克终身合同的NBA球员。这份曾被他视作生涯里程碑的合约，从签署到遭单方面终止，仅走过三年多时间。</p><p>耐克在官方声明中表示：“耐克已正式终止与杜兰特的合作关系，即刻起，他将不再是耐克旗下的签约运动员。我们对双方携手取得的各项成就深表感激，同时祝愿凯文未来一切顺利。”</p><img alt="" style="max-width:600px; height: auto; display: block;margin: 0 auto;" class="img_default" data-id="484908891" data-ai="" media-id="4517695" data-image-source="%7B%22sourceType%22%3A%22local%22%2C%22sourceName%22%3A%22%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%22%2C%22originalName%22%3A%22VCG31N2309979727.jpg%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1797929791672_kcNKP8_1797929797760.jpg?x-oss-process=image/resize,w_1024" src="https://imgpai.thepaper.cn/newpai/image/media/1797929791672_kcNKP8_1797929797760.jpg?x-oss-process=image/resize,w_1024" width="2048" height="1365" data-width="2048" data-height="1365" loading="lazy" data-imageid="484908891"><p><strong>近20年羁绊，说断就断</strong></p><p>对于这份突如其来的解约，杜兰特的回应满是错愕与失落。他通过个人播客节目发布声明，开篇便直言：“今天，当我得知耐克因为我投资了一个青少年篮球联赛而决定与我解约时，我感到既震惊又难过。”</p><p>杜兰特称自己是穿着耐克长大的，“它是我一直以来唯一熟悉且热爱的品牌。”在他看来，这次解约既突然又不合情理——他从未预想过，一项青少年体育领域的投资，会让近20年的合作以“即刻终止”的方式收场。</p><p>他特别提到，自己曾为青少年篮球组织Team Durant投入数百万美元，长期支持球队参加耐克旗下的精英青少年篮球联赛EYBL。“我的公司投资了一个新兴联赛，但我原本打算像过去一样，继续支持Team Durant，这个组织是我们家族传承的一部分。”声明末尾，杜兰特写道：“经历了20年的合作、走遍世界各地、共同创新，留下了一辈子讲不完的故事，最终却仅仅因为一项青少年体育投资，以这样的方式结束合作，这让我和我的家人都感到无比心碎。”</p><p>从2007年进入联盟起，杜兰特便始终是耐克的签约球员。彼时，杜兰特拒绝了阿迪达斯7年7000万美元的代言合同，选择了耐克7年6000万美元的合同，足以见得杜兰特对耐克的好感。此后的19年间，双方共推出19款KD系列签名鞋，让他成为球鞋市场辨识度最高的签名球员之一。</p><p>2023年签下终身合同时，杜兰特曾在节目中坦言，这是自己梦寐以求的目标，“感觉跟夺得总冠军一样爽，能与这样的顶级品牌深度绑定，足以让我受益良多”。</p><img alt="" style="max-width:600px; height: auto; display: block;margin: 0 auto;" class="img_default" data-id="484908892" data-ai="" media-id="4517696" data-image-source="%7B%22sourceType%22%3A%22local%22%2C%22sourceName%22%3A%22%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%22%2C%22originalName%22%3A%22VCG31N2310322012.jpg%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1797929785448_ZcYYfQ_1797929811644.jpg?x-oss-process=image/resize,w_1024" src="https://imgpai.thepaper.cn/newpai/image/media/1797929785448_ZcYYfQ_1797929811644.jpg?x-oss-process=image/resize,w_1024" width="2048" height="1365" data-width="2048" data-height="1365" loading="lazy" data-imageid="484908892"><p><strong>青少年篮球这杯羹，耐克寸步不让</strong></p><p>耐克的官方声明并未提及具体解约原因，但多家美国媒体均指出，杜兰特投资的青少年篮球联赛，是此次分手的核心导火索。</p><p>据ESPN报道，双方矛盾的关键，在于杜兰特投资并参与了“未来篮球联盟”（Futures Basketball League，简称FBL）——这项赛事与耐克旗下的青少年篮球项目存在直接竞争关系，耐克认定杜兰特的行为违反了合约中的竞业条款。</p><p>2026年11月10日，FBL正式宣布成立，杜兰特、勒布朗·詹姆斯及各自的商业伙伴均参与其中，前NBA常规赛MVP德里克·罗斯、奥兰多魔术队球星保罗·班凯罗也位列首批球队老板。该联赛计划从全美招募120名18岁以下顶尖年轻球员，组建12支球队，在每年4月至8月通过10个比赛周末决出全国冠军，首个赛季将于2027年4月开打。</p><p>如果只是单纯办赛，耐克与杜兰特之间的矛盾或许不会如此尖锐。但与其他运动品牌主导的篮球联赛不同，FBL主张保护球员的NIL权益（姓名、形象和肖像权），不仅不限制球员上脚的球鞋，符合条件的球员还能得到现金、联赛股权等奖励。</p><p>这些真金白银的激励措施，触动了耐克在青少年篮球上的布局。毕竟据官方数据统计，自EYBL成立以来，超过40%的NBA首轮秀曾参加EYBL，45%的NBA乐透秀曾参加EYBL，37%的NBA选秀中选球员曾参加EYBL，数千名参赛球员获得了NCAA一级联盟的奖学金，耐克解约杜兰特的19天前，NBA与耐克刚刚宣布扩大双方在EYBL领域的合作。</p><p>若任由自家终身合同球员资助竞品联赛，耐克在青少年篮球生态中的话语权将被显著削弱。据Front Office Sports透露，耐克此前曾就入股事宜与FBL展开谈判，但最终未能达成一致。</p><img alt="" style="max-width:600px; height: auto; display: block;margin: 0 auto;" class="img_default" data-id="484908889" data-ai="" media-id="4517697" data-image-source="%7B%22sourceType%22%3A%22local%22%2C%22sourceName%22%3A%22%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%22%2C%22originalName%22%3A%22VCG31N2311102197.jpg%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1797917386660_3HHHwS_1797929820011.jpg?x-oss-process=image/resize,w_1024" src="https://imgpai.thepaper.cn/newpai/image/media/1797917386660_3HHHwS_1797929820011.jpg?x-oss-process=image/resize,w_1024" width="2048" height="1365" data-width="2048" data-height="1365" loading="lazy" data-imageid="484908889"><p><strong>同投联赛，为何只有杜兰特被解约？</strong></p><p>值得注意的是，同样身为耐克终身合同球员、同样投资了FBL的勒布朗·詹姆斯，并未遭遇与杜兰特相同的处理。二者的差异，源于合同条款与沟通态度的不同。</p><p>据The Ringer分析，杜兰特2023年签下的终身合同，包含更为严格的竞业禁止条款；而詹姆斯与耐克的合作渊源更深，早年签署的合同条款措辞更为宽松，赋予了他在外部商业投资上更高的自由度，在法律框架内有空间参与此类商业布局。</p><p>双方的沟通态度也截然不同：事发后，詹姆斯团队主动与耐克沟通，正就是否需要剥离或调整联赛股份进行协商；杜兰特则选择了直接对抗——当耐克给出24小时期限要求他放弃投资时，杜兰特明确拒绝。事件发酵后，詹姆斯在当晚比赛结束后也拒绝了记者的相关采访。</p><p>据彭博社此前披露的融资文件显示，詹姆斯早在2018年就通过名下实体“King James Funding”发行债券，以其未来场外商业收入（核心便是耐克终身代言合同的现金流）作为底层资产，提前套现了近3亿美元。</p><p>对于詹姆斯而言，耐克终身合同不只是每年稳定入账的代言费，也是支撑着其数亿美元长期债务的重要信用背书。一旦代言合同因违约面临终止风险，将直接动摇底层资产的现金流安全，这或许也是詹姆斯在此事上态度更为柔和的原因。</p><img alt="" style="max-width:600px; height: auto; display: block;margin: 0 auto;" class="img_default" data-id="484908888" data-ai="" media-id="4517698" data-image-source="%7B%22sourceType%22%3A%22local%22%2C%22sourceName%22%3A%22%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%22%2C%22originalName%22%3A%22VCG31N2309864766.jpg%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1797917586399_Azz76r_1797929834426.jpg?x-oss-process=image/resize,w_1024" src="https://imgpai.thepaper.cn/newpai/image/media/1797917586399_Azz76r_1797929834426.jpg?x-oss-process=image/resize,w_1024" width="2048" height="1536" data-width="2048" data-height="1536" loading="lazy" data-imageid="484908888"><p><strong>矛盾早有伏笔，业绩承压或需雷霆手段</strong></p><p>不光詹姆斯，Jordan品牌签约球员班凯罗也投资了FBL，但为何其他人仍相安无事，杜兰特却成为耐克最先放弃之人？</p><p>事实上，自签下终身合同之后，杜兰特与耐克已多次爆发公开摩擦。</p><p>2024年巴黎奥运会前，耐克发布《胜利不属于每个人》主题宣传片，汇集了多位签约奥运选手，篮球领域包括勒布朗·詹姆斯、扬尼斯·阿德托昆博、维克托·文班亚马，甚至已故的科比均有出镜，但作为美国男篮核心、即将第四次出征奥运的杜兰特，却全程缺席。广告中反复出现“我是个坏人吗？告诉我，我是吗？”的台词，杜兰特随即在社交媒体引用这句话并@耐克官方质问：“告诉我，我是个坏人吗？”</p><p>2026年10月，看到NFL球员穿着改装自他经典篮球鞋的橄榄球钉鞋参赛后，杜兰特公开发声喊话耐克：“你们能给我做点钉鞋吗？我受够了我的人不得不去改装经典款，醒醒吧。”随后他更直接表示：“耐克告诉签了终身合同的运动员，我不被允许做（橄榄球）钉鞋。”</p><p>这些公开摩擦未必是解约的直接诱因，但足以说明，双方对终身合同的权益边界早已存在认知分歧。</p><p>除此之外，耐克近期的业绩压力，也让这一决策变得干脆利落。</p><p>此前发布的财报显示，2026年9-11月季度，耐克营业收入同比下滑11%至110.23亿美元，净利润同比下滑31%至5.43亿美元，两项数据均低于市场预期，营收已连续三个季度下滑且降幅持续扩大。就在解约消息公布前，耐克刚宣布限制招聘、削减差旅支出以控制成本。</p><p>在营收增长期，耐克或许有空间与杜兰特协商妥协，甚至调整合同条款以容纳其外部投资；但在业绩收缩、全面推行成本管控的节点，终止这份终身合同，似乎也成了“降本增效”大环境下的现实选择。毕竟，纵容终身合同球星动摇自身青少年篮球生态的根基，所带来的损失远不止一份代言合同的账面金额。</p>]]></description>
+</item>
+<item>
+<title>京东：决定向追觅科技注资，帮助恢复经营连续性</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34761524</link>
+<guid isPermaLink="false">996ed7b903374be245d21a74bc960bb995239f79</guid>
+<pubDate>Tue, 22 Dec 2026 09:15:14 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34761524">澎湃新闻</source>
+<description><![CDATA[<p>10%公司 · 澎湃新闻记者 周玲 范佳来 · 2026-12-22 17:15</p><p></p><p class="">12月22日，澎湃新闻记者获悉，京东集团宣布决定向追觅科技注资，帮助这家企业尽可能走出眼下的困境，恢复经营的连续性。</p><p class="">京东集团在声明中表示，作出这项决定前，开展了充分调研。这些年追觅确有失误，也付出了沉重的代价。同时也看到，追觅这些年在高速数字马达、智能算法及仿生机械结构等方面沉淀了一批自主技术专利，也积累了不错的产品口碑。</p><p class="">“追觅是当前为数不多跑通出海之路的中国品牌之一。”京东表示，这和京东的全球化布局高度契合，京东将依托在海外仓、跨境履约、本地化服务和供应链数字化上打磨的“超级供应链”，帮助这家中国品牌尽可能保住经营连续性和团队稳定，尽力不让阶段性的资金压力演变成最坏的结局。</p><p class="">京东表示，相比“墙倒众人推”，雪中送炭往往需要更大的勇气。我们愿意以一捧微火，尽力帮追觅走过这个冬天，也愿意和所有中国品牌一起，把路走到更远的地方。</p><p class="">当天早些时候，有媒体报道称，追觅正在与京东方面接洽融资事项，京东仍在谨慎考虑。</p><p>对于正经历业务调整和资金压力的追觅而言，引入京东这样的产业资本，可能不仅意味着获得新的资金支持，也关系到后续业务整合、供应链恢复和销售渠道建设。</p><p>澎湃新闻记者也曾获悉，多家机构有意对追觅投资而发起了尽职调查，有些机构选择退出，而有意者也设定了严苛的条件，至今未能拍板。</p><p>追觅方面也表示，融资工作正在推进过程中。</p><p>随着追觅陷入困境，近日，网络上出现了多起向追觅追款的信息。追觅方面12月21日回应称，供应商货款相关支付方案正在逐步落实，网传供应商累计欠款达200亿元的说法不实。</p><p>追觅表示，供应商账款涉及不同合作主体和结算周期，具体金额以双方实际对账及结算情况为准。</p><p>资金面上，近期追觅系有越来越多的公司涉及股权冻结事项。据企查查显示，追觅科技一级子公司追觅创新科技（苏州）有限公司12月21日新增了苏州市吴中区三条股权冻结记录，当前追觅创新股权冻结记录已达57条，涉及18家标的企业，名义冻结总额合计约49.51亿元。</p><p>追觅当前面临的压力，首先体现在主营业务和供应链上。</p><p>据国际数据公司（IDC）数据，2026年前三季度，追觅全球扫地机器人出货量约420万台，市场份额为19.4%。不过，分季度来看，追觅扫地机器人第三季度出货量约97.3万台，较第二季度的约167.2万台下降41.8%。这一变化发生在供应商货款逾期、部分供应链停工等问题受到关注的背景下。</p><p>追觅的困境也反应了内部员工的调整上。有消息称，追觅内部员工规模经历大幅缩减，部分员工反映工资及离职赔偿款存在迟发情况。追觅方面承认，因业务线调整，相关团队的工作安排与薪酬发放节奏有所调整，并表示将依法依规履行相关支付义务。</p><p>追觅并非一家缺少资本关注的企业。</p><p>成立于2017年的追觅，早期以小米生态链企业身份起步。创始人俞浩此前曾表示，公司及个人获得的第一笔投资来自小米和顺为资本，金额约1400万元。借助小米生态链的渠道和供应链资源，追觅从早期产品研发逐步发展出自有品牌。</p><p>2018年至2019年，追觅陆续完成A轮、B轮融资。2020年8月，公司完成近亿元B+轮融资，由IDG资本领投，小米、顺为资本等老股东跟投。</p><p>2021年是追觅融资历程中的重要节点。当年9月，公司完成B++轮融资；10月又宣布完成36亿元C轮融资，由华兴新经济基金、CPE源峰领投，碧桂园创投战略投资，云锋基金、泰康投资等参与，老股东小米集团、顺为资本、IDG资本继续追加投资。这笔融资也成为当时智能清洁行业规模较大的单笔融资之一。</p><p>此后，追觅又于2022年完成D轮融资、2023年完成C+轮融资。2025年，公司还发生一笔股权转让，华兴丰晔投资参与其中。</p><p>除了直接股权融资，追觅近年来还积极借助地方国资产业基金拓展资金来源。旗下投资平台天空工场与多地地方国资合作设立产业基金，涉及机器人、智能制造等方向。不过，基金目标规模并不等同于追觅实际获得的融资资金。</p><p>2025年，追觅资本结构还发生了一次值得关注的变化。据媒体报道，创始人俞浩曾动用约50亿元回购公司老股，将个人持股比例从45%提高至70%。这笔交易涉及股东之间的股权结构调整，并不等同于公司获得50亿元新增经营资金。</p><p>进入2026年，追觅又传出启动Pre-IPO融资的消息。据媒体此前报道，公司计划释放5%至10%的股权，投前估值约700亿元，对应融资规模约35亿至70亿元。</p><p>追觅目前的困境，还与此前较为激进的多元化扩张有关。</p><p>2025年至2026年初，追觅曾将业务版图从扫地机器人、洗地机、吸尘器等智能清洁产品，扩展至大家电、手机、汽车、芯片、商业航天等多个领域，一度孵化出200多个业务单元。</p><p>2026年初，追觅曾披露2025年营收超过400亿元、净利润30亿元，并提出2026年实现千亿元营收的目标。但在高速扩张之后，公司从今年年中开始调整业务架构，将大量业务单元整合至智能家庭、户外庭院、智能出行、具身智能等方向。</p><p>12月19日，追觅还确认退出2027年美国国际消费电子展（CES），表示希望将更多资源投入产品、交付和用户服务。</p><p>从业务扩张到收缩调整，追觅正在重新梳理资源配置。对公司而言，当前不仅需要解决历史供应商账款、稳定供应链和生产交付，还需要重新确立核心业务的经营重心。</p><p>在这一背景下，京东是否入股追觅，成为市场关注的焦点。</p><p>京东拥有电商渠道、物流体系和家电零售资源，追觅则在智能清洁和智能家电领域积累了一定的产品与品牌基础。如果双方最终达成投资合作，除了资金支持，也可能在产品销售、渠道建设和供应链方面形成协同。</p><p>不过，对于京东而言，参与投资也需要评估追觅现有业务的经营质量、历史债务、供应链恢复情况以及多元化业务整合进展。</p><p>对追觅来说，引入新资本只是第一步。如何让主营业务恢复稳定增长、解决供应链历史欠款，并让此前扩张的业务真正形成可持续的收入和利润，将是其接下来需要面对的更大考验。</p>]]></description>
+</item>
 <item>
 <title>完善民企参与国家重大项目建设长效机制，方案来了</title>
 <link>https://m.thepaper.cn/newsDetail_forward_34761472</link>
 <guid isPermaLink="false">a74218f0965d5de424540f9919d423db39de1fd4</guid>
 <pubDate>Tue, 22 Dec 2026 09:05:13 +0000</pubDate>
 <source url="https://m.thepaper.cn/newsDetail_forward_34761472">澎湃新闻</source>
-<description><![CDATA[<p>10%公司 · 新华社客户端 · 2026-12-22 17:05</p><p>记者12月22日从国家发展改革委了解到，八部门近日联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。</p><p>方案提出，明确民营企业参与重点，严禁违法违规设置参与障碍，扩大基础设施领域重大项目参与范围，推动深度参与新兴产业和未来产业重大项目，支持牵头承担科技创新和应用基础研究重大任务，鼓励参与国家发展规划重大工程项目。健全民营企业参与机制，完善国家重大项目信息分类分级发布机制，落实支持民营企业参与要求，丰富民营企业参与方式，支持民营企业主动发起重大项目。同时，方案还聚焦保障民营企业合法权益、加强规范监管等方面作出部署。</p>]]></description>
+<description><![CDATA[<p>10%公司 · 国家发改委网站 · 2026-12-22 17:05</p><p></p><p class=""><strong>国家发展改革委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》</strong></p><p>为贯彻党中央和国务院决策部署，拓展民间投资空间，促进民营经济发展壮大，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》（以下简称《实施方案》）。</p><p>《实施方案》要求，坚持“两个毫不动摇”，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下，引导符合条件的民营企业参与国家重大项目建设，支持民营企业融入和服务国家重大战略。</p><p>《实施方案》提出，明确民营企业参与重点，严禁违法违规设置参与障碍，扩大基础设施领域重大项目参与范围，推动深度参与新兴产业和未来产业重大项目，支持牵头承担科技创新和应用基础研究重大任务，鼓励参与国家发展规划重大工程项目。健全民营企业参与机制，完善国家重大项目信息分类分级发布机制，落实支持民营企业参与要求，丰富民营企业参与方式，支持民营企业主动发起重大项目。保障民营企业合法权益，依法保障项目股东权利，明确相关方履约责任。加强规范监管，引导民营企业规范参与项目建设，加强全过程监督管理。</p><p>《实施方案》强调，各地区各有关部门要加强组织实施，做好对民营企业的政策指导、服务保障和监督管理，建立健全问题反馈和协调解决机制，持续优化营商环境，规范有序推进民营企业参与国家重大项目建设。国家发展改革委会同有关方面不断完善政策措施，加强统筹协调、跟踪调度和督促落实。</p><p><strong>相关政策与解读</strong></p><p><a href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410716_ext.html" target="_blank" rel="noopener">关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知</a></p><p><a href="https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410728_ext.html" target="_blank" rel="noopener">国家发展改革委有关负责同志就《关于完善民营企业参与国家重大项目建设长效机制的实施方案》答记者问</a></p>]]></description>
 </item>
 <item>
 <title>湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告公布</title>
@@ -3100,6 +3989,35 @@
 <guid isPermaLink="false">71547219df404e04d381268cbe21286b4393e998</guid>
 <pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
 <source url="https://tv.cctv.com/2026/12/20/VIDEUayU086aQKzG3Apn5SZl261220.shtml">新闻联播</source>
+<description><![CDATA[<p>央视《新闻联播》 2026-12-20 整期视频</p><p>本期节目主要内容：
+1.【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放；
+2.《尺牍情深——习近平书信里的故事》即将播出；
+3.让人民群众切实感受到公平正义就在身边；
+4.“强国复兴有我”群众性主题宣传教育活动在各地火热开展；
+5.新质生产力等重点领域投资较快增长；
+6.我国商业航天海上发射协同能力不断增强；
+7.【一线调研】26把锁的“破”与“立”；
+8.澳门举行活动庆祝回归祖国27周年；
+9.国内联播快讯：
+（1）11月我国全社会用电量同比增长4.3%；
+（2）2027年主要粮油作物优良品种和技术模式发布；
+（3）我国加快建设人形机器人产业标准体系；
+（4）市场监管总局批准发布635项国家标准；
+（5）南水北调东线北延应急供水工程启动2026—2027年度调水；
+（6）青海湖流域生态保护修复成效显著；
+10.日本民众集会反对政府借新版“安保三文件”扩军备武 朝鲜媒体批评日本企图重走侵略老路；
+11.国际联播快讯：
+（1）伊朗称又有四艘油轮在霍尔木兹海峡爆炸；
+（2）沙特主导联军称打击胡塞武装控制的港口；
+（3）美国今年麻疹确诊病例已超9200例。
+（《新闻联播》 20261220 21:00）</p>]]></description>
+</item>
+<item>
+<title>《新闻联播》 20261220 21:00</title>
+<link>https://tv.cctv.com/2026/12/22/VIDE2wZgRd3DGPwK0k7dsXjJ261222.shtml</link>
+<guid isPermaLink="false">824f6845e3207b18af5aadc023a50e8b491d520a</guid>
+<pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+<source url="https://tv.cctv.com/2026/12/22/VIDE2wZgRd3DGPwK0k7dsXjJ261222.shtml">新闻联播</source>
 <description><![CDATA[<p>央视《新闻联播》 2026-12-20 整期视频</p><p>本期节目主要内容：
 1.【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放；
 2.《尺牍情深——习近平书信里的故事》即将播出；
@@ -9559,230 +10477,6 @@ User agent: SiYuan/3.9.0 <a href="https://ld246.com/forward?goto=https%3A%2F%2Fb
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 <source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=7f512d96-709a-406d-9fd8-b6f656b06890&amp;type=11">新华文摘-纸刊</source>
 <description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-经济 · 苗青、王云舒</p>]]></description>
-</item>
-<item>
-<title>大一统观视阈下前四史的西南边疆历史叙事</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=384d632f-f1b6-4b1f-a777-185b3b0ef115&amp;type=11</link>
-<guid isPermaLink="false">e6cde2ad209fadc2bd9cde5c8cf629ace1c2b164</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=384d632f-f1b6-4b1f-a777-185b3b0ef115&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 马宜果、王文光</p>]]></description>
-</item>
-<item>
-<title>关于贾湖骨笛吹奏端的选择与思考</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=e2c53b4b-ee6c-45ea-989a-4d0d2095bfaa&amp;type=11</link>
-<guid isPermaLink="false">340300e9dd6b44c8eca0dd486c1828d0ab41b2ca</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=e2c53b4b-ee6c-45ea-989a-4d0d2095bfaa&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 陈瑞泉</p>]]></description>
-</item>
-<item>
-<title>汉代“承制”演变考论</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=c2ecc0c2-ab81-4784-8b7a-51f2f4e9688a&amp;type=11</link>
-<guid isPermaLink="false">b057edb3ac8c3d09f6343502c491a634b952c3ec</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=c2ecc0c2-ab81-4784-8b7a-51f2f4e9688a&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 李柏杨</p>]]></description>
-</item>
-<item>
-<title>宋代人吏与吏役社会</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=2e805a0d-59e3-4cbd-bc65-678532a00d40&amp;type=11</link>
-<guid isPermaLink="false">3b3ffc66f626874b5a479df56c06cf399651698f</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=2e805a0d-59e3-4cbd-bc65-678532a00d40&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 董春林</p>]]></description>
-</item>
-<item>
-<title>“贰臣”与洪业：降清明将与入关前清政权的发展</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=73ccbe14-6eb3-47a3-ac7b-f9f26786c713&amp;type=11</link>
-<guid isPermaLink="false">4cdbcde5169f5c6321dbb1d4f4971aacaf9d6ce9</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=73ccbe14-6eb3-47a3-ac7b-f9f26786c713&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 王荣湟</p>]]></description>
-</item>
-<item>
-<title>基石、动力与场域：清代边疆地区厅制城市的多维考察</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=d42bce78-b9d0-43dc-9cc8-c4779b9ecf23&amp;type=11</link>
-<guid isPermaLink="false">ff13c3af3114fc8d4e9331af5a757cd9bb211e0b</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=d42bce78-b9d0-43dc-9cc8-c4779b9ecf23&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 魏欣宝</p>]]></description>
-</item>
-<item>
-<title>舆论和政局：再论民初章太炎与黄兴、孙中山的关系</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=cb7298a4-0ee0-4390-b601-8e1e05dbfc82&amp;type=11</link>
-<guid isPermaLink="false">931569af169f99e66fff1223251712798dd0648b</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=cb7298a4-0ee0-4390-b601-8e1e05dbfc82&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 张仲民</p>]]></description>
-</item>
-<item>
-<title>关于安息和萨珊波斯对外关系研究的几点思考</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=991f7096-3c77-4af4-a4ab-72fcbfa749a9&amp;type=11</link>
-<guid isPermaLink="false">919bf771f9184556b83dbde158d8eecfc0792d38</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=991f7096-3c77-4af4-a4ab-72fcbfa749a9&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 张小贵</p>]]></description>
-</item>
-<item>
-<title>试论西周时期虎纹戈</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=297047f1-349f-461b-bb98-863d00afe4c8&amp;type=11</link>
-<guid isPermaLink="false">23fd096702d187c583ac6ed4ef5fd6a54765ba57</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=297047f1-349f-461b-bb98-863d00afe4c8&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 苏军航、井中伟</p>]]></description>
-</item>
-<item>
-<title>安徽楚文化博物馆藏东汉银饼</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=59c7a1c3-d56a-4a42-901d-0a2c21616f5f&amp;type=11</link>
-<guid isPermaLink="false">32ab0d7d571ce1424ed8cdf0a89bcdfab4fb9489</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=59c7a1c3-d56a-4a42-901d-0a2c21616f5f&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 杨君、常远霞等</p>]]></description>
-</item>
-<item>
-<title>汉代抱鼓石形祠堂的发现与研究</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=4c6b2d6e-6ccb-40ec-958c-0d22666081a6&amp;type=11</link>
-<guid isPermaLink="false">3a04c6ad0df5bbc494e946161b8e11c1c48078ed</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=4c6b2d6e-6ccb-40ec-958c-0d22666081a6&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-历史 · 朱永德</p>]]></description>
-</item>
-<item>
-<title>AI不能做什么</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=ea82233e-2adb-443b-912d-ddf71f2380e2&amp;type=11</link>
-<guid isPermaLink="false">3b509c06285f16d2a457902297186b04ee8f9805</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=ea82233e-2adb-443b-912d-ddf71f2380e2&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 王峰、金永兵等</p>]]></description>
-</item>
-<item>
-<title>AI系统如何解读AI叙事？</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=752c649d-9f1a-43cb-9fe4-3cf676aa86b9&amp;type=11</link>
-<guid isPermaLink="false">a68bd312b477905cc0a9a9595826955de1082989</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=752c649d-9f1a-43cb-9fe4-3cf676aa86b9&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 威尔·斯洛科姆</p>]]></description>
-</item>
-<item>
-<title>论生成式人工智能艺术的关系性主体性</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=cb97130a-fb47-4035-a144-9cdb4b7e4e69&amp;type=11</link>
-<guid isPermaLink="false">206a85d93ec5ddea9579a199f740684863be688e</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=cb97130a-fb47-4035-a144-9cdb4b7e4e69&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 周建新、王福如</p>]]></description>
-</item>
-<item>
-<title>世界文学可以编码吗——功能分化时代的文学理念</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=0def94e6-5f4f-4e2d-8330-4c39a8f7c951&amp;type=11</link>
-<guid isPermaLink="false">52f15596403c56f2f56c806ef130e5459eda4a30</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=0def94e6-5f4f-4e2d-8330-4c39a8f7c951&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 范   劲</p>]]></description>
-</item>
-<item>
-<title>从“参与幻觉”到“自由感通”：沉浸美学的理论演进、权力运作与范式重构</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=c6047900-84cb-4981-bb97-01b112e04184&amp;type=11</link>
-<guid isPermaLink="false">66755b4744cdb68cded1573f2f5f720c0b988563</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=c6047900-84cb-4981-bb97-01b112e04184&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 焦   阳</p>]]></description>
-</item>
-<item>
-<title>双重范式转向：气氛美学的批判潜能</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=115cb869-7669-48e7-85e9-543344d3fdd0&amp;type=11</link>
-<guid isPermaLink="false">98ac633ff9af20d0b8c9bd88d1bc5d25fff24844</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=115cb869-7669-48e7-85e9-543344d3fdd0&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 麦永雄</p>]]></description>
-</item>
-<item>
-<title>动画“国创崛起”：经典重启、平台时间与新感觉结构</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=a34770d6-8ca6-4444-9f15-50745dd9ddfd&amp;type=11</link>
-<guid isPermaLink="false">9c15a32a7c53dfccb49dd51e02bafe40f133bddc</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=a34770d6-8ca6-4444-9f15-50745dd9ddfd&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 王   昕</p>]]></description>
-</item>
-<item>
-<title>大洋、森林和沙丘：系统论与新浪潮科幻文学中的星球叙事</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=36474aa7-f1b2-4da6-bc26-23b15746bcfc&amp;type=11</link>
-<guid isPermaLink="false">ba0b5453e9bbf07249bdb399db0b94f8057847ff</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=36474aa7-f1b2-4da6-bc26-23b15746bcfc&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文艺 · 王   茜</p>]]></description>
-</item>
-<item>
-<title>习近平文化思想的治理蕴涵、实践效能与路径展开</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=d6b5527d-d2ab-4f14-a2d2-65149d3cb228&amp;type=11</link>
-<guid isPermaLink="false">8c723ab213e720d977567fac6270f47686e00298</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=d6b5527d-d2ab-4f14-a2d2-65149d3cb228&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 潘雨丹、马彦涛</p>]]></description>
-</item>
-<item>
-<title>“附近”的渐远与回归：数字文化消费空间的“脱域”及重构</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=8650d676-805a-4f35-8d93-ad392ea935ee&amp;type=11</link>
-<guid isPermaLink="false">ec30298cfd9488cd0b5aee44c9e7ae674ce99f87</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=8650d676-805a-4f35-8d93-ad392ea935ee&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 薛俊清、王可凡</p>]]></description>
-</item>
-<item>
-<title>文化洞的生成与弥合：青年与城市同频共振的运行逻辑</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=a75ba4db-ab0a-4c05-ad3b-bad4b5785f59&amp;type=11</link>
-<guid isPermaLink="false">6eb0877bba4254dfc04f6c4fea6f6d8a9352430c</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=a75ba4db-ab0a-4c05-ad3b-bad4b5785f59&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 邓志强</p>]]></description>
-</item>
-<item>
-<title>AIGC提升文化产业链韧性的逻辑理路与未来路径</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=b8d0d119-3a68-4723-a45f-bf12a0c20b45&amp;type=11</link>
-<guid isPermaLink="false">e44fcd17969dc6ae4aeaa4934ef23447cd8a2312</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=b8d0d119-3a68-4723-a45f-bf12a0c20b45&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 陈晓芳</p>]]></description>
-</item>
-<item>
-<title>数字文化产业发展水平测度与时空演化分析</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=29443096-9027-4e23-ab53-22ca441c39d9&amp;type=11</link>
-<guid isPermaLink="false">34b60b96dca2abd917a7583e0e093493b6204659</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=29443096-9027-4e23-ab53-22ca441c39d9&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 张林霞、郑璐等</p>]]></description>
-</item>
-<item>
-<title>数智化赋能文化产业高质量发展的理论机制、经济效应与提升路径</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=f49f89a8-4f6b-4cd1-be28-bd3ca3aefa79&amp;type=11</link>
-<guid isPermaLink="false">8867cbcc819a1bf4d2db5289a98b96777a77693c</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=f49f89a8-4f6b-4cd1-be28-bd3ca3aefa79&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 刘   宁</p>]]></description>
-</item>
-<item>
-<title>世界遗产价值标准的当代转向：2005年以来遗产治理框架中的文明对话</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=25789848-a1ce-47f4-a8a0-ed65ca310cb6&amp;type=11</link>
-<guid isPermaLink="false">e0e0e75ceaea8d9f5488a256371f97bbb1254823</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=25789848-a1ce-47f4-a8a0-ed65ca310cb6&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 吕宁、初迎霞等</p>]]></description>
-</item>
-<item>
-<title>时空视域下非物质文化遗产传承与创新的场景构建研究</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=08dbd19d-25ef-4893-9699-a58d667f20e1&amp;type=11</link>
-<guid isPermaLink="false">51b6365e7483ad07c0235d09c9beae4dde73aa77</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=08dbd19d-25ef-4893-9699-a58d667f20e1&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 温雯、赵梦笛</p>]]></description>
-</item>
-<item>
-<title>基于语言递归机制的汉语外来词规范研究</title>
-<link>https://www.xinhuawz.com/knReader/Default.aspx?doi=76749395-0052-4e6d-a22d-c4f079101b46&amp;type=11</link>
-<guid isPermaLink="false">cd2066e89bce5042b8258ec1c303fdb2abb2102f</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<source url="https://www.xinhuawz.com/knReader/Default.aspx?doi=76749395-0052-4e6d-a22d-c4f079101b46&amp;type=11">新华文摘-纸刊</source>
-<description><![CDATA[<p>《新华文摘》2026年第23期（总第851期） · 篇目-文化 · 万云路、何欣漪</p>]]></description>
 </item>
 </channel>
 </rss>
