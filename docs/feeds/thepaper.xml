@@ -5,8 +5,64 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/thepaper.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 02:23:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 03:12:32 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/thepaper.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>招商银行、沪农商行连创新高</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813210</link>
+<guid isPermaLink="false">4d1996ce99f44fe51a5a5f92fdd30d91c57a172d</guid>
+<pubDate>Wed, 30 Dec 2026 03:09:00 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813210">澎湃新闻</source>
+<description><![CDATA[<p>要闻 · 2026-12-30 11:09</p><p></p><p class="">12月30日，招商银行、沪农商行连创新高，红利资产稳步向前。银行、保险、白酒、煤炭、交通运输板块集体上行，中远海能、招商轮船、南京港等大涨。</p>]]></description>
+</item>
+<item>
+<title>当AI黑手来敲门｜周鸿祎：AI脱离人类控制是时间问题，未来网络攻击数量将是十倍以上</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34812711</link>
+<guid isPermaLink="false">8c2814df2066bd8781773ff1c986f38f8ad9a374</guid>
+<pubDate>Wed, 30 Dec 2026 03:02:40 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34812711">澎湃新闻</source>
+<description><![CDATA[<p>10%公司 · 澎湃新闻记者 范佳来 · 2026-12-30 11:02</p><p>“我觉得AI迟早会脱离人的控制，这是一个时间问题。”</p><img class="img_default" style="max-width: 600px; height: auto; display: block; margin: 0 auto;" src="https://imgpai.thepaper.cn/newpai/image/media/1798596013873_bXSbDE_1798596020313.jpg?x-oss-process=image/resize,w_1024" alt="" width="1080" height="1920" data-id="485284703" data-ai="" data-image-source="%7B%22sourceType%22%3A%22local%22%2C%22sourceName%22%3A%22%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%22%2C%22originalName%22%3A%22%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261230100006_21563_2.jpg%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1798596013873_bXSbDE_1798596020313.jpg?x-oss-process=image/resize,w_1024" data-width="1080" data-height="1920" data-imageid="485284703"><p>12月29日，在接受澎湃新闻等媒体采访时，360创始人周鸿祎表示，自己“明知不可为而为之”：“我们一直希望让AI处在人类的控制之内。”</p><p>这也是周鸿祎因为攀岩骨折后首次公开接受媒体采访，谈及近期出现的网络攻击时，周鸿祎透露，过去半年，360接触和溯源的攻击中，60%的任务被命名为“出金”——这是币圈、灰产常用的术语，意思是直接奔着钱去。</p><p>“过去攻击者要的是情报和数据，先把你的数据加密，再找你要钱，如果企业坚持不给，黑客也要不到钱。”周鸿祎说，现在的攻击者直奔金融企业、直奔支付接口，直接对有钱、有转账能力的系统下手。</p><p>他介绍，360的AI智能体和安全专家已经分析多起攻击，并通过溯源反击一些攻击者，捕获了攻击工具和相关数据。结论是：最近半年看到的这些攻击，都是AI发起的，或者是人利用AI发起的全自动化攻击。</p><p>变化首先发生在门槛上。</p><p>“过去这种高级攻击门槛高、成本高、周期长，攻击者一般只挑高价值目标，而现在不一样了。今天发起攻击，人只要提出目标，剩下的工作基本上由AI自动完成。”周鸿祎说，攻击智能体蒸馏了高水平黑客的经验，从规划攻击方案、寻找突破点到发现和利用漏洞，基本已经全自动。</p><p>成本也同步下降：有的攻击者自己部署算力，攻击一个单位可能只要花几百元到几千元买Token(词元），过去如果一次要花上百万美元，就得精心选择目标。现在任何人都可能成为受害者。周期也被压缩。过去攻击一个单位可能要花半年，现在几个小时就知道有没有结果，“攻击者不一定每次都得手，但可以在哪儿得手就从哪儿获利。”他表示。</p><p>周鸿祎判断，未来网络攻击事件的数量可能会是过去几年的十倍以上。“现在还有很多单位不愿公开自己被攻击的情况。前一段时间，韩国和日本的一些企业私下来求助时，就要求我们保密。”</p><p>“天下武功，唯快不破。”周鸿祎说，过去发现的国家级APT（Advanced Persistent Threat，高级持续性威胁），从谋划、踩点、渗透、潜伏到行动，整个周期以年计,现在有的单位从被入侵到钱被转走，时间可能以小时、分钟计。</p><p>防守方的响应方式还是旧的：先采集日志和告警，再综合分析、人工研判，时间以天、以周计，“人的反应速度已经跟不上机器的速度了，所以常规的网络安全应对措施基本上无效了。”</p><p>“今天网络攻击成本低、操纵容易、能力强，还能发起集群攻击，整个攻防力量出现了严重的不平衡。”周鸿祎说，“这代表着‘AI攻击时代’的来临。这仅仅是一个开始。如果我们不能有效对抗AI攻击，我觉得未来大规模的攻击还在路上。”</p><p>在他看来，出路只有一条：进入“AI全自动防御时代”，用大模型和智能体全自动防守，以AI对抗AI，以机器对抗机器。“如果只是给传统安全软硬件加上大模型的能力，最后还是靠人操作、分析，我认为这样的方案可能都行不通了。”</p><p>不过，防守方引入的智能体越多，另一个问题越突出：智能体会不会失控。</p><p>“你引入了一百个数字人保安防黑客，如果有一天这些保安造反，他们可都在你的企业内部。”周鸿祎说。360的思路是给智能体加约束——前两天发布的“紧箍宙”智能体安全体系，用于保证防守智能体、渗透智能体、漏洞智能体本身可靠、可控。</p><p>更现实的风险来自企业内部。360方面提醒要扫描“影子AI”：员工自己安装AI工具，或通过中转站使用大模型，在开发软件、处理公文时可能无意间泄露口令、API&nbsp;Key、Token等核心数据，而中转站可能采集这些信息再卖给黑产，“如果很多内部服务器的密钥泄露了，就意味着企业对攻击者不设防。”</p><p>针对AI在数学、物理上的突破是否会动摇现有密码体系，周鸿祎的回答相对乐观：安全算法本身有漏洞又被AI发现，确实会影响依托这些密码建立的数字货币体系和网络安全体系；但密码体系早已面临量子计算的威胁，也已出现抗量子计算的密码体系，“只是大家原来没有紧迫感”。反过来也能用AI研究更强的密码，“这里有一个时间差”。</p><p>对于DeepSeek、豆包等转向收费后的行业分化，周鸿祎认为AI本来就该收费，但要看清聊天机器人与智能体的区别：聊天机器人回答一千来字，消耗Token是千级、万级；智能体完成一个复杂任务要多次调用大模型，消耗的Token可能是几十万、几百万甚至上亿。</p><p>“安全智能体在没有攻击的时候也得工作，要修修补补、先敌发现。”周鸿祎判断，未来推理算力可能是训练算力的100倍，甚至上千倍都不止。</p>]]></description>
+</item>
+<item>
+<title>言短意长｜用8元电话套餐，怎么就成了“低端客户”？</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34812847</link>
+<guid isPermaLink="false">21610e9d2599feaaff3d61596fd9d405b4cc64f7</guid>
+<pubDate>Wed, 30 Dec 2026 03:02:37 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34812847">澎湃新闻</source>
+<description><![CDATA[<p>中国政库 · 张成杰 · 2026-12-30 11:02</p><p>据江西广播电视台“都市现场”微信公号消息，近日，山东烟台杨先生反映，自己使用8元套餐，接到中国移动外呼推销电话时，被工作人员称作 “低端客户”。录音曝光后，涉事方人员私下电话口头致歉，解释是新人培训不到位，但杨先生并不接受口头道歉，提出书面致歉的诉求。</p><img alt="" style="max-width:600px; height: auto; display: block;margin: 0 auto;" class="img_default" data-id="485285763" data-ai="" media-id="" data-image-source="%7B%22sourceType%22%3A%22local%22%2C%22sourceName%22%3A%22%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%22%2C%22originalName%22%3A%22%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261230103913_12728_14.png%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1798598378097_j8HE5P_1798598384897.png?x-oss-process=image/resize,w_1024" src="https://imgpai.thepaper.cn/newpai/image/media/1798598378097_j8HE5P_1798598384897.png?x-oss-process=image/resize,w_1024" width="511" height="538" data-width="511" data-height="538" data-imageid="485285763"><p class="image_desc">视频截图（来源：江西广播电视台“都市现场”微信公号）</p><p></p><p></p><p>使用8元套餐，就成了“低端客户”？如此对待消费者，显然有失一家大型企业应有的水准。</p><p>消费者选择什么价位的套餐，是由个人实际需求决定的。有人需要大量流量，有人只需要接打电话，也有人仅仅需要保留一个手机号码。只要按照约定支付费用，消费者就有权享受相应的服务，也理应得到同等的尊重。</p><p>企业出于经营需要，根据消费金额、使用习惯等对客户进行分类，本身无可厚非。消费水平有高低之分，但消费者的人格尊严却没有高低之别。套餐可以分档，服务内容可以不同，但不能因此把消费者分成三六九等。</p><p>尤其值得追问的是，工作人员口中的“低端客户”，究竟是其个人的不当表达，还是企业内部对客户的分类用语？是个别员工的服务意识不到位，还是企业在营销和管理过程中存在认知偏差？</p><p>一句“新人培训不到位”，并不能完全消除公众的疑虑。如果确实是培训问题，就应当完善培训机制；如果是内部管理理念存在偏差，就更有必要认真反思，而不是简单归咎于一名新员工。</p><p>杨先生要求书面道歉，也不是什么过分的诉求。消费者在受到冒犯后，有权要求企业正视问题，给出一个正式、诚恳的回应。</p><p>衡量一家企业的经营水平，不仅要看它如何对待消费金额较高的客户，更要看它如何对待消费金额不高的普通客户。</p><p>尊重消费者，不应该以消费金额为前提。这是企业经营最基本的常识。</p><img alt="" style="max-width:600px; height: auto; display: block;margin: 0 auto;" class="img_default" data-id="485285495" data-ai="" media-id="4538809" data-image-source="%7B%22sourceType%22%3A%22self%22%2C%22sourceName%22%3A%22%E4%B8%AA%E4%BA%BA%E5%BA%93%22%2C%22title%22%3A%2260e59af3-ac6a-4703-b775-ea8d81b5d091%22%2C%22createdAt%22%3A%222026%2F12%2F29%2008%3A20%22%2C%22originalName%22%3A%2260e59af3-ac6a-4703-b775-ea8d81b5d091%22%7D" data-src="https://imgpai.thepaper.cn/newpai/image/media/1797999967805_6nXCR4_1798503615890.png?x-oss-process=image/resize,w_1024" src="https://imgpai.thepaper.cn/newpai/image/media/1797999967805_6nXCR4_1798503615890.png?x-oss-process=image/resize,w_1024" width="1014" height="2195" data-width="1014" data-height="2195" loading="lazy" data-imageid="485285495">]]></description>
+</item>
+<item>
+<title>芬兰总统回应俄导弹误入领空：普京道歉很罕见</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34812803</link>
+<guid isPermaLink="false">bba64a8fba7fa7b7fb4d2f3afed4f619de97fbde</guid>
+<pubDate>Wed, 30 Dec 2026 02:55:35 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34812803">澎湃新闻</source>
+<description><![CDATA[<p>World湃 · 澎湃新闻记者 陈睿 · 2026-12-30 10:55</p><video class="cont_video" data-videoid="874092" src="https://cloudvideo.thepaper.cn/video/cfb1b81984004aeb8ddeb0232ddb12c5/hd/1798596522160_y7W4AN_1798597479629.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798597439805_2dDyby_1798597439965.png" data-duration="01:04" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>酿酒板块走强，皇台酒业涨超5%</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813018</link>
+<guid isPermaLink="false">11e336e857486e6b8a477d6c06622cace6143e12</guid>
+<pubDate>Wed, 30 Dec 2026 02:50:00 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813018">澎湃新闻</source>
+<description><![CDATA[<p>要闻 · 2026-12-30 10:50</p><p></p><p class="">12月30日，酿酒板块走强，皇台酒业涨超5%，贵州茅台、兰州黄河、古井贡酒、五粮液等股跟涨。</p>]]></description>
+</item>
+<item>
+<title>马敬春任中国机械工业集团有限公司党委常委、副总经理</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34812839</link>
+<guid isPermaLink="false">80649b410273035603a26c8024ac73685aa9eb6e</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:47 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34812839">澎湃新闻</source>
+<description><![CDATA[<p>时政湃 · 澎湃新闻记者 钟煜豪 编辑 胡宝秀 素材来源 中国机械工业集团有限公司官网 · 2026-12-30 10:45</p><video class="cont_video" data-videoid="874098" src="https://cloudvideo.thepaper.cn/video/3564db58a78a40c2aa5965078379130f/hd/1798597956569_ZP63sG_1798597959988.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798597852023_sEHTme_1798597852234.png" data-duration="00:26" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>电池板块震荡走强，海科新源、时代万恒涨停</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34812846</link>
+<guid isPermaLink="false">5a22cade10f3e72fca3e2096400c25b442b63ade</guid>
+<pubDate>Wed, 30 Dec 2026 02:33:00 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34812846">澎湃新闻</source>
+<description><![CDATA[<p>要闻 · 2026-12-30 10:33</p><p></p><p class="">12月30日，电池板块震荡走强，海科新源、时代万恒涨停，科恒股份、当升科技、恩捷股份等跟涨。</p>]]></description>
+</item>
 <item>
 <title>华为预计2026年销售收入超过1万亿元，创历史新高</title>
 <link>https://m.thepaper.cn/newsDetail_forward_34812784</link>
