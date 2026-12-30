@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 12:23:55 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:24:07 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>中华人民共和国反间谍法实施条例</title>
@@ -422,14 +422,6 @@
 <pubDate>Tue, 15 Dec 2026 01:13:00 +0000</pubDate>
 <source url="https://www.gov.cn/zhengce/202612/content_7088928.htm">国务院政策文件库</source>
 <description><![CDATA[<p>政策解读 · 2026.12.15</p><p>新华社美国迈阿密12月14日电（记者刘亚南 宿亮）中国商务部14日与联合国贸发会议在美国迈阿密举办专场发布活动，发布《2016年〈G20全球投资指导原则〉：十年投资政策制定回顾》和《2016年以来G2...</p>]]></description>
-</item>
-<item>
-<title>新华时评：以改革之力助推转型发展</title>
-<link>https://www.gov.cn/zhengce/202612/content_7088813.htm</link>
-<guid isPermaLink="false">49118ef1513f04ab84666e55dfb41b922b813835</guid>
-<pubDate>Mon, 14 Dec 2026 13:34:00 +0000</pubDate>
-<source url="https://www.gov.cn/zhengce/202612/content_7088813.htm">国务院政策文件库</source>
-<description><![CDATA[<p>政策解读 · 2026.12.14</p><p>新华社北京12月14日电 题：以改革之力助推转型发展 新华社记者周圆 日前召开的中央经济工作会议部署明年经济工作，围绕推动经济转型发展提出一系列重要任务，释放出向改革要动力的清晰信号。落实会议部署，深...</p>]]></description>
 </item>
 </channel>
 </rss>
