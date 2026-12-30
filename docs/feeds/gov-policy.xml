@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 05:18:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:23:46 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>住房城乡建设部等6部门关于印发全国城市基础设施建设“十五五”规划的通知</title>
@@ -502,22 +502,6 @@
 <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
 <source url="https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088230.html">国务院政策文件库</source>
 <description><![CDATA[<p>国务院公报 · 2026.12.10</p><p>农村集体经济组织审计办法（试行） （2026年8月28日经农业农村部部务会议审议通过 2026年9月28日农业农村部令2026年第5号公布 自2026年11月1日起施行） 第一章 总  则 第一条 为...</p>]]></description>
-</item>
-<item>
-<title>国家市场监督管理总局令（第129号）   市场监督管理行政处罚裁量规定</title>
-<link>https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088229.html</link>
-<guid isPermaLink="false">8c314dcb7e7ced9736e0f15b229fcafb4ea43c80</guid>
-<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-<source url="https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088229.html">国务院政策文件库</source>
-<description><![CDATA[<p>国务院公报 · 2026.12.10</p><p>市场监督管理行政处罚裁量规定 （2026年9月20日经市场监管总局局务会议通过 2026年10月8日市场监管总局令第129号公布 自2027年1月1日起施行） 第一条 为了规范市场监督管理部门实施行政...</p>]]></description>
-</item>
-<item>
-<title>中华人民共和国国务院任免人员</title>
-<link>https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088228.html</link>
-<guid isPermaLink="false">1601ead7f900c419dcf3da62151edf3d56a0fa2b</guid>
-<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-<source url="https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088228.html">国务院政策文件库</source>
-<description><![CDATA[<p>国务院公报 · 2026.12.10</p><p>中华人民共和国国务院任免人员 2026年9月19日 任命杨宏斌为新疆生产建设兵团副司令员、中国新建集团公司副总经理，任广鹏为新疆生产建设兵团副政委。 2026年11月18日 任命吕武钦为公安部副部长。...</p>]]></description>
 </item>
 </channel>
 </rss>
