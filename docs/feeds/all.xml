@@ -5,8 +5,80 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/all.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 03:12:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 04:24:08 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/all.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>恒生指数早盘涨0.95%，恒生科技指数涨0.23%</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813984</link>
+<guid isPermaLink="false">5f0684691cfd450516d7891f1a610d2789f230b2</guid>
+<pubDate>Wed, 30 Dec 2026 04:21:00 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813984">澎湃新闻</source>
+<description><![CDATA[<p>要闻 · 2026-12-30 12:21</p><p></p><p class="">12月30日，港股午间收盘，恒生指数涨0.95%，恒生科技指数涨0.23%。华润啤酒、海底捞、比亚迪股份涨逾4%，迅策跌超39%，MINIMAX跌超14%，智谱跌超7%。</p>]]></description>
+</item>
+<item>
+<title>民进党政客要将“中草药”改为“台草药”，国台办：毫无底线、荒唐可笑</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813633</link>
+<guid isPermaLink="false">54e04a77a03c5b52f8a9399ac8d8cc99e18e27d1</guid>
+<pubDate>Wed, 30 Dec 2026 04:17:41 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813633">澎湃新闻</source>
+<description><![CDATA[<p>时政湃 · 澎湃新闻编辑 胡宝秀 素材来源 央视新闻 · 2026-12-30 12:17</p><video class="cont_video" data-videoid="874146" src="https://cloudvideo.thepaper.cn/video/6eee6edb87a1471eb7dcd34d83b9a6e5/hd/1798602806398_aQ8TtK_1798602833368.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798602955168_R4x7Ct_1798602955454.png" data-duration="00:36" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>MDC 2026在京举行 摩尔线程推出10余款硬核新品与解决方案</title>
+<link>https://ckxxapp.ckxx.net/pages/2026/12/30/91d6cec7feb143ccb72734f5c2be8fc4.html</link>
+<guid isPermaLink="false">2e801d8476fa254a59b762a039ba8baffa790d0e</guid>
+<pubDate>Wed, 30 Dec 2026 04:17:39 +0000</pubDate>
+<source url="https://ckxxapp.ckxx.net/pages/2026/12/30/91d6cec7feb143ccb72734f5c2be8fc4.html">参考消息-精选</source>
+<description><![CDATA[<p>产经 · 2026-12-30 12:17</p><p style="text-indent: 2em; text-align: left;">12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行。会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案。</p><p style="text-indent: 2em; text-align: left;">据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MTT SGX6000H与超节点MTT C256。其中，S6000原生支持FP4至FP64全精度计算，AI算力是上一代S5000的3倍；SGX6000H服务器单机集成16颗芯片，同配置对比下，整机训练性能是上一代SGX5000的5倍。同步发布的夸娥（KUAE）十万卡级智算集群方案，AI算力可达240 EFLOPS，稳定性预计超过95%，可高效支撑10万亿级参数模型训练。</p><p style="text-indent: 2em; text-align: left;">除了训练，推理也正在成为算力产业新的增长方向。随着模型调用量增加，企业不仅关注模型能否运行，也越来越在意响应速度、部署成本和Token计算成本，GPU厂商的竞争因此不再只是追求峰值算力，还需要优化实际推理效率。据悉，此前发布的S5000已成为推理Prefill（预填充）负载的优选，而S6000凭借大显存、高带宽等优势是Decode（解码）负载的优选。在Decode方面，单台SGX6000H的输出吞吐比肩国际旗舰服务器（BXXX），C256整机输出吞吐预计可达国际旗舰超节点（GBXXX NXX72）的1.4倍。</p><p style="text-indent: 2em; text-align: left;">针对这一市场，摩尔线程推出数据中心级AI推理GPU MTT T1000，面向全场景推理，单卡即可支撑视频生成、LLM、搜广推、CV模型等多元推理负载；基于32张T1000构建的超节点MTT　C32，提供28 PFLOPS算力、6TB统一编址显存，单卡聚合通信带宽256GB/s，为Token工厂打造高性价比底座。公司称在DeepSeek-V4.1-Flash测算中，C32单卡Prefill吞吐可较国际主流产品（PRO 5XXX）高出30%。同时，公司发布面向个人计算的新一代全功能显卡MTT S180，官方称其为首款具备超大AI算力和超大显存、支持硬件光线追踪的国产显卡，支持本地千亿级参数大模型推理。</p><p style="text-indent: 2em; text-align: left;">硬件之外，软件生态是国产GPU必须跨越的另一道门槛。摩尔线程持续投入自主研发的MUSA计算架构。目前MUSA生态完整兼容国际主流CUDA生态，已汇聚超过100万开发者。此次大会发布的MUSA 6，依托RSI范式已稳定支持超10000个AI模型，拥有300多个开源项目，实现对TOP 500 CUDA开源项目的全兼容。</p><p style="text-indent: 2em; text-align: left;">摩尔线程还将业务布局延伸至具身智能，发布具身智能全栈平台MT LambdaX，集仿真、训练、部署于一体，并展示搭载E300计算模组的人形机器人。此外，公司宣布全国产化“庐山”工程，贯穿芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群，已打通先进算力全链条国产化。摩尔线程创始人、董事长兼CEO张建中表示：“AI时代，算力自主权决定产业主动权。中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建，同时加快算力在千行百业的应用落地。我们将以更具韧性的全国产化算力底座，推动中国制造赋能全球智能。”</p><p><br></p>]]></description>
+</item>
+<item>
+<title>国台办：大陆船员不计得失果断施救，是生命至上的大爱之举</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813423</link>
+<guid isPermaLink="false">704d017ab5bdfc4668911424174e7b457ea3890f</guid>
+<pubDate>Wed, 30 Dec 2026 04:07:03 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813423">澎湃新闻</source>
+<description><![CDATA[<p>时政湃 · 澎湃新闻编辑 胡宝秀 素材来源 央视新闻 · 2026-12-30 12:07</p><video class="cont_video" data-videoid="874142" src="https://cloudvideo.thepaper.cn/video/50073e3388724d9f95aa7b728ae3d127/hd/1798601629904_4eAGTk_1798601885814.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798602006615_37K7NY_1798602006902.png" data-duration="00:40" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>国台办：大陆将用满两岸航线航班的运力额度，尽力满足台胞的返乡需求</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813337</link>
+<guid isPermaLink="false">3d98a5de0bad61c70f5cf72de81567c7d9701875</guid>
+<pubDate>Wed, 30 Dec 2026 04:06:43 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813337">澎湃新闻</source>
+<description><![CDATA[<p>时政湃 · 澎湃新闻编辑 胡宝秀 素材来源 中国网直播、央视新闻 · 2026-12-30 12:06</p><video class="cont_video" data-videoid="874129" src="https://cloudvideo.thepaper.cn/video/ce406e9f09bb429083e32f9116dc03a8/hd/1798600433508_rFwENB_1798600436691.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798600507803_iw5PaH_1798600508056.png" data-duration="01:04" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>一年三次对外动武！中方代表批美：是谁肆意侵犯他国主权？</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813355</link>
+<guid isPermaLink="false">ac34aec4a0713fa1740474a989e93ec61d773eed</guid>
+<pubDate>Wed, 30 Dec 2026 03:56:05 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813355">澎湃新闻</source>
+<description><![CDATA[<p>World湃 · 澎湃新闻记者 陈睿 视频来源 中国新闻社 · 2026-12-30 11:56</p><video class="cont_video" data-videoid="874135" src="https://cloudvideo.thepaper.cn/video/3e327788ea37462fa6dddbd4f5fcdc15/hd/1798600668510_26AAWR_1798601058587.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798601041938_7wJywe_1798601042120.png" data-duration="00:36" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>打击古巴后特朗普称“不道歉”：美国自卫不需要他人许可</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813245</link>
+<guid isPermaLink="false">458bf1a7a3fe90d122057a79da87bffb1159cdcb</guid>
+<pubDate>Wed, 30 Dec 2026 03:53:49 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813245">澎湃新闻</source>
+<description><![CDATA[<p>World湃 · 澎湃新闻记者 陈睿 视频来源 中国新闻社 · 2026-12-30 11:53</p><video class="cont_video" data-videoid="874130" src="https://cloudvideo.thepaper.cn/video/5d1cb0155e174e47a75d35b5314982c4/hd/1798600002170_x78ZTy_1798600457223.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798600351667_dwG7bz_1798600351885.png" data-duration="00:18" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
+<item>
+<title>【午盘】A股三大股指早盘震荡收跌</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813390</link>
+<guid isPermaLink="false">1d1a71c0ee51462241dd17a71f7a3987c90a1a48</guid>
+<pubDate>Wed, 30 Dec 2026 03:47:00 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813390">澎湃新闻</source>
+<description><![CDATA[<p>要闻 · 2026-12-30 11:47</p><p>A股三大股指12月30日集体低开。早盘两市窄幅震荡，个股呈现普跌态势。</p><p>从盘面上看，央企股迎来政策催化，红利资产延续强势表现。新能源汽车产业链走俏，主力资金力捧宁德时代、比亚迪。物理AI、覆铜板、光通信板块调整。</p><p><span data-umpos="1">至</span>午间收盘，上证综指跌0.13%，报3557.79点；深证成指跌0.83%，报10232.34点；创业板指跌1.01%，报2177.28点。</p><p>Wind统计显示，两市及北交所<span data-umpos="2">共</span>803家上涨，4675家下跌，平盘有104家。</p><p>两市早盘成交7655亿元；据大智慧VI<span data-umpos="3">P</span>，两市及北交所共有44只股票涨幅在9%以上，86只股票跌幅在9%以上。</p>]]></description>
+</item>
+<item>
+<title>民进党政客称吴克群“戏子”，国台办：刻薄评论台湾同胞善举，毫无人性</title>
+<link>https://m.thepaper.cn/newsDetail_forward_34813016</link>
+<guid isPermaLink="false">7cad0b4971d7118b72d30cee23baf1fc1dae81bf</guid>
+<pubDate>Wed, 30 Dec 2026 03:17:26 +0000</pubDate>
+<source url="https://m.thepaper.cn/newsDetail_forward_34813016">澎湃新闻</source>
+<description><![CDATA[<p>时政湃 · 澎湃新闻编辑 胡宝秀 素材来源 中国网直播、新华社 · 2026-12-30 11:17</p><video class="cont_video" data-videoid="874111" src="https://cloudvideo.thepaper.cn/video/db69c3d27fe84a949b98f130fe4c62a0/hd/1798598894701_xc1Hk4_1798598990605.mp4" controls="controls" webkit-playsinline="" playsinline="" x5-playsinline="" x-webkit-airplay="allow" preload="preload" poster="https://imgpai.thepaper.cn/newpai/image/media/1798599093330_T8Hehb_1798599093613.png" data-duration="00:24" data-verticalvideo="1" data-width="720" data-height="1280"></video>]]></description>
+</item>
 <item>
 <title>招商银行、沪农商行连创新高</title>
 <link>https://m.thepaper.cn/newsDetail_forward_34813210</link>
@@ -69,7 +141,7 @@
 <guid isPermaLink="false">9c0cad4bf400ead253f141d4cb7e3e9a27f89d09</guid>
 <pubDate>Wed, 30 Dec 2026 02:21:45 +0000</pubDate>
 <source url="https://m.thepaper.cn/newsDetail_forward_34812784">澎湃新闻</source>
-<description><![CDATA[<p>10%公司 · 澎湃新闻记者  周玲 · 2026-12-30 10:21</p><p>12月30日，华为轮值董事长徐直军在2027年新年致辞中披露，2026年销售收入预计超过1万亿元人民币，创历史新高。</p><p>徐直军表示，公司通过战略聚焦，实现稳健经营，业务发展态势良好。助力运营商建成60万个5G-A站点，为1.8亿用户带来极速体验；昇腾950系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展CANN等开发者生态，将AI技术与行业场景深度融合；鸿蒙手机及平板/PC设备数超过1亿台，跨越生态发展的规模临界点；基于六年实践探索，我们总结出芯片设计“韬定律”，为产品竞争力提供支撑，也为产业演进提供了新的路径。</p><p>徐直军表示，2027年是迈向发展的关键一年，公司将进一步战略聚焦，稳步前进，持续激活组织和队伍，实现高质量发展。</p><p>对于人工智能带来的历史性机遇，徐直军表示，我们已经走在正确的方向上，开了一个好头。我们必须坚持自我批判，敢于自我纠偏，才能在技术变革的浪潮中始终保持战略主动；我们必须强化以客户为中心，坚持与合作伙伴双赢，才能通过为客户创造价值，实现公司的商业成功，走向新的胜利。</p>]]></description>
+<description><![CDATA[<p>10%公司 · 澎湃新闻记者  周玲 · 2026-12-30 10:21</p><p>12月30日，华为轮值董事长徐直军在2027年新年致辞中披露，2026年销售收入预计超过1万亿元人民币，创历史新高。</p><p>华为2025年实现全球销售收入8809亿元人民币，净利润680亿元人民币。</p><p>徐直军表示，公司通过战略聚焦，实现稳健经营，业务发展态势良好。助力运营商建成60万个5G-A站点，为1.8亿用户带来极速体验；昇腾950系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展CANN等开发者生态，将AI技术与行业场景深度融合；鸿蒙手机及平板/PC设备数超过1亿台，跨越生态发展的规模临界点；基于六年实践探索，我们总结出芯片设计“韬定律”，为产品竞争力提供支撑，也为产业演进提供了新的路径。</p><p>对于未来的发展机遇，徐直军强调，算力基础设施是确定性的大机会，2027年是迈向发展的关键一年，华为要进一步战略聚焦，稳步前进，持续激活组织和队伍，实现高质量发展。</p><p>徐志军表示，要把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来。同时，各产业都要面向AI时代提升竞争力，抓住智能化机会。联接产业要抓住AI带动数据中心网络建设的机会，终端要追求AI体验领先，AIDC供电解决方案部要构筑AIDC供电解决方案竞争力，云计算要将可获取的算力资源转换为价值。要以商业价值和市场需求为导向，加强战略聚焦和商业闭环，该投入的投足，该收缩的收缩，该关闭的关闭。</p><p>此外、坚持硬件战略，以客户需求与技术进步为导向研发硬件产品，以销售硬件产品及服务来商业变现。基础软件及工具链等通过开源、开放，促进终端、算力的规模化和竞争力提升。盘古大模型定位为支持好华为自身产品、网元、网络和算力平台的智能化，并做好与昇腾亲和，持续开源，促进昇腾生态繁荣。</p><p>面对供应链挑战，徐直军表示，要与供应商共建高质量、有竞争力的健康产业链。全球AI关键供应资源争夺进入白热化，地缘政治的不确定性导致半导体先进制程、底层装备和材料将长时间持续紧张，华为一定要提高警惕，各产业都可能面临供应风险与竞争力挑战。要重视构建供应关键要素的持续、规模化供应能力；重视战略供应商关系建设，构筑长期有竞争力的供应格局；积极与供应商联合创新，提高产品竞争力，实现共同成长；坚持质量优先，通过管理延伸与质量前移，提升供应商质量意识与管理能力，与产业链共建高质量。</p>]]></description>
 </item>
 <item>
 <title>跨年迎新，明晚上海部分道路将临时交通管制</title>
@@ -8506,78 +8578,6 @@
 <pubDate>Wed, 09 Dec 2026 07:51:38 +0000</pubDate>
 <source url="https://ckxxapp.ckxx.net/pages/2026/12/09/4af3013f83bd4e69aea7ac625b5649f3.html">参考消息-精选</source>
 <description><![CDATA[<p>探索发现 · 2026-12-09 15:51</p><p style="text-indent: 2em; text-align: left;"><strong>参考消息网12月9日报道</strong> 据德国新闻电视频道网站12月6日报道，美国政府担心，现有加密系统将无法抵御未来利用人工智能(AI)和量子计算机发起的攻击。据悉，科技企业或将被要求大幅缩减此类项目的研究工作。专家认为，这一计划没有成功的可能。</p><p style="text-indent: 2em; text-align: left;">两名知情人士对路透社说，美国国家安全局正考虑广泛限制企业利用人工智能开展密码学研究。美方越来越担心，人工智能可能发现数字经济加密算法中的漏洞。</p><p style="text-indent: 2em; text-align: left;">拟议措施包括要求人工智能行业的研究人员取得政府安全许可后，方可从事敏感研究。美国国家安全局还在考虑要求，利用人工智能破译密码取得的重大研究成果须由该局率先审查。</p><p style="text-indent: 2em; text-align: left;">知情人士说，“字母表”公司旗下的谷歌、开放人工智能研究中心(OpenAI)和Anthropic公司已暂停利用人工智能开展密码学研究。</p><p style="text-indent: 2em; text-align: left;">如果政府要求研究人员取得安全许可，这将是美国自20世纪90年代以来对加密技术施加的最严格限制。当时的限制措施最终失败。美国国家安全局和8家美国科技公司已于本周宣布，重要的密码协议比此前认为的更为脆弱。这一消息引发了比特币价格大跌等一系列市场反应。</p><p style="text-indent: 2em; text-align: left;">专家和企业对这一计划表示怀疑。独立网络安全专家克里斯托弗·索戈伊安说：“美国政府把利用人工智能开展的加密研究收归国有，并不能保护国家安全。谁也无法一直垄断数学。”</p><p style="text-indent: 2em; text-align: left;">据法新社12月6日报道，OpenAI首席执行官萨姆·奥尔特曼在6日上线的一档播客节目中透露，美国政府希望管控顶尖人工智能企业在密码学领域的研究工作。该领域已经引发多方担忧。</p><p style="text-indent: 2em; text-align: left;">他在节目中称：“这项技术将以何种方式落地、如何部署、算法如何核验以及谁能获取什么权限——这些事项在政府看来应由其主导决策，这个看法不无道理。”</p><p style="text-indent: 2em; text-align: left;">多家媒体此前报道，美国情报机构已经要求暂停相关研发，同时正在制定和头部人工智能企业就加密领域开展合作的方案。</p><p style="text-indent: 2em; text-align: left;">奥尔特曼说：“政府与企业之间需要建立一种全新的紧密协作模式。这件事对国家安全至关重要，我认为政府会主导全局，制定路线与规则。”</p><p style="text-indent: 2em; text-align: left;">5日，OpenAI与Anthropic各自宣布，发现了现行密码协议存在的“漏洞”，同时强调目前普通公众不会面临“迫在眉睫”的风险。</p><p style="text-indent: 2em; text-align: left;">近几个月来，OpenAI和Anthropic依托自家高性能人工智能模型，接连攻克多项重大数学难题。这些成果令部分科学界人士警觉，他们担心这可能对保护在线数据和通信的加密算法构成潜在威胁。</p><p style="text-indent: 2em; text-align: left;">奥尔特曼警告说：“我预计数学能力极强的人工智能模型，会找出当前密码系统里的重大安全漏洞。”（编译/焦宇、舒梦）</p>]]></description>
-</item>
-<item>
-<title>专家分析：以色列中东政策的变与不变</title>
-<link>https://ckxxapp.ckxx.net/pages/2026/12/09/04743dad56af48d5af893606e6a34cdb.html</link>
-<guid isPermaLink="false">4815dae5a46e8704c507af86118e7bf7d9189b11</guid>
-<pubDate>Wed, 09 Dec 2026 04:57:22 +0000</pubDate>
-<source url="https://ckxxapp.ckxx.net/pages/2026/12/09/04743dad56af48d5af893606e6a34cdb.html">参考消息-精选</source>
-<description><![CDATA[<p>大趋势 · 2026-12-09 12:57</p><p style="text-indent: 2em; text-align: left;"><strong>参考消息网12月9日报道</strong> 奥地利《标准报》网站12月6日刊登题为《艾森科特治下的以色列：中东局势将如何演变》文章。文章编译如下：</p><p style="text-indent: 2em; text-align: left;">艾森科特即将接替内塔尼亚胡出任以色列政府首脑。人们究竟可以期待艾森科特在多大程度上改变以色列政府的方针呢？</p><p style="text-indent: 2em; text-align: left;">以色列政治学家伊拉娜·什帕伊兹曼预测，以色列政策最显著的变化会是更坚决地打击以色列激进定居者侵犯巴勒斯坦人人身安全和财产的暴力行为。在内塔尼亚胡执政期间，此类袭击的数量急剧增加。艾森科特谴责这些袭击为“犹太恐怖主义”。</p><p style="text-indent: 2em; text-align: left;">什帕伊兹曼说，艾森科特深知，约旦河西岸日益加剧的无政府状态对以色列构成威胁，而这也与国际社会可能就此对以色列实施制裁有关。</p><p style="text-indent: 2em; text-align: left;">她说，艾森科特将在约旦河西岸采取的措施归根结底还是维持现状。艾森科特虽然批评了备受争议的在耶路撒冷以东建立定居点的项目，并反对吞并被占领的约旦河西岸地区，但估计不会彻底抛弃以色列的定居点政策。</p><p style="text-indent: 2em; text-align: left;">艾森科特认为，在2023年10月7日哈马斯实施突袭后，建立主权独立的巴勒斯坦国是不现实的。他主张巴勒斯坦人在以色列控制下实行有限自治。他提出的“弱化版建国”方案是，巴勒斯坦人实行自治，但不得拥有军队。外界普遍认为，巴勒斯坦人不太可能对这种方案感到满意。</p><p style="text-indent: 2em; text-align: left;">艾森科特同样将伊朗称为以色列最大的战略威胁。但与内塔尼亚胡不同的是，他认为目前没有理由对伊朗发动军事打击。他说，当务之急是控制或销毁其剩余的浓缩铀。</p><p style="text-indent: 2em; text-align: left;">什帕伊兹曼说：“如果事实表明存在新的威胁，那么艾森科特可能也会打击伊朗。”</p><p style="text-indent: 2em; text-align: left;">以色列政权更迭对加沙民众暂时只会产生有限的影响。艾森科特已宣布将落实特朗普提出的加沙“20点计划”。但他说，先决条件是哈马斯彻底解除武装。</p><p style="text-indent: 2em; text-align: left;">艾森科特反对以色列永久占领加沙或在那里重新建立定居点。与此同时，他威胁说，如果哈马斯不放下武器，以色列将加大军事行动力度。</p><p style="text-indent: 2em; text-align: left;">在10月的议会选举前，艾森科特曾承诺，如果他当选总理，将在18个月内结束哈马斯的统治。什帕伊兹曼说：“但目前完全看不出他打算如何兑现承诺。”</p>]]></description>
-</item>
-<item>
-<title>英媒：以美关系修复面临艰巨挑战</title>
-<link>https://ckxxapp.ckxx.net/pages/2026/12/09/3f34000c5dc743b5947def54b81700eb.html</link>
-<guid isPermaLink="false">a683ea9756e222c131b09341e6628f78ef6c4e31</guid>
-<pubDate>Wed, 09 Dec 2026 04:57:21 +0000</pubDate>
-<source url="https://ckxxapp.ckxx.net/pages/2026/12/09/3f34000c5dc743b5947def54b81700eb.html">参考消息-精选</source>
-<description><![CDATA[<p>大趋势 · 2026-12-09 12:57</p><p style="text-indent: 2em; text-align: left;"><strong>参考消息网12月9日报道</strong> 英国《卫报》网站12月6日刊登题为《加迪·艾森科特面临艰巨挑战：如何修复以色列与美国受损的关系》的文章，作者是安德鲁·罗思。文章编译如下：</p><p style="text-indent: 2em; text-align: left;">以色列反对派领导人艾森科特似乎已成功将内塔尼亚胡拉下马。内塔尼亚胡在任期间，他让历届美国政府既着迷又沮丧，并导致美国公众舆论日益转向反对以色列。</p><p style="text-indent: 2em; text-align: left;">如果内塔尼亚胡下台，艾森科特将有机会让以色列与这位前总理留下的负面政治遗产划清界限。但美国对以色列的支持已遭受重创，这将使艾森科特面临一场硬仗。</p><p style="text-indent: 2em; text-align: left;">美国卡内基国际和平研究院分析师、美国前外交官兼中东问题谈判代表阿伦·戴维·米勒说：“身陷泥潭时的首要原则就是停止继续往下挖，我认为这将是艾森科特的行事方针。”</p><p style="text-indent: 2em; text-align: left;">米勒表示，艾森科特最大的优势在于他“不是本雅明·内塔尼亚胡”。但米勒补充说，仅仅更换领导人，并不能让美国重返几十年来那种两党一致支持以色列的模式。</p><p style="text-indent: 2em; text-align: left;">在美国，自由派团体已经为艾森科特制定了行动指南，指导他如何着手弥合以色列与美国选民及议员之间的裂痕，以重新赢回美国的民心。</p><p style="text-indent: 2em; text-align: left;">美国自由派游说机构“J街组织”的政策顾问在最近的一次简报会上列出了艾森科特可以采取的几项紧迫措施，以弥补内塔尼亚胡所造成的损害。这些措施包括：减少并调查约旦河西岸的定居者暴力事件；允许人道主义援助进入加沙，并将军队撤至“黄线”(以色列军事控制区的边界)内；加强与巴勒斯坦民族权力机构的接触；冻结定居点扩张，拆除非法前哨站，同时承诺不吞并约旦河西岸。</p><p style="text-indent: 2em; text-align: left;">艾森科特还必须应对美国国内支持群体日益萎缩的问题，尤其是在民主党内部。许多民主党新当选议员认为，他们获得了重塑美以联盟的民意授权。</p><p style="text-indent: 2em; text-align: left;">特朗普曾表示对艾森科特上台持谨慎乐观的态度，认为他是一个可以合作的对象。但特朗普仍然可能变卦。上周，随着艾森科特距离组建执政联盟越来越近，两人进行了首次直接通话。特朗普后来说：“我们完全同频。”</p><p style="text-indent: 2em; text-align: left;">特朗普还说，其中一个重要方面是，艾森科特在伊朗问题上“听起来与我持相同观点”，具体而言就是绝不能允许德黑兰方面发展核武器。</p><p style="text-indent: 2em; text-align: left;">如果这位美国总统决定恢复对伊朗的打击，并寻求以色列支持新一轮的局势升级，两人的“同频”将面临严峻考验。</p>]]></description>
-</item>
-<item>
-<title>媒体对话的丝绸之路：从哈中元首互信到民心相通——写在哈萨克斯坦共和国总统广播电视综合体成立30周年之际</title>
-<link>https://ckxxapp.ckxx.net/pages/2026/12/09/ac37997312e1432d8b3ca72989f275c1.html</link>
-<guid isPermaLink="false">42723b091639923daa89a7620cac32f2b6282453</guid>
-<pubDate>Wed, 09 Dec 2026 04:57:19 +0000</pubDate>
-<source url="https://ckxxapp.ckxx.net/pages/2026/12/09/ac37997312e1432d8b3ca72989f275c1.html">参考消息-精选</source>
-<description><![CDATA[<p>大趋势 · 2026-12-09 12:57</p><p style="text-indent: 2em; text-align: left;"><strong>参考消息网12月9日报道</strong> 哈萨克国际通讯社网站12月5日刊发题为《媒体对话的丝绸之路：从哈中元首互信到民心相通——写在哈萨克斯坦共和国总统广播电视综合体成立30周年之际》的文章。内容编译如下：</p><p style="text-indent: 2em; text-align: left;">宏大的历史往往由一个个具体的事件汇聚而成：哈中两国领导人的一次握手、一家新企业的正式投产、一名学生踏上赴邻国求学的旅程、来自不同国家的艺术家同台演出……每一个这样的瞬间，都见证着彼此的走近。发现这些联系，并将其呈现给受众，是新闻工作的重要使命之一。</p><p style="text-indent: 2em; text-align: left;">对于哈萨克斯坦总统广播电视综合体而言，这项工作已持续了三十年。在记录和保存国家历史影像的同时，总统广播电视综合体也致力于帮助海外受众了解当代哈萨克斯坦，认识哈萨克斯坦的发展方向、文化底蕴和人民生活。在这一对外交流过程中，中国始终占据着特殊地位。</p><p style="text-indent: 2em; text-align: left;">哈中伙伴关系建立在哈萨克斯坦共和国总统卡瑟姆若马尔特·托卡耶夫与中华人民共和国主席习近平之间深厚友谊和高度互信的基础之上。两国元首之间的相互理解，为双边关系的长远发展指明方向，也为两国合作确定了重点议程。</p><p style="text-indent: 2em; text-align: left;">两国元首之间的高度互信，不断巩固哈中永久全面战略伙伴关系。双方达成的重要共识，正在经贸、教育、文化等领域不断转化为务实合作成果。对于新闻工作者而言，这正是新闻报道的着力点：记录决策如何转化为成果，见证一份合作文件如何推动新企业落地，或为青年创造新的求学机会。</p><p style="text-indent: 2em; text-align: left;"><strong>增进了解，深化睦邻友好</strong></p><p style="text-indent: 2em; text-align: left;">睦邻友好有着无法用贸易统计数据衡量的内涵。这种内涵体现在对彼此语言、文化和生活方式的兴趣之中，也体现在相互走访、亲身感受和结交朋友的意愿之中。</p><p style="text-indent: 2em; text-align: left;">如今，两国人民开展此类交流的机会日益增多。哈中两国已在彼此首都设立文化中心，鲁班工坊也已在哈萨克斯坦投入运行。托卡耶夫总统2026年7月指出，上一年度到访哈萨克斯坦的中国公民已超过100万人。</p><p style="text-indent: 2em; text-align: left;">对于新闻工作者而言，这些交流孕育着一个个鲜活的故事：帮助学生掌握职业技能的教师、第一次聆听冬不拉琴声的游客、因学习一门语言而开启职业生涯的年轻人。透过这些真实的人生故事，邻国不再只是地图上的一个抽象概念，而成为一个可感知、有温度的国家。</p><p style="text-indent: 2em; text-align: left;">三十年来，哈萨克斯坦总统广播电视综合体已从承担总统新闻报道和媒体保障工作的机构，发展成为集电视传播、通讯社业务、纪录片制作和数字媒体于一体的综合性媒体机构。</p><p style="text-indent: 2em; text-align: left;">多年来积累的影像档案，使人们能够看到日常新闻报道中不易察觉的历史脉络，了解今天取得的成果背后，凝聚着多年来的磋商、筹备与共同努力。以通俗易懂的方式呈现复杂问题，并阐明其重要意义，是总统广播电视综合体始终秉持的专业准则。</p><p style="text-indent: 2em; text-align: left;"><strong>以受众易于理解的方式开展国际传播</strong></p><p style="text-indent: 2em; text-align: left;">如今，人们对一个国家的了解，可能始于一则电视报道、一段短视频、一部纪录片，或是手机上的一条新闻。</p><p style="text-indent: 2em; text-align: left;">对于哈萨克斯坦总统广播电视综合体而言，这意味着既要以不同受众易于理解的语言开展传播，也要选择能够充分展现内容内涵的传播形式。</p><p style="text-indent: 2em; text-align: left;">总统广播电视综合体旗下拥有Jibek Joly（丝绸之路）电视频道和广播电台，Silk Way、Silk Way Cinema和Silk Way Prime国际电视频道，哈萨克国际通讯社（Kazinform）、纪录片中心以及TRKLAB数字媒体部门。这些媒体资源相互协同，实现了新闻报道的时效性、分析报道的深度与纪实影像表现力的有机结合。</p><p style="text-indent: 2em; text-align: left;">面向海外受众打造原创节目，是总统广播电视综合体推进国际传播的重要举措。总统广播电视综合体总干事娆姗·卡吉巴耶娃表示，Silk Way频道的很多节目是直接以英语进行原创制作的。Silk Way系列国际电视频道以哈萨克语、俄语、英语、乌兹别克语、吉尔吉斯语和土耳其语六种语言播出，覆盖全球120多个国家。</p><p style="text-indent: 2em; text-align: left;">纪录片为国际传播提供了独特的视角。它能够突破即时新闻报道的局限，让观众有机会倾听主人公的心声、理解他们的人生选择，并深入了解他们所处的生活环境。三十年来，总统广播电视综合体已制作近千部纪录片，积累了通过文化传承、地区风貌和人物故事向海外观众展现哈萨克斯坦的丰富经验。</p><p style="text-indent: 2em; text-align: left;">与此同时，真正的对话始终是双向的。既要善于讲述自己的故事，也要对交流伙伴保持真诚的兴趣。唯有如此，信息交流才能超越单纯的消息互换，真正促进彼此理解。</p><p style="text-indent: 2em; text-align: left;"><strong>总统广播电视综合体与新华社：以务实合作深化媒体对话</strong></p><p style="text-indent: 2em; text-align: left;">与新华社建立合作伙伴关系，使两支熟悉各自国情、深谙受众需求的专业媒体团队紧密联系在一起。</p><p style="text-indent: 2em; text-align: left;">2025年6月22日，在阿斯塔纳举行的第二届中国-中亚通讯社论坛，成为双方深化合作的重要平台。</p><p style="text-indent: 2em; text-align: left;">此次论坛由新华社与哈萨克斯坦总统广播电视综合体联合举办，汇聚了中国及中亚五国主流媒体代表。与会各方围绕共建“一带一路”框架下的媒体合作、国际传播、文化遗产和“数字丝绸之路”等议题展开深入交流。论坛通过了《阿斯塔纳共识》。</p><p style="text-indent: 2em; text-align: left;">2026年11月，总统广播电视综合体代表团赴北京出席第七届世界媒体峰会，进一步延续和深化了双方的媒体对话。此次峰会适逢新华社成立95周年，重点探讨智能化转型背景下媒体所肩负的使命。</p><p style="text-indent: 2em; text-align: left;">两国元首引领发展方向，务实合作将共识转化为实际成果，媒体则让这些成果为更多人所了解和认知。现代丝绸之路正是在这一过程中不断延伸——它既是商品与技术流通之路，也是知识共享与人文交流之路。</p><p style="text-indent: 2em; text-align: left;">哈萨克斯坦总统广播电视综合体与新华社的合作，始终致力于一个共同目标：推动两国关系更加紧密，促进两国人民相知相亲、民心相通。</p><p style="text-align: center;"><img src="https://ckxxapp.ckxx.net/upload/news/image/2026/12/09/867e3ff55ac84935a973cf885ddbe3ee.jpg" class="uedito-cusimg paste-img" style="text-align: center; white-space: normal;"></p><p style="text-indent: 2em; text-align: left;">2025年6月22日，在哈萨克斯坦阿斯塔纳，工作人员在中国-中亚通讯社论坛会场忙碌。（李任滋 摄）</p>]]></description>
-</item>
-<item>
-<title>墨媒：APEC深圳会议的经验与启示</title>
-<link>https://ckxxapp.ckxx.net/pages/2026/12/09/08d1b3bb3107422b9c3328e2263201c5.html</link>
-<guid isPermaLink="false">f149877e4c9a5d36c53db4a10e9e7e26b7f27474</guid>
-<pubDate>Wed, 09 Dec 2026 01:55:03 +0000</pubDate>
-<source url="https://ckxxapp.ckxx.net/pages/2026/12/09/08d1b3bb3107422b9c3328e2263201c5.html">参考消息-精选</source>
-<description><![CDATA[<p>大趋势 · 2026-12-09 09:55</p><p style="text-indent: 2em; text-align: left;"><strong>参考消息网12月9日报道</strong> 墨西哥《金融家报》网站11月23日刊发题为《2026年亚太经合组织的启示与经验：合作、创新与共同命运》的文章，作者是墨西哥经济发展公司公共事务与战略关系总监弗朗西斯科·苏亚雷斯·埃尔南德斯。内容编译如下：</p><p style="text-indent: 2em; text-align: left;">在这个充满地缘政治紧张局势、经济不确定性和环境挑战的世界里，将代表全球贸易和生产重要部分的21个经济体的领导人聚集在一起，不只是一场外交活动，更是证明合作依然可能实现的一次良机。</p><p style="text-indent: 2em; text-align: left;">这正是2026年亚太经合组织（APEC）领导人非正式会议的意义所在。参加亚太经合组织工商咨询理事会会议，探讨水安全、人工智能、能源转型和可持续发展等核心议题，是我人生旅途中一段弥足珍贵的经历。</p><p style="text-indent: 2em; text-align: left;">从深圳归来，我更加坚信：我们这个时代面临的重大挑战，无法仅靠一个国家、一家企业或一个机构来解决。我们需要共同寻找解决方案。</p><p style="text-indent: 2em; text-align: left;">墨西哥总统克劳迪娅·辛鲍姆率领墨西哥企业代表团出席APEC深圳会议，这为将墨西哥塑造成该地区的战略伙伴提供了契机。辛鲍姆总统在发言中分享了一段尤为深刻的见解：“一个国家的发展不应意味着另一个国家的衰落或停滞，而应携手合作、共享繁荣。”</p><p style="text-indent: 2em; text-align: left;">当世界面临保护主义趋势和日益激烈的技术竞争时，这一愿景显得尤为重要。经济一体化必须超越贸易往来的范畴。我们需要共享知识、发展生产能力、推动创新，并创造能够改善生活质量的机遇。</p><p style="text-indent: 2em; text-align: left;">从各场演讲中得出的最重要启示之一是：人工智能正在改变我们社会的几乎所有方面。它在优化资源、改进医学诊断、加速研究及提高生产力方面的潜力非同寻常。</p><p style="text-indent: 2em; text-align: left;">但人工智能也带来与不平等、隐私、就业、能源消耗和自然资源利用相关的风险。由此引发一个值得进行国际讨论的问题：我们是否应该推动制定一项专门针对人工智能的负责任发展与应用的新可持续发展目标？</p><p style="text-indent: 2em; text-align: left;">比起增加指标，我们更需要确立一些原则，以确保公平获取、透明度、人权保护和环境责任。人工智能必须成为弥合差距的工具，而非拉大差距的工具。</p><p style="text-indent: 2em; text-align: left;">这要求各国政府、企业、高校和多边机构之间开展合作，同时也要求人工智能行业正视自身对环境的影响，并加快开发由清洁能源驱动的技术解决方案。</p><p style="text-indent: 2em; text-align: left;">只有当创新的成果惠及民众且尊重地球的承载极限时，创新才代表真正的进步。</p><p style="text-indent: 2em; text-align: left;">在深圳的另一项收获是认识到，此类会议的价值超越了贸易协议的范畴。</p><p style="text-indent: 2em; text-align: left;">在国际冲突频发的时代，让拥有不同利益的经济体代表齐聚一堂，本身就是一种外交实践和建立信任的举措。</p><p style="text-indent: 2em; text-align: left;">对话空间使人们即使在存在深刻政治分歧的情况下，也能找到共识，同时也促使我们反思全球优先事项。如果我们将全球军事预算的10%用于恢复生态系统、恢复森林和加强水资源安全，会发生什么？</p><p style="text-indent: 2em; text-align: left;">设想一个有更多树木、更少武器的世界，这看似是一种理想主义的愿望，却提出一个正当的问题：我们该如何分配资源，同时希望构建怎样的未来。</p><p style="text-indent: 2em; text-align: left;">和平同样需要通过经济机遇、社会包容和环境保护来培育。</p><p style="text-indent: 2em; text-align: left;">APEC深圳会议让我们意识到，国际关系也能通过文化和人文交流得到巩固。看到墨西哥国旗的色彩点亮城市各处，在官方活动中聆听现场演唱的墨西哥民谣歌曲，这些热情好客的举动传递出了亲近与尊重。</p><p style="text-indent: 2em; text-align: left;">此次归来，我更加坚信：国际合作并不意味着放弃我们的分歧，而是认识到存在更大的挑战，只有通力合作，我们才能克服这些挑战。（编译/刘丽菲）</p>]]></description>
-</item>
-<item>
-<title>乌媒：中国雄厚制造业实力惠及全球</title>
-<link>https://ckxxapp.ckxx.net/pages/2026/12/09/2b203f2fdb85439f952368a881952c87.html</link>
-<guid isPermaLink="false">12dfd967647b9ac4cc4fd14b7345463df943356e</guid>
-<pubDate>Wed, 09 Dec 2026 01:53:54 +0000</pubDate>
-<source url="https://ckxxapp.ckxx.net/pages/2026/12/09/2b203f2fdb85439f952368a881952c87.html">参考消息-精选</source>
-<description><![CDATA[<p>论道中国 · 2026-12-09 09:53</p><p style="text-indent: 2em; text-align: left;"><strong>参考消息网12月9日报道 </strong>乌克兰利沃夫先驱报网站12月1日发表题为《中国：世界工厂》的文章，作者是马修·帕里什。文章摘编如下：</p><p style="text-indent: 2em; text-align: left;">中国的经济实力最直观地体现在那些流向世界各地的物品中：口袋里的手机、屋顶上的太阳能电池板、城市街道上的电动汽车、工厂里的机械设备，以及超市购物篮里那些实用的家庭用品。</p><p style="text-indent: 2em; text-align: left;">这些物品所代表的规模之大，无论怎么强调都不为过。联合国工业发展组织数据显示，2024年，中国制造业增加值约占全球的32%。同年，中国在全球货物出口中所占份额约为14.6%。</p><p style="text-indent: 2em; text-align: left;">这些数据不仅反映了中国出口部门的成功，更表明中国已成为现代经济的“世界工厂”。全世界不仅购买中国产品，还越来越依靠中国的生产网络、零部件和加工能力来生产自己的产品。</p><p style="text-indent: 2em; text-align: left;">中国的崛起始于其经济面向国际贸易和投资的开放。2001年中国加入世贸组织，进一步加速了这一融合进程。中国企业向外国制造商学习、为其供货，并最终与之展开竞争。中国逐渐从组装由他国设计的产品，转向生产更多制造业所依赖的零部件和机械，并研发相关技术。</p><p style="text-indent: 2em; text-align: left;">规模效应由此自我强化。中国形成了密集的工业区，供应商、装配商、维修服务商、物流公司和技术工人可以在此紧密协作。这种集聚降低了成本，缩短了从设计到交付的时间。中国花费数十年时间建设交通网络、港口、电力系统和工业园区，同时在制造设备和生产技术方面进行了大量投资。其结果是，中国能够大规模生产商品，并迅速将其运送给国内和海外买家。</p><p style="text-indent: 2em; text-align: left;">政府政策同样重要。中国将信贷、土地、税收优惠等各类支持倾斜至其视为具有战略重要性的行业。在这些举措的支持下，中国有针对性地提升了科技能力。</p><p style="text-indent: 2em; text-align: left;">中国已不再被视为主要出口廉价服装、玩具和家用电器的出口国，而是已成为电子产品、电池、太阳能设备、电动汽车、机械和工业材料的主要生产国。这种沿价值链向上游攀升的转型，使中国在能源转型的一些环节中成为不可或缺的角色：太阳能发电、电池储能和电动交通的普及速度与成本，都与中国的工业产能密切相关。</p><p style="text-indent: 2em; text-align: left;">对于消费者和进口国而言，这带来了实实在在的好处。价格的降低使许多商品更易获得，而中国设备的供应则有助于加速采用那些原本可能因成本高昂而难以普及的技术。发展中经济体无需先自行建立所有相关产业，而是可以进口机械、基础设施组件和消费品。因此，中国的工厂不仅有助于提升本国人民的生活水平，其影响更远超国界。（编译/胡婧）</p><p style="text-align: center;"><img src="https://ckxxapp.ckxx.net/upload/news/image/2026/12/09/2b4d2fa538934fec966684802b6f6851.jpg" class="uedito-cusimg paste-img" style="text-align: center; white-space: normal;"></p><p style="text-indent: 2em; text-align: left;">11月27日，在湖北武汉岚图汽车焊装车间，机器人在流水线上作业。（新华社）</p>]]></description>
-</item>
-<item>
-<title>国家标准委关于印发《加快推进消费品国家标准升级工作方案（2026—2028年）》的通知</title>
-<link>https://www.gov.cn/zhengce/zhengceku/202612/content_7088203.htm</link>
-<guid isPermaLink="false">90d51b3f9888a258302068c3e9d2727d6894c0e4</guid>
-<pubDate>Tue, 08 Dec 2026 13:46:00 +0000</pubDate>
-<source url="https://www.gov.cn/zhengce/zhengceku/202612/content_7088203.htm">国务院政策文件库</source>
-<description><![CDATA[<p>部门文件 · 国家标准委 · 2026.12.08</p><p>国家标准委关于印发《加快推进消费品国家标准升级工作方案 （2026—2028年）》的通知 各省、自治区、直辖市和新疆生产建设兵团市场监管局（厅、委），国务院各有关部门办公厅（办公室、综合司），各相关全...</p>]]></description>
-</item>
-<item>
-<title>商务部办公厅等8单位关于推进企业出海服务“高效办成一件事”的通知</title>
-<link>https://www.gov.cn/zhengce/zhengceku/202612/content_7088186.htm</link>
-<guid isPermaLink="false">b764ab31bb4e38d3fc390ff2a12db4bc13a9fefb</guid>
-<pubDate>Tue, 08 Dec 2026 11:46:00 +0000</pubDate>
-<source url="https://www.gov.cn/zhengce/zhengceku/202612/content_7088186.htm">国务院政策文件库</source>
-<description><![CDATA[<p>部门文件 · 商务部办公厅 外交部办公厅 司法部办公厅 海关总署办公厅 税务总局办公厅 市场监管总局办公厅 国家知识产权局办公室 中国贸促会办公室 · 商办合函〔2026〕429号 · 2026.12.08</p><p>商务部办公厅等8单位关于推进企业出海服务“高效办成一件事”的通知 商办合函〔2026〕429号 各省、自治区、直辖市及计划单列市、新疆生产建设兵团商务主管部门、外事办公室、司法厅（局）、市场监管局（厅...</p>]]></description>
-</item>
-<item>
-<title>工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知</title>
-<link>https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm</link>
-<guid isPermaLink="false">6d127d0e34c746de8055a80335e949a70614d185</guid>
-<pubDate>Tue, 08 Dec 2026 11:17:00 +0000</pubDate>
-<source url="https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm">国务院政策文件库</source>
-<description><![CDATA[<p>部门文件 · 工业和信息化部 国家发展改革委 农业农村部 国家卫生健康委 市场监管总局 · 工信部联消费〔2026〕279号 · 2026.12.08</p><p>工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知 工信部联消费〔2026〕279号 各省、自治区、直辖市、新疆生产建设兵团工业和信息化、发展改革、农业农村、卫生健康、市场监管主管部门...</p>]]></description>
-</item>
-<item>
-<title>人力资源社会保障部等16部门关于开展服务业发展促就业行动的通知</title>
-<link>https://www.gov.cn/zhengce/zhengceku/202612/content_7088175.htm</link>
-<guid isPermaLink="false">bcdd70f623b35820f0a9a9936523fabe2af78146</guid>
-<pubDate>Tue, 08 Dec 2026 11:07:00 +0000</pubDate>
-<source url="https://www.gov.cn/zhengce/zhengceku/202612/content_7088175.htm">国务院政策文件库</source>
-<description><![CDATA[<p>部门文件 · 人力资源社会保障部等 · 2026.12.08</p><p>人力资源社会保障部等16部门关于开展服务业发展促就业行动的通知 服务业发展关系国计民生，关系现代化建设全局，是未来重要的就业增长点，对支撑产业升级、满足民生需要、带动就业扩容具有重要意义。为进一步促进...</p>]]></description>
 </item>
 </channel>
 </rss>
