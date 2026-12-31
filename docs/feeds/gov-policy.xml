@@ -5,8 +5,16 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 02:23:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 03:12:22 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/gov-policy.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>从3份报告看医疗卫生投入的惠民成效</title>
+<link>https://www.gov.cn/zhengce/202612/content_7090148.htm</link>
+<guid isPermaLink="false">88911dc10e13bc1528b51b58b5ac22f73da81e48</guid>
+<pubDate>Thu, 31 Dec 2026 02:47:00 +0000</pubDate>
+<source url="https://www.gov.cn/zhengce/202612/content_7090148.htm">国务院政策文件库</source>
+<description><![CDATA[<p>政策解读 · 2026.12.31</p><p>新华社北京12月30日电 题：从3份报告看医疗卫生投入的惠民成效 新华社记者彭韵佳、申铖、李恒 10.59万亿元——这是“十四五”时期，全国一般公共预算卫生健康支出的金额。 这些钱花哪儿了？12月29...</p>]]></description>
+</item>
 <item>
 <title>司法部、国家安全部负责人就《中华人民共和国反间谍法实施条例》答记者问</title>
 <link>https://www.gov.cn/zhengce/202612/content_7090103.htm</link>
@@ -366,14 +374,6 @@
 <pubDate>Wed, 16 Dec 2026 13:44:00 +0000</pubDate>
 <source url="https://www.gov.cn/zhengce/zhengceku/202612/content_7089183.htm">国务院政策文件库</source>
 <description><![CDATA[<p>部门文件 · 国家卫生健康委 国家发展改革委 财政部 人力资源社会保障部 国家医保局 国家中医药局 国家疾控局 · 国卫基层发〔2026〕30号 · 2026.12.16</p><p>关于印发基层卫生健康发展“十五五”规划的通知 国卫基层发〔2026〕30号 各省、自治区、直辖市及新疆生产建设兵团卫生健康委、发展改革委、财政厅（局）、人力资源社会保障厅（局）、医保局、中医药局、疾控...</p>]]></description>
-</item>
-<item>
-<title>《基层卫生健康发展“十五五”规划》解读</title>
-<link>https://www.gov.cn/zhengce/202612/content_7089177.htm</link>
-<guid isPermaLink="false">39a9a233167f1ffb5615e543834176ace2c0024e</guid>
-<pubDate>Wed, 16 Dec 2026 13:36:00 +0000</pubDate>
-<source url="https://www.gov.cn/zhengce/202612/content_7089177.htm">国务院政策文件库</source>
-<description><![CDATA[<p>政策解读 · 2026.12.16</p><p>近日，国家卫生健康委、国家发展改革委、财政部、人力资源和社会保障部、国家医保局、国家中医药局、国家疾控局7个部门联合印发了《基层卫生健康发展“十五五”规划》（以下简称《规划》）。现对《规划》有关情况解...</p>]]></description>
 </item>
 </channel>
 </rss>
