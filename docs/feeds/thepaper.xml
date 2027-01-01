@@ -5,7 +5,7 @@
 <link>https://lynno-lxy.github.io/rss-feeds/feeds/thepaper.xml</link>
 <description>由 GitHub Actions 每日自动更新的聚合订阅源</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 01 Jan 2027 01:35:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 02:24:00 +0000</lastBuildDate>
 <atom:link href="https://lynno-lxy.github.io/rss-feeds/feeds/thepaper.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>中国武夷：子公司存货被交易对手擅自处置，报案已受理，预计最大损失敞口约5.3亿元</title>
@@ -6694,14 +6694,6 @@
 <pubDate>Tue, 22 Dec 2026 08:16:00 +0000</pubDate>
 <source url="https://m.thepaper.cn/newsDetail_forward_34761147">澎湃新闻</source>
 <description><![CDATA[<p>要闻 · 2026-12-22 16:16</p><p></p><p class="">12月22日，欧洲主要股指开盘集体上涨，欧洲斯托克50指数涨0.43%，英国富时100指数涨0.47%，德国DAX指数涨0.59%。</p>]]></description>
-</item>
-<item>
-<title>中国信通院韩镝：具身智能规模进入产线要到2029年前后</title>
-<link>https://m.thepaper.cn/newsDetail_forward_34761053</link>
-<guid isPermaLink="false">286d2757cbb779bde8e1e271ba7a21653eb03d94</guid>
-<pubDate>Tue, 22 Dec 2026 08:10:00 +0000</pubDate>
-<source url="https://m.thepaper.cn/newsDetail_forward_34761053">澎湃新闻</source>
-<description><![CDATA[<p>要闻 · 2026-12-22 16:10</p><p>12月22日，中国信息通信研究院泰尔系统实验室副主任韩镝在2027中国信通院深度观察报告会上表示，中国信通院的判断是，具身智能规模进入产线要到2029年前后，这一判断基于三个方面的依据。</p><p>一是单点工序已有稳定样本。如，Figure AI在物流分拣环节连续作业200小时，处理包裹24.96万件。</p><p>二是规模复制受可靠性和数据双重制约。几百步连起来的一条任务，一次做成的比例最高只有24.4%，换工序、换场景还要重新调试；数据量还差两个数量级，现有真机数据约10万小时，距离千万小时级的泛化门槛相差较远。</p><p>三是产线准入已有明确标尺。节拍是否稳定、能否连续运行八小时、能否倒双班、单件成本能否低于人工，按这四条衡量，目前还没有企业同时达标；都做到了，2029年前后才具备规模进入的基础。（澎湃新闻记者 赵利新）</p>]]></description>
 </item>
 </channel>
 </rss>
